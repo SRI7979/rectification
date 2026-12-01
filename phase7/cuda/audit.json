@@ -1,0 +1,302 @@
+{
+  "preparation": {
+    "synthetic_rows": 1024,
+    "historical_eight_lane_differences": 722,
+    "ptx_modules": 16,
+    "pinned_apple_golden_cases": {
+      "olmoe": 41,
+      "granite": 35
+    },
+    "historical_differences": [
+      {
+        "field": "offset",
+        "group": 29,
+        "token": 6,
+        "sender": 5,
+        "layer": 3,
+        "byte": 906
+      },
+      {
+        "field": "slope",
+        "group": 2,
+        "token": 6,
+        "sender": 5,
+        "layer": 3,
+        "byte": 532
+      }
+    ]
+  },
+  "full": {
+    "backend": "cpu",
+    "scope": "Host-translated CUDA source",
+    "source_report_sha256": "5083f79b3241f418069857af64e40b8f24190ee559f16f137a86b7c8c10a3428",
+    "results": {
+      "olmoe": {
+        "fit3_ordinary": {
+          "pass_all": true,
+          "checked_output_elements": 167936,
+          "tested_packet_instances": 258,
+          "max_decoded_relative_rms": 0.0,
+          "max_bank_relative_rms": 0.0,
+          "failures": []
+        },
+        "fit4_ordinary": {
+          "pass_all": true,
+          "checked_output_elements": 167936,
+          "tested_packet_instances": 258,
+          "max_decoded_relative_rms": 0.0,
+          "max_bank_relative_rms": 0.0,
+          "failures": []
+        },
+        "p3_ordinary": {
+          "pass_all": true,
+          "checked_output_elements": 167936,
+          "tested_packet_instances": 258,
+          "max_decoded_relative_rms": 1.2668331116082398e-06,
+          "max_bank_relative_rms": 0.0,
+          "failures": []
+        },
+        "p7_cr3": {
+          "pass_all": true,
+          "checked_output_elements": 167936,
+          "tested_packet_instances": 258,
+          "max_decoded_relative_rms": 1.2673109717455074e-06,
+          "max_bank_relative_rms": 0.0012240359561417795,
+          "failures": []
+        },
+        "p7_cr4": {
+          "pass_all": true,
+          "checked_output_elements": 167936,
+          "tested_packet_instances": 258,
+          "max_decoded_relative_rms": 0.0,
+          "max_bank_relative_rms": 0.0,
+          "failures": []
+        },
+        "p7_ordinary3": {
+          "pass_all": true,
+          "checked_output_elements": 167936,
+          "tested_packet_instances": 258,
+          "max_decoded_relative_rms": 1.2668331116082398e-06,
+          "max_bank_relative_rms": 0.0,
+          "failures": []
+        },
+        "p7_ordinary4": {
+          "pass_all": true,
+          "checked_output_elements": 167936,
+          "tested_packet_instances": 258,
+          "max_decoded_relative_rms": 0.0,
+          "max_bank_relative_rms": 0.0,
+          "failures": []
+        },
+        "p7_pred3": {
+          "pass_all": true,
+          "checked_output_elements": 167936,
+          "tested_packet_instances": 258,
+          "max_decoded_relative_rms": 9.631747458397524e-07,
+          "max_bank_relative_rms": 0.0,
+          "failures": []
+        },
+        "p7_pred4": {
+          "pass_all": true,
+          "checked_output_elements": 167936,
+          "tested_packet_instances": 258,
+          "max_decoded_relative_rms": 0.0,
+          "max_bank_relative_rms": 0.0,
+          "failures": []
+        },
+        "p7_pred_cr3": {
+          "pass_all": true,
+          "checked_output_elements": 167936,
+          "tested_packet_instances": 258,
+          "max_decoded_relative_rms": 1.1795291503874585e-06,
+          "max_bank_relative_rms": 0.0001281901030097614,
+          "failures": []
+        },
+        "p7_pred_cr4": {
+          "pass_all": true,
+          "checked_output_elements": 167936,
+          "tested_packet_instances": 258,
+          "max_decoded_relative_rms": 0.0,
+          "max_bank_relative_rms": 0.0,
+          "failures": []
+        },
+        "shared32_fit3_single": {
+          "pass_all": true,
+          "checked_output_elements": 167936,
+          "tested_packet_instances": 258,
+          "max_decoded_relative_rms": 0.0,
+          "max_bank_relative_rms": 0.0,
+          "failures": []
+        },
+        "shared32_fit4_single": {
+          "pass_all": true,
+          "checked_output_elements": 167936,
+          "tested_packet_instances": 258,
+          "max_decoded_relative_rms": 0.0,
+          "max_bank_relative_rms": 0.0,
+          "failures": []
+        },
+        "shared32_p3_stateless": {
+          "pass_all": true,
+          "checked_output_elements": 167936,
+          "tested_packet_instances": 258,
+          "max_decoded_relative_rms": 9.631747458397524e-07,
+          "max_bank_relative_rms": 0.0,
+          "failures": []
+        }
+      },
+      "granite": {
+        "fit3_ordinary": {
+          "pass_all": true,
+          "checked_output_elements": 75776,
+          "tested_packet_instances": 264,
+          "max_decoded_relative_rms": 0.0,
+          "max_bank_relative_rms": 0.0,
+          "failures": []
+        },
+        "fit4_ordinary": {
+          "pass_all": true,
+          "checked_output_elements": 75776,
+          "tested_packet_instances": 264,
+          "max_decoded_relative_rms": 0.0,
+          "max_bank_relative_rms": 0.0,
+          "failures": []
+        },
+        "p3_ordinary": {
+          "pass_all": true,
+          "checked_output_elements": 75776,
+          "tested_packet_instances": 264,
+          "max_decoded_relative_rms": 3.440005579704105e-07,
+          "max_bank_relative_rms": 0.0,
+          "failures": []
+        },
+        "p7_cr3": {
+          "pass_all": false,
+          "checked_output_elements": 75776,
+          "tested_packet_instances": 264,
+          "max_decoded_relative_rms": 2.4727481112326633e-05,
+          "max_bank_relative_rms": 0.0005442406681405517,
+          "failures": [
+            {
+              "layers": [
+                0,
+                1
+              ],
+              "actual_layer": 1,
+              "different_bytes": 1,
+              "outside_model_tolerance": 0,
+              "decoded_rms": 2.4727481112326633e-05,
+              "bank_rms": 0.0005442406681405517
+            }
+          ]
+        },
+        "p7_cr4": {
+          "pass_all": true,
+          "checked_output_elements": 75776,
+          "tested_packet_instances": 264,
+          "max_decoded_relative_rms": 0.0,
+          "max_bank_relative_rms": 0.0,
+          "failures": []
+        },
+        "p7_ordinary3": {
+          "pass_all": true,
+          "checked_output_elements": 75776,
+          "tested_packet_instances": 264,
+          "max_decoded_relative_rms": 3.440005579704105e-07,
+          "max_bank_relative_rms": 0.0,
+          "failures": []
+        },
+        "p7_ordinary4": {
+          "pass_all": true,
+          "checked_output_elements": 75776,
+          "tested_packet_instances": 264,
+          "max_decoded_relative_rms": 0.0,
+          "max_bank_relative_rms": 0.0,
+          "failures": []
+        },
+        "p7_pred3": {
+          "pass_all": true,
+          "checked_output_elements": 75776,
+          "tested_packet_instances": 264,
+          "max_decoded_relative_rms": 2.218387891816693e-07,
+          "max_bank_relative_rms": 0.0,
+          "failures": []
+        },
+        "p7_pred4": {
+          "pass_all": true,
+          "checked_output_elements": 75776,
+          "tested_packet_instances": 264,
+          "max_decoded_relative_rms": 0.0,
+          "max_bank_relative_rms": 0.0,
+          "failures": []
+        },
+        "p7_pred_cr3": {
+          "pass_all": false,
+          "checked_output_elements": 75776,
+          "tested_packet_instances": 264,
+          "max_decoded_relative_rms": 5.347095211718319e-05,
+          "max_bank_relative_rms": 0.00043790968529138657,
+          "failures": [
+            {
+              "layers": [
+                0,
+                1
+              ],
+              "actual_layer": 1,
+              "different_bytes": 2,
+              "outside_model_tolerance": 8,
+              "decoded_rms": 5.347095211718319e-05,
+              "bank_rms": 0.00043790968529138657
+            },
+            {
+              "layers": [
+                20,
+                21
+              ],
+              "actual_layer": 21,
+              "different_bytes": 2,
+              "outside_model_tolerance": 0,
+              "decoded_rms": 1.7859739894146185e-05,
+              "bank_rms": 0.00040411429537775867
+            }
+          ]
+        },
+        "p7_pred_cr4": {
+          "pass_all": true,
+          "checked_output_elements": 75776,
+          "tested_packet_instances": 264,
+          "max_decoded_relative_rms": 0.0,
+          "max_bank_relative_rms": 0.0,
+          "failures": []
+        },
+        "shared32_fit3_single": {
+          "pass_all": true,
+          "checked_output_elements": 75776,
+          "tested_packet_instances": 264,
+          "max_decoded_relative_rms": 0.0,
+          "max_bank_relative_rms": 0.0,
+          "failures": []
+        },
+        "shared32_fit4_single": {
+          "pass_all": true,
+          "checked_output_elements": 75776,
+          "tested_packet_instances": 264,
+          "max_decoded_relative_rms": 0.0,
+          "max_bank_relative_rms": 0.0,
+          "failures": []
+        },
+        "shared32_p3_stateless": {
+          "pass_all": true,
+          "checked_output_elements": 75776,
+          "tested_packet_instances": 264,
+          "max_decoded_relative_rms": 2.218387891816693e-07,
+          "max_bank_relative_rms": 0.0,
+          "failures": []
+        }
+      }
+    }
+  },
+  "pinned_device": "cpu",
+  "pinned_passed": true,
+  "pinned_sha256": "251749115a5be24216ba10dcfb2b946e1d081a25d2622d2d2596a42086ffe18e"
+}

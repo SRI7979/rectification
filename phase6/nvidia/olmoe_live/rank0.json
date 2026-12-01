@@ -1,0 +1,246 @@
+{
+  "settings": {
+    "software": {
+      "protocol": {
+        "phase5/dist/dist_runner.py": "d4e2b65f19c73c19733e77255e42e4673bc3313f1ad5c753f3048bd630b83ca0",
+        "phase5/dist/shared.py": "7b354e8d4ac882b7eb7c0c3ab953a270ba677eca37e6e5787749be24dd9c5cd9",
+        "phase5/dist/verify.py": "e02d9f0cd37ab7bbaf0ececcc5115cf04082252a11f753755cc5e2579088569c",
+        "phase3/codec.py": "b82109d9db10d39bf6f3c2f151296551ab1575dea2e7b38c033554fa2d53b4f9",
+        "phase3/offset.py": "c7a8a4ccb71c8a318220e3f13dbbf916ac6771b58d9c3e8c66ef742710d0864f",
+        "phase3/results/calibrated.json": "7c9d2a998618c1d5b1c467164cffb579f6ca0484a90df4f3b8d2ee7a724239a8",
+        "phase4/wire4.py": "c3253986c6b77ac1361da4499cd967bbdcda65a892a1d4fdd0842be54ddc9dae",
+        "phase6/nvidia/device_codec.py": "5d0c1158caa504bca59b968b6ad4c6a344e079b03d009b6578e070e6e3abf27d",
+        "phase6/nvidia/fit.cuh": "e4a0dda7c99166357bcaf77dc1855a4ce73b47cdda4f60a5caf718961127253c",
+        "phase6/nvidia/gate.py": "668d2e501cd69cd1832e3db036352969b8e87b7f35c98dbe1858402abc34947b",
+        "phase5/cuda/returns.cu": "d6c05c15bc8c2005b59fddc0006b98eaed011529d93074ecad9fa7c3613c8720",
+        "phase5/cuda_codec.py": "fe51148672eda11c5d4bb9b89084be7ec49c417b4fc400fec2c93e5e53373d07",
+        "phase6/nvidia/adapter.py": "2b55f8a4107b4182e653bd66f12d545927b95e008c28b46ca7d14a8ba153c286",
+        "phase6/nvidia/owner.py": "e2dfc311dabd1da00d00d69c4f55397fbcf1e859ab7868274aaa31d3628ef46b"
+      },
+      "inference": "92b93a068d6a4b26c57edd2b83a1c84c13ec4dfee6d4370a649da7bd082176e2"
+    },
+    "ep_gate": "53c988264e92e664d2de748530df83a8361713633f211d1ebce8f8e3f8921ede",
+    "torch": "2.7.1",
+    "backend": "gloo",
+    "world": 2,
+    "model": "olmoe",
+    "checkpoint_index_sha256": "0c1713a6cd423db918a95ec64e2145444d86b19b979075f8326129401ed1cb80",
+    "checkpoint_config_sha256": "21dc57233d4664eccd9734f5d46563a3716ff88dea5be0d33483fc2df9ce1482",
+    "documents_sha256": "9793e4e27d2dead2063c5bc4ed6f0769e1991e13b80fc68f47ee65f033883b10",
+    "local_ids": [
+      "wt-train-0-616-prefix"
+    ],
+    "prompt": 8,
+    "generate": 2,
+    "batch": 1
+  },
+  "passed": true,
+  "quality": {
+    "native": {
+      "nll": 6.222987174987793,
+      "correct": 3,
+      "tokens": 8,
+      "generated_token_ids_by_sequence": [
+        [
+          9901,
+          2387
+        ]
+      ]
+    },
+    "grouped_bf16": {
+      "nll": 6.215283393859863,
+      "correct": 3,
+      "tokens": 8,
+      "ref_logit_squared_error": 3637.719363731333,
+      "logit_elements": 402432,
+      "logit_rmse": 0.09507543966150885,
+      "routing_missed_and_total": [
+        5,
+        1024
+      ],
+      "generated_token_ids_by_sequence": [
+        [
+          9901,
+          2387
+        ]
+      ],
+      "generated_exact_positions_vs_native": 2,
+      "local_dispatch_bytes_including_padding": 591448,
+      "local_return_bytes": 592128,
+      "local_count_exchange_bytes": 256,
+      "local_peak_ledger_bytes": 0,
+      "grouped_parity": null
+    },
+    "rotated2": {
+      "nll": 6.295987129211426,
+      "correct": 3,
+      "tokens": 8,
+      "ref_logit_squared_error": 226147.2964378895,
+      "logit_elements": 402432,
+      "logit_rmse": 0.7496342945167257,
+      "routing_missed_and_total": [
+        57,
+        1024
+      ],
+      "generated_token_ids_by_sequence": [
+        [
+          9901,
+          2387
+        ]
+      ],
+      "generated_exact_positions_vs_native": 2,
+      "local_dispatch_bytes_including_padding": 591448,
+      "local_return_bytes": 112896,
+      "local_count_exchange_bytes": 256,
+      "local_peak_ledger_bytes": 0,
+      "grouped_parity": null
+    },
+    "p3_ordinary": {
+      "nll": 6.111083984375,
+      "correct": 3,
+      "tokens": 8,
+      "ref_logit_squared_error": 97399.7584075907,
+      "logit_elements": 402432,
+      "logit_rmse": 0.49196327768453296,
+      "routing_missed_and_total": [
+        41,
+        1024
+      ],
+      "generated_token_ids_by_sequence": [
+        [
+          9901,
+          10
+        ]
+      ],
+      "generated_exact_positions_vs_native": 1,
+      "local_dispatch_bytes_including_padding": 591448,
+      "local_return_bytes": 131328,
+      "local_count_exchange_bytes": 256,
+      "local_peak_ledger_bytes": 0,
+      "grouped_parity": null
+    },
+    "shared32_p3_stateless": {
+      "nll": 6.3298115730285645,
+      "correct": 3,
+      "tokens": 8,
+      "ref_logit_squared_error": 69501.36594253182,
+      "logit_elements": 402432,
+      "logit_rmse": 0.4155759597428216,
+      "routing_missed_and_total": [
+        36,
+        1024
+      ],
+      "generated_token_ids_by_sequence": [
+        [
+          9901,
+          10
+        ]
+      ],
+      "generated_exact_positions_vs_native": 1,
+      "local_dispatch_bytes_including_padding": 595584,
+      "local_return_bytes": 131328,
+      "local_count_exchange_bytes": 256,
+      "local_peak_ledger_bytes": 0,
+      "grouped_parity": null
+    },
+    "fit4_ordinary": {
+      "nll": 6.26739501953125,
+      "correct": 3,
+      "tokens": 8,
+      "ref_logit_squared_error": 41298.52348480339,
+      "logit_elements": 402432,
+      "logit_rmse": 0.32034725648025014,
+      "routing_missed_and_total": [
+        26,
+        1024
+      ],
+      "generated_token_ids_by_sequence": [
+        [
+          9901,
+          2387
+        ]
+      ],
+      "generated_exact_positions_vs_native": 2,
+      "local_dispatch_bytes_including_padding": 591448,
+      "local_return_bytes": 186624,
+      "local_count_exchange_bytes": 256,
+      "local_peak_ledger_bytes": 0,
+      "grouped_parity": null
+    },
+    "shared32_fit4_single": {
+      "nll": 6.194870471954346,
+      "correct": 3,
+      "tokens": 8,
+      "ref_logit_squared_error": 13901.108609639567,
+      "logit_elements": 402432,
+      "logit_rmse": 0.1858568040035256,
+      "routing_missed_and_total": [
+        11,
+        1024
+      ],
+      "generated_token_ids_by_sequence": [
+        [
+          9901,
+          2387
+        ]
+      ],
+      "generated_exact_positions_vs_native": 2,
+      "local_dispatch_bytes_including_padding": 591448,
+      "local_return_bytes": 186624,
+      "local_count_exchange_bytes": 256,
+      "local_peak_ledger_bytes": 16896,
+      "grouped_parity": null
+    },
+    "shared32_single_owner": {
+      "nll": 6.167890548706055,
+      "correct": 2,
+      "tokens": 8,
+      "ref_logit_squared_error": 133923.5723411505,
+      "logit_elements": 402432,
+      "logit_rmse": 0.5768757183646136,
+      "routing_missed_and_total": [
+        43,
+        1024
+      ],
+      "generated_token_ids_by_sequence": [
+        [
+          9901,
+          10
+        ]
+      ],
+      "generated_exact_positions_vs_native": 1,
+      "local_dispatch_bytes_including_padding": 591448,
+      "local_return_bytes": 112896,
+      "local_count_exchange_bytes": 256,
+      "local_peak_ledger_bytes": 16896,
+      "grouped_parity": null
+    },
+    "fp32_residual": {
+      "nll": 6.215283393859863,
+      "correct": 3,
+      "tokens": 8,
+      "ref_logit_squared_error": 3637.719363731333,
+      "logit_elements": 402432,
+      "logit_rmse": 0.09507543966150885,
+      "routing_missed_and_total": [
+        5,
+        1024
+      ],
+      "generated_token_ids_by_sequence": [
+        [
+          9901,
+          2387
+        ]
+      ],
+      "generated_exact_positions_vs_native": 2,
+      "local_dispatch_bytes_including_padding": 591448,
+      "local_return_bytes": 1181952,
+      "local_count_exchange_bytes": 256,
+      "local_peak_ledger_bytes": 0,
+      "grouped_parity": true
+    }
+  },
+  "measurement": {},
+  "aggregate_token_counts_for_timing": 2,
+  "scope": "Complete live eager HF model, one request shard per rank, fixed-length greedy decode with KV cache."
+}

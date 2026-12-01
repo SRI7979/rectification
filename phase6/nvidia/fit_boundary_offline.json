@@ -1,0 +1,171 @@
+{
+  "scope": "Offline compilation, no device launch",
+  "source": {
+    "phase6/nvidia/device_codec.py": "5d0c1158caa504bca59b968b6ad4c6a344e079b03d009b6578e070e6e3abf27d",
+    "phase6/nvidia/fit.cuh": "e4a0dda7c99166357bcaf77dc1855a4ce73b47cdda4f60a5caf718961127253c",
+    "phase6/nvidia/gate.py": "668d2e501cd69cd1832e3db036352969b8e87b7f35c98dbe1858402abc34947b",
+    "phase5/cuda/returns.cu": "d6c05c15bc8c2005b59fddc0006b98eaed011529d93074ecad9fa7c3613c8720",
+    "phase5/cuda_codec.py": "fe51148672eda11c5d4bb9b89084be7ec49c417b4fc400fec2c93e5e53373d07",
+    "phase6/nvidia/fit_boundary.py": "f395fcedadc2512dee8d6ad5b654df6448a6394e3063e74e5bacde8565fe14b3",
+    "phase6/nvidia/fit_boundary.cuh": "f173ccdef9e73b310c03167e44d1b3e29be2e26909cfae8b82db316ebba9a308",
+    "phase6/nvidia/rate_bench.py": "ec904ffd30a9aa826e71da63791608dba5c70ccf4b43f315d9764297ff646f2f"
+  },
+  "llvm": [
+    22,
+    1,
+    0
+  ],
+  "clang": "Apple clang version 17.0.0 (clang-1700.6.3.2)",
+  "modules": [
+    {
+      "sm": "sm_80",
+      "bits": 3,
+      "group": 32,
+      "history": 0,
+      "rot": 0,
+      "source": "a3d94a69ca07b6a5457aec6d107c4ea631183a3082ef9d6cb90f407709d64da9",
+      "ptx": "a30f59d2b3d5225bea668d0eca446fe36cb0345be58901053d51fb0bf0170edb",
+      "bytes": 23424,
+      "entries": [
+        "encode_returns",
+        "decode_returns",
+        "combine_returns"
+      ]
+    },
+    {
+      "sm": "sm_90",
+      "bits": 3,
+      "group": 32,
+      "history": 0,
+      "rot": 0,
+      "source": "a3d94a69ca07b6a5457aec6d107c4ea631183a3082ef9d6cb90f407709d64da9",
+      "ptx": "68a61c7d5dabd33f419359e6a948012c3c5464d4732c64822ba0ddc0d9fda01f",
+      "bytes": 23424,
+      "entries": [
+        "encode_returns",
+        "decode_returns",
+        "combine_returns"
+      ]
+    },
+    {
+      "sm": "sm_80",
+      "bits": 3,
+      "group": 32,
+      "history": 1,
+      "rot": 0,
+      "source": "a3d94a69ca07b6a5457aec6d107c4ea631183a3082ef9d6cb90f407709d64da9",
+      "ptx": "9130c7682c4e1c3255f35fce30f18343958939a612078a62bb8820c06c8b2f1b",
+      "bytes": 27471,
+      "entries": [
+        "encode_returns",
+        "decode_returns",
+        "combine_returns"
+      ]
+    },
+    {
+      "sm": "sm_90",
+      "bits": 3,
+      "group": 32,
+      "history": 1,
+      "rot": 0,
+      "source": "a3d94a69ca07b6a5457aec6d107c4ea631183a3082ef9d6cb90f407709d64da9",
+      "ptx": "0cd2bec1fb1fc19fdf929156bf7f3b9d487f84e2c72cf86da3cdf2cd42b7ef6b",
+      "bytes": 27471,
+      "entries": [
+        "encode_returns",
+        "decode_returns",
+        "combine_returns"
+      ]
+    },
+    {
+      "sm": "sm_80",
+      "bits": 3,
+      "group": 64,
+      "history": 0,
+      "rot": 128,
+      "source": "0f43bbbecb8f997afbd8d4fd8c298d2d39d75561ac5f18b7896ecc3d282691e1",
+      "ptx": "78870f5d0e9d7de71b723d4c73e24db42cbce0ac13054bacdf678029ed9b7a38",
+      "bytes": 34360,
+      "entries": [
+        "encode_returns",
+        "decode_returns",
+        "combine_returns"
+      ]
+    },
+    {
+      "sm": "sm_90",
+      "bits": 3,
+      "group": 64,
+      "history": 0,
+      "rot": 128,
+      "source": "0f43bbbecb8f997afbd8d4fd8c298d2d39d75561ac5f18b7896ecc3d282691e1",
+      "ptx": "5d5c9f394ec113d43e897173732972f382a6f048f8843d991c603b9e2cf4a919",
+      "bytes": 34360,
+      "entries": [
+        "encode_returns",
+        "decode_returns",
+        "combine_returns"
+      ]
+    },
+    {
+      "sm": "sm_80",
+      "bits": 4,
+      "group": 32,
+      "history": 0,
+      "rot": 0,
+      "source": "0f21d8a672386f459fd3f66f1eaab7643fb0bf24c30651adf56fc92ff3cd3612",
+      "ptx": "424d7c4f37197f4dfbed20145135ad04a5619b9172d4632e61ce9733f503c9d8",
+      "bytes": 23006,
+      "entries": [
+        "encode_returns",
+        "decode_returns",
+        "combine_returns"
+      ]
+    },
+    {
+      "sm": "sm_90",
+      "bits": 4,
+      "group": 32,
+      "history": 0,
+      "rot": 0,
+      "source": "0f21d8a672386f459fd3f66f1eaab7643fb0bf24c30651adf56fc92ff3cd3612",
+      "ptx": "e6d59fc3514649499e9455e6ee8714bc69c6ca86fa6ecf4451d3721cf3b785f7",
+      "bytes": 23006,
+      "entries": [
+        "encode_returns",
+        "decode_returns",
+        "combine_returns"
+      ]
+    },
+    {
+      "sm": "sm_80",
+      "bits": 4,
+      "group": 32,
+      "history": 1,
+      "rot": 0,
+      "source": "0f21d8a672386f459fd3f66f1eaab7643fb0bf24c30651adf56fc92ff3cd3612",
+      "ptx": "04403910998c16cc032ee1b5660f99b3589231771fec3070c8bfeb5ddba95909",
+      "bytes": 27054,
+      "entries": [
+        "encode_returns",
+        "decode_returns",
+        "combine_returns"
+      ]
+    },
+    {
+      "sm": "sm_90",
+      "bits": 4,
+      "group": 32,
+      "history": 1,
+      "rot": 0,
+      "source": "0f21d8a672386f459fd3f66f1eaab7643fb0bf24c30651adf56fc92ff3cd3612",
+      "ptx": "fd2709d319dbf8e4a037c9d12687ee0c74a841ab3bd163732f105f2b1f65ba6b",
+      "bytes": 27054,
+      "entries": [
+        "encode_returns",
+        "decode_returns",
+        "combine_returns"
+      ]
+    }
+  ]
+}

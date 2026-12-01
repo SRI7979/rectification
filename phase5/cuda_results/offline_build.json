@@ -1,0 +1,118 @@
+{
+  "evidence": "Offline compilation only, without CUDA driver launch or timing.",
+  "source_sha256": "d6c05c15bc8c2005b59fddc0006b98eaed011529d93074ecad9fa7c3613c8720",
+  "clang": "Apple clang version 17.0.0 (clang-1700.6.3.2)",
+  "llvmlite": "0.50.0",
+  "llvm": [
+    22,
+    1,
+    0
+  ],
+  "arch": "sm_80",
+  "flags": [
+    "-x",
+    "cuda",
+    "--cuda-device-only",
+    "-nocudainc",
+    "-nocudalib",
+    "--cuda-gpu-arch=sm_80",
+    "-std=c++17",
+    "-ffp-contract=off",
+    "-O2",
+    "-D__device__=__attribute__((device))",
+    "-D__forceinline__=inline __attribute__((always_inline))",
+    "-D__global__=__attribute__((global))",
+    "-D__shared__=__attribute__((shared))",
+    "-S",
+    "-emit-llvm"
+  ],
+  "modules": {
+    "fmt0_banks0": {
+      "bytes": 10968,
+      "sha256": "df9d89411e9c50d67f825a447f930afc43877346af9714bfb44f7edaa3421af2",
+      "entries": [
+        "encode_returns",
+        "decode_returns",
+        "combine_returns"
+      ],
+      "candidates": [
+        "grouped_bf16"
+      ]
+    },
+    "fmt1_banks0": {
+      "bytes": 20111,
+      "sha256": "ff4fda35a6386c328f6b7700152de5464bc74d24c9a7400140449095abb1a3f7",
+      "entries": [
+        "encode_returns",
+        "decode_returns",
+        "combine_returns"
+      ],
+      "candidates": [
+        "fitted2",
+        "shared32_plain"
+      ]
+    },
+    "fmt1_banks1": {
+      "bytes": 24312,
+      "sha256": "0bed712750f73090c2f574409c5539ea92ce715cc350103c0307e3ab5b9e2b83",
+      "entries": [
+        "encode_returns",
+        "decode_returns",
+        "combine_returns"
+      ],
+      "candidates": [
+        "phase3_cr",
+        "shared32_single",
+        "shared32_cr"
+      ]
+    },
+    "fmt2_banks0": {
+      "bytes": 22882,
+      "sha256": "ac4e841a1a31ead16bc90f86245e0246aa2c0abd0c79b1181333ae6979712d26",
+      "entries": [
+        "encode_returns",
+        "decode_returns",
+        "combine_returns"
+      ],
+      "candidates": [
+        "rotated2"
+      ]
+    },
+    "fmt2_banks2": {
+      "bytes": 29968,
+      "sha256": "db1407e78a05844b80d25474be64b59d7bd54dbf8a139b0ab365ba44f34ab63f",
+      "entries": [
+        "encode_returns",
+        "decode_returns",
+        "combine_returns"
+      ],
+      "candidates": [
+        "rotated_dual"
+      ]
+    },
+    "fmt3_banks0": {
+      "bytes": 27165,
+      "sha256": "bdfef5ebb85d536643a64ae65338f6c904b0a3648c68cfcea697078a29f11353",
+      "entries": [
+        "encode_returns",
+        "decode_returns",
+        "combine_returns"
+      ],
+      "candidates": [
+        "wide3_plain"
+      ]
+    },
+    "fmt3_banks1": {
+      "bytes": 31056,
+      "sha256": "60e33f3bd344ea3a9bcbd289df68bf035aebff34c12319d1bb0195b097dffba9",
+      "entries": [
+        "encode_returns",
+        "decode_returns",
+        "combine_returns"
+      ],
+      "candidates": [
+        "wide3_cr"
+      ]
+    }
+  }
+}

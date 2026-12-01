@@ -1,0 +1,42 @@
+{
+  "mock_http": {
+    "ids": {
+      "synthetic_targets": 3,
+      "loss_sum": 3.0,
+      "correct": 2
+    },
+    "granite_ids": {
+      "synthetic_targets": 4,
+      "loss_sum": 3.75,
+      "correct": 2
+    }
+  },
+  "physical_gpu_runs": 0,
+  "scope": "Source contract + loopback simulation",
+  "verified_sources": {
+    "modelopt_plugin": {
+      "url": "https://raw.githubusercontent.com/NVIDIA/Model-Optimizer/24d69646c08f8dcb78d24dab5f8f3ab312c66b0b/modelopt/torch/quantization/plugins/vllm.py",
+      "sha256": "a85b79617c20d1b7a03dffd3484953606e56e40805a1320541cf8518919c1a51"
+    },
+    "modelopt_readme": {
+      "url": "https://raw.githubusercontent.com/NVIDIA/Model-Optimizer/24d69646c08f8dcb78d24dab5f8f3ab312c66b0b/examples/vllm_serve/README.md",
+      "sha256": "228b18ceed8c743a0a72b9279bc362d8d7bc7760bab35f0db7e77653b56e2933"
+    },
+    "modelopt_launcher": {
+      "url": "https://raw.githubusercontent.com/NVIDIA/Model-Optimizer/24d69646c08f8dcb78d24dab5f8f3ab312c66b0b/examples/vllm_serve/vllm_serve_fakequant.py",
+      "sha256": "be168d96ee498199720503a8ef83b4209080267a132a3f721f3abab50868a58f"
+    },
+    "vllm_protocol": {
+      "url": "https://raw.githubusercontent.com/vllm-project/vllm/ee0da84ab9e04ac7610e28580af62c365e898389/vllm/entrypoints/openai/completion/protocol.py",
+      "sha256": "d971ddc235cb65134f102ec1d5a58bf087db4edc246262b09488b0bbd301c3b1"
+    },
+    "vllm_serving": {
+      "url": "https://raw.githubusercontent.com/vllm-project/vllm/ee0da84ab9e04ac7610e28580af62c365e898389/vllm/entrypoints/openai/completion/serving.py",
+      "sha256": "582b866dacfc74615428b89169a8fa948a4aa7326bec5a2a79455da6f50b2a90"
+    },
+    "vllm_logprobs": {
+      "url": "https://raw.githubusercontent.com/vllm-project/vllm/ee0da84ab9e04ac7610e28580af62c365e898389/vllm/logprobs.py",
+      "sha256": "8aa02890e5f4a5d8b35cff4668bba2993604b206c5e2aae14aedd0f552712bd0"
+    }
+  }
+}

@@ -1,0 +1,51 @@
+[
+  {
+    "key": "model.embed_tokens.weight",
+    "shard": "model-00001-of-00006.safetensors",
+    "offset": 51511296,
+    "values": 1024,
+    "identical": true
+  },
+  {
+    "key": "model.layers.2.self_attn.q_proj.weight",
+    "shard": "model-00001-of-00006.safetensors",
+    "offset": 2097152,
+    "values": 1024,
+    "identical": true
+  },
+  {
+    "key": "model.layers.5.mlp.gate.weight",
+    "shard": "model-00002-of-00006.safetensors",
+    "offset": 65536,
+    "values": 1024,
+    "identical": true
+  },
+  {
+    "key": "model.layers.8.mlp.experts.35.down_proj.weight",
+    "shard": "model-00003-of-00006.safetensors",
+    "offset": 1048576,
+    "values": 1024,
+    "identical": true
+  },
+  {
+    "key": "model.layers.11.mlp.experts.19.up_proj.weight",
+    "shard": "model-00004-of-00006.safetensors",
+    "offset": 1048576,
+    "values": 1024,
+    "identical": true
+  },
+  {
+    "key": "model.layers.14.mlp.experts.63.gate_proj.weight",
+    "shard": "model-00006-of-00006.safetensors",
+    "offset": 1048576,
+    "values": 1024,
+    "identical": true
+  },
+  {
+    "key": "lm_head.weight",
+    "shard": "model-00006-of-00006.safetensors",
+    "offset": 51511296,
+    "values": 1024,
+    "identical": true
+  }
+]

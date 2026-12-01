@@ -1,0 +1,919 @@
+{
+  "passed": true,
+  "torch": "2.7.1",
+  "hashes": {
+    "phase5/metal/codec.metal": "29d7a4548bd4ef9dacad54f499557ac2bd4316f646286187f761185f4dfcb6b8",
+    "phase6/resident/device.metal": "39289d106332dbd47ddc9f4b50298293851b9936bce692ba70c996f2d8517a24",
+    "phase6/resident/device.py": "f142a574caa24ffad40874408ee67cc3e6363936911118f554e4fb4caf1c8dd1"
+  },
+  "rows": [
+    {
+      "model": "granite",
+      "arm": "grouped_bf16",
+      "layer": 0,
+      "tokens": 12,
+      "messages": 61,
+      "revisits": 0,
+      "external_reference_comparable": true,
+      "external_wire": {
+        "all_bytes_diff": 0
+      },
+      "external_output": {
+        "elements": 12288,
+        "changed": 0,
+        "max_abs": 0.0,
+        "relative_rms": 0.0
+      },
+      "rank_vs_same": {
+        "elements": 12288,
+        "changed": 0,
+        "max_abs": 0.0,
+        "relative_rms": 0.0
+      },
+      "gemm_rank_vs_same": {
+        "elements": 12288,
+        "changed": 0,
+        "max_abs": 0.0,
+        "relative_rms": 0.0
+      },
+      "all_sender_packets_history_equal": true,
+      "gate_decisions": [
+        0
+      ],
+      "independent_sender_and_owner_agree": false,
+      "permuted_arrivals_checked": false
+    },
+    {
+      "model": "granite",
+      "arm": "grouped_bf16",
+      "layer": 5,
+      "tokens": 12,
+      "messages": 59,
+      "revisits": 40,
+      "external_reference_comparable": true,
+      "external_wire": {
+        "all_bytes_diff": 0
+      },
+      "external_output": {
+        "elements": 12288,
+        "changed": 0,
+        "max_abs": 0.0,
+        "relative_rms": 0.0
+      },
+      "rank_vs_same": {
+        "elements": 12288,
+        "changed": 0,
+        "max_abs": 0.0,
+        "relative_rms": 0.0
+      },
+      "gemm_rank_vs_same": {
+        "elements": 12288,
+        "changed": 0,
+        "max_abs": 0.0,
+        "relative_rms": 0.0
+      },
+      "all_sender_packets_history_equal": true,
+      "gate_decisions": [
+        0
+      ],
+      "independent_sender_and_owner_agree": false,
+      "permuted_arrivals_checked": false
+    },
+    {
+      "model": "granite",
+      "arm": "grouped_bf16",
+      "layer": 8,
+      "tokens": 12,
+      "messages": 54,
+      "revisits": 53,
+      "external_reference_comparable": true,
+      "external_wire": {
+        "all_bytes_diff": 0
+      },
+      "external_output": {
+        "elements": 12288,
+        "changed": 0,
+        "max_abs": 0.0,
+        "relative_rms": 0.0
+      },
+      "rank_vs_same": {
+        "elements": 12288,
+        "changed": 0,
+        "max_abs": 0.0,
+        "relative_rms": 0.0
+      },
+      "gemm_rank_vs_same": {
+        "elements": 12288,
+        "changed": 0,
+        "max_abs": 0.0,
+        "relative_rms": 0.0
+      },
+      "all_sender_packets_history_equal": true,
+      "gate_decisions": [
+        0
+      ],
+      "independent_sender_and_owner_agree": false,
+      "permuted_arrivals_checked": false
+    },
+    {
+      "model": "granite",
+      "arm": "rotated2",
+      "layer": 0,
+      "tokens": 12,
+      "messages": 61,
+      "revisits": 0,
+      "external_reference_comparable": true,
+      "external_wire": {
+        "header_diff": 0,
+        "codes_diff": 0,
+        "parameter_diff": 0
+      },
+      "external_output": {
+        "elements": 12288,
+        "changed": 0,
+        "max_abs": 0.0,
+        "relative_rms": 0.0
+      },
+      "rank_vs_same": {
+        "elements": 12288,
+        "changed": 0,
+        "max_abs": 0.0,
+        "relative_rms": 0.0
+      },
+      "gemm_rank_vs_same": {
+        "elements": 12288,
+        "changed": 0,
+        "max_abs": 0.0,
+        "relative_rms": 0.0
+      },
+      "all_sender_packets_history_equal": true,
+      "gate_decisions": [
+        0
+      ],
+      "independent_sender_and_owner_agree": false,
+      "permuted_arrivals_checked": false
+    },
+    {
+      "model": "granite",
+      "arm": "rotated2",
+      "layer": 5,
+      "tokens": 12,
+      "messages": 59,
+      "revisits": 40,
+      "external_reference_comparable": true,
+      "external_wire": {
+        "header_diff": 0,
+        "codes_diff": 0,
+        "parameter_diff": 0
+      },
+      "external_output": {
+        "elements": 12288,
+        "changed": 0,
+        "max_abs": 0.0,
+        "relative_rms": 0.0
+      },
+      "rank_vs_same": {
+        "elements": 12288,
+        "changed": 0,
+        "max_abs": 0.0,
+        "relative_rms": 0.0
+      },
+      "gemm_rank_vs_same": {
+        "elements": 12288,
+        "changed": 0,
+        "max_abs": 0.0,
+        "relative_rms": 0.0
+      },
+      "all_sender_packets_history_equal": true,
+      "gate_decisions": [
+        0
+      ],
+      "independent_sender_and_owner_agree": false,
+      "permuted_arrivals_checked": false
+    },
+    {
+      "model": "granite",
+      "arm": "rotated2",
+      "layer": 8,
+      "tokens": 12,
+      "messages": 54,
+      "revisits": 53,
+      "external_reference_comparable": true,
+      "external_wire": {
+        "header_diff": 0,
+        "codes_diff": 0,
+        "parameter_diff": 0
+      },
+      "external_output": {
+        "elements": 12288,
+        "changed": 0,
+        "max_abs": 0.0,
+        "relative_rms": 0.0
+      },
+      "rank_vs_same": {
+        "elements": 12288,
+        "changed": 0,
+        "max_abs": 0.0,
+        "relative_rms": 0.0
+      },
+      "gemm_rank_vs_same": {
+        "elements": 12288,
+        "changed": 0,
+        "max_abs": 0.0,
+        "relative_rms": 0.0
+      },
+      "all_sender_packets_history_equal": true,
+      "gate_decisions": [
+        0
+      ],
+      "independent_sender_and_owner_agree": false,
+      "permuted_arrivals_checked": false
+    },
+    {
+      "model": "granite",
+      "arm": "shared32_plain",
+      "layer": 0,
+      "tokens": 12,
+      "messages": 61,
+      "revisits": 0,
+      "external_reference_comparable": true,
+      "external_wire": {
+        "header_diff": 0,
+        "codes_diff": 0,
+        "parameter_diff": 0
+      },
+      "external_output": {
+        "elements": 12288,
+        "changed": 0,
+        "max_abs": 0.0,
+        "relative_rms": 0.0
+      },
+      "rank_vs_same": {
+        "elements": 12288,
+        "changed": 0,
+        "max_abs": 0.0,
+        "relative_rms": 0.0
+      },
+      "gemm_rank_vs_same": {
+        "elements": 12288,
+        "changed": 0,
+        "max_abs": 0.0,
+        "relative_rms": 0.0
+      },
+      "all_sender_packets_history_equal": true,
+      "gate_decisions": [
+        0
+      ],
+      "independent_sender_and_owner_agree": true,
+      "permuted_arrivals_checked": true
+    },
+    {
+      "model": "granite",
+      "arm": "shared32_plain",
+      "layer": 5,
+      "tokens": 12,
+      "messages": 59,
+      "revisits": 40,
+      "external_reference_comparable": true,
+      "external_wire": {
+        "header_diff": 0,
+        "codes_diff": 0,
+        "parameter_diff": 0
+      },
+      "external_output": {
+        "elements": 12288,
+        "changed": 0,
+        "max_abs": 0.0,
+        "relative_rms": 0.0
+      },
+      "rank_vs_same": {
+        "elements": 12288,
+        "changed": 1,
+        "max_abs": 2.9802322387695312e-08,
+        "relative_rms": 3.654745343167898e-12
+      },
+      "gemm_rank_vs_same": {
+        "elements": 12288,
+        "changed": 0,
+        "max_abs": 0.0,
+        "relative_rms": 0.0
+      },
+      "all_sender_packets_history_equal": true,
+      "gate_decisions": [
+        0
+      ],
+      "independent_sender_and_owner_agree": true,
+      "permuted_arrivals_checked": true
+    },
+    {
+      "model": "granite",
+      "arm": "shared32_plain",
+      "layer": 8,
+      "tokens": 12,
+      "messages": 54,
+      "revisits": 53,
+      "external_reference_comparable": true,
+      "external_wire": {
+        "header_diff": 0,
+        "codes_diff": 0,
+        "parameter_diff": 0
+      },
+      "external_output": {
+        "elements": 12288,
+        "changed": 0,
+        "max_abs": 0.0,
+        "relative_rms": 0.0
+      },
+      "rank_vs_same": {
+        "elements": 12288,
+        "changed": 1,
+        "max_abs": 1.9073486328125e-06,
+        "relative_rms": 1.209580631211793e-07
+      },
+      "gemm_rank_vs_same": {
+        "elements": 12288,
+        "changed": 1,
+        "max_abs": 1.9073486328125e-06,
+        "relative_rms": 1.209580631211793e-07
+      },
+      "all_sender_packets_history_equal": true,
+      "gate_decisions": [
+        0,
+        4,
+        8
+      ],
+      "independent_sender_and_owner_agree": true,
+      "permuted_arrivals_checked": true
+    },
+    {
+      "model": "granite",
+      "arm": "shared32_single",
+      "layer": 0,
+      "tokens": 12,
+      "messages": 61,
+      "revisits": 0,
+      "external_reference_comparable": true,
+      "external_wire": {
+        "header_diff": 0,
+        "codes_diff": 0,
+        "parameter_diff": 0
+      },
+      "external_output": {
+        "elements": 12288,
+        "changed": 0,
+        "max_abs": 0.0,
+        "relative_rms": 0.0
+      },
+      "rank_vs_same": {
+        "elements": 12288,
+        "changed": 0,
+        "max_abs": 0.0,
+        "relative_rms": 0.0
+      },
+      "gemm_rank_vs_same": {
+        "elements": 12288,
+        "changed": 0,
+        "max_abs": 0.0,
+        "relative_rms": 0.0
+      },
+      "all_sender_packets_history_equal": true,
+      "gate_decisions": [
+        0
+      ],
+      "independent_sender_and_owner_agree": true,
+      "permuted_arrivals_checked": true
+    },
+    {
+      "model": "granite",
+      "arm": "shared32_single",
+      "layer": 5,
+      "tokens": 12,
+      "messages": 59,
+      "revisits": 40,
+      "external_reference_comparable": true,
+      "external_wire": {
+        "header_diff": 0,
+        "codes_diff": 0,
+        "parameter_diff": 0
+      },
+      "external_output": {
+        "elements": 12288,
+        "changed": 0,
+        "max_abs": 0.0,
+        "relative_rms": 0.0
+      },
+      "rank_vs_same": {
+        "elements": 12288,
+        "changed": 2,
+        "max_abs": 0.000244140625,
+        "relative_rms": 2.995421155560507e-08
+      },
+      "gemm_rank_vs_same": {
+        "elements": 12288,
+        "changed": 2,
+        "max_abs": 0.000244140625,
+        "relative_rms": 2.999801651526468e-08
+      },
+      "all_sender_packets_history_equal": true,
+      "gate_decisions": [
+        0
+      ],
+      "independent_sender_and_owner_agree": true,
+      "permuted_arrivals_checked": true
+    },
+    {
+      "model": "granite",
+      "arm": "shared32_single",
+      "layer": 8,
+      "tokens": 12,
+      "messages": 54,
+      "revisits": 53,
+      "external_reference_comparable": true,
+      "external_wire": {
+        "header_diff": 0,
+        "codes_diff": 0,
+        "parameter_diff": 0
+      },
+      "external_output": {
+        "elements": 12288,
+        "changed": 0,
+        "max_abs": 0.0,
+        "relative_rms": 0.0
+      },
+      "rank_vs_same": {
+        "elements": 12288,
+        "changed": 0,
+        "max_abs": 0.0,
+        "relative_rms": 0.0
+      },
+      "gemm_rank_vs_same": {
+        "elements": 12288,
+        "changed": 0,
+        "max_abs": 0.0,
+        "relative_rms": 0.0
+      },
+      "all_sender_packets_history_equal": true,
+      "gate_decisions": [
+        0,
+        4,
+        8
+      ],
+      "independent_sender_and_owner_agree": true,
+      "permuted_arrivals_checked": true
+    },
+    {
+      "model": "olmoe",
+      "arm": "grouped_bf16",
+      "layer": 0,
+      "tokens": 12,
+      "messages": 55,
+      "revisits": 0,
+      "external_reference_comparable": true,
+      "external_wire": {
+        "all_bytes_diff": 0
+      },
+      "external_output": {
+        "elements": 24576,
+        "changed": 0,
+        "max_abs": 0.0,
+        "relative_rms": 0.0
+      },
+      "rank_vs_same": {
+        "elements": 24576,
+        "changed": 0,
+        "max_abs": 0.0,
+        "relative_rms": 0.0
+      },
+      "gemm_rank_vs_same": {
+        "elements": 24576,
+        "changed": 0,
+        "max_abs": 0.0,
+        "relative_rms": 0.0
+      },
+      "all_sender_packets_history_equal": true,
+      "gate_decisions": [
+        0
+      ],
+      "independent_sender_and_owner_agree": false,
+      "permuted_arrivals_checked": false
+    },
+    {
+      "model": "olmoe",
+      "arm": "grouped_bf16",
+      "layer": 5,
+      "tokens": 12,
+      "messages": 58,
+      "revisits": 38,
+      "external_reference_comparable": true,
+      "external_wire": {
+        "all_bytes_diff": 0
+      },
+      "external_output": {
+        "elements": 24576,
+        "changed": 0,
+        "max_abs": 0.0,
+        "relative_rms": 0.0
+      },
+      "rank_vs_same": {
+        "elements": 24576,
+        "changed": 0,
+        "max_abs": 0.0,
+        "relative_rms": 0.0
+      },
+      "gemm_rank_vs_same": {
+        "elements": 24576,
+        "changed": 0,
+        "max_abs": 0.0,
+        "relative_rms": 0.0
+      },
+      "all_sender_packets_history_equal": true,
+      "gate_decisions": [
+        0
+      ],
+      "independent_sender_and_owner_agree": false,
+      "permuted_arrivals_checked": false
+    },
+    {
+      "model": "olmoe",
+      "arm": "grouped_bf16",
+      "layer": 8,
+      "tokens": 12,
+      "messages": 57,
+      "revisits": 52,
+      "external_reference_comparable": true,
+      "external_wire": {
+        "all_bytes_diff": 0
+      },
+      "external_output": {
+        "elements": 24576,
+        "changed": 0,
+        "max_abs": 0.0,
+        "relative_rms": 0.0
+      },
+      "rank_vs_same": {
+        "elements": 24576,
+        "changed": 0,
+        "max_abs": 0.0,
+        "relative_rms": 0.0
+      },
+      "gemm_rank_vs_same": {
+        "elements": 24576,
+        "changed": 0,
+        "max_abs": 0.0,
+        "relative_rms": 0.0
+      },
+      "all_sender_packets_history_equal": true,
+      "gate_decisions": [
+        0
+      ],
+      "independent_sender_and_owner_agree": false,
+      "permuted_arrivals_checked": false
+    },
+    {
+      "model": "olmoe",
+      "arm": "rotated2",
+      "layer": 0,
+      "tokens": 12,
+      "messages": 55,
+      "revisits": 0,
+      "external_reference_comparable": true,
+      "external_wire": {
+        "header_diff": 0,
+        "codes_diff": 0,
+        "parameter_diff": 0
+      },
+      "external_output": {
+        "elements": 24576,
+        "changed": 0,
+        "max_abs": 0.0,
+        "relative_rms": 0.0
+      },
+      "rank_vs_same": {
+        "elements": 24576,
+        "changed": 0,
+        "max_abs": 0.0,
+        "relative_rms": 0.0
+      },
+      "gemm_rank_vs_same": {
+        "elements": 24576,
+        "changed": 0,
+        "max_abs": 0.0,
+        "relative_rms": 0.0
+      },
+      "all_sender_packets_history_equal": true,
+      "gate_decisions": [
+        0
+      ],
+      "independent_sender_and_owner_agree": false,
+      "permuted_arrivals_checked": false
+    },
+    {
+      "model": "olmoe",
+      "arm": "rotated2",
+      "layer": 5,
+      "tokens": 12,
+      "messages": 58,
+      "revisits": 38,
+      "external_reference_comparable": true,
+      "external_wire": {
+        "header_diff": 0,
+        "codes_diff": 0,
+        "parameter_diff": 0
+      },
+      "external_output": {
+        "elements": 24576,
+        "changed": 0,
+        "max_abs": 0.0,
+        "relative_rms": 0.0
+      },
+      "rank_vs_same": {
+        "elements": 24576,
+        "changed": 0,
+        "max_abs": 0.0,
+        "relative_rms": 0.0
+      },
+      "gemm_rank_vs_same": {
+        "elements": 24576,
+        "changed": 0,
+        "max_abs": 0.0,
+        "relative_rms": 0.0
+      },
+      "all_sender_packets_history_equal": true,
+      "gate_decisions": [
+        0
+      ],
+      "independent_sender_and_owner_agree": false,
+      "permuted_arrivals_checked": false
+    },
+    {
+      "model": "olmoe",
+      "arm": "rotated2",
+      "layer": 8,
+      "tokens": 12,
+      "messages": 57,
+      "revisits": 52,
+      "external_reference_comparable": true,
+      "external_wire": {
+        "header_diff": 0,
+        "codes_diff": 0,
+        "parameter_diff": 0
+      },
+      "external_output": {
+        "elements": 24576,
+        "changed": 0,
+        "max_abs": 0.0,
+        "relative_rms": 0.0
+      },
+      "rank_vs_same": {
+        "elements": 24576,
+        "changed": 0,
+        "max_abs": 0.0,
+        "relative_rms": 0.0
+      },
+      "gemm_rank_vs_same": {
+        "elements": 24576,
+        "changed": 0,
+        "max_abs": 0.0,
+        "relative_rms": 0.0
+      },
+      "all_sender_packets_history_equal": true,
+      "gate_decisions": [
+        0
+      ],
+      "independent_sender_and_owner_agree": false,
+      "permuted_arrivals_checked": false
+    },
+    {
+      "model": "olmoe",
+      "arm": "shared32_plain",
+      "layer": 0,
+      "tokens": 12,
+      "messages": 55,
+      "revisits": 0,
+      "external_reference_comparable": true,
+      "external_wire": {
+        "header_diff": 0,
+        "codes_diff": 0,
+        "parameter_diff": 0
+      },
+      "external_output": {
+        "elements": 24576,
+        "changed": 0,
+        "max_abs": 0.0,
+        "relative_rms": 0.0
+      },
+      "rank_vs_same": {
+        "elements": 24576,
+        "changed": 2,
+        "max_abs": 4.76837158203125e-07,
+        "relative_rms": 6.577471935997892e-07
+      },
+      "gemm_rank_vs_same": {
+        "elements": 24576,
+        "changed": 7,
+        "max_abs": 1.52587890625e-05,
+        "relative_rms": 1.920126123877708e-05
+      },
+      "all_sender_packets_history_equal": true,
+      "gate_decisions": [
+        0
+      ],
+      "independent_sender_and_owner_agree": true,
+      "permuted_arrivals_checked": true
+    },
+    {
+      "model": "olmoe",
+      "arm": "shared32_plain",
+      "layer": 5,
+      "tokens": 12,
+      "messages": 58,
+      "revisits": 38,
+      "external_reference_comparable": true,
+      "external_wire": {
+        "header_diff": 0,
+        "codes_diff": 0,
+        "parameter_diff": 0
+      },
+      "external_output": {
+        "elements": 24576,
+        "changed": 0,
+        "max_abs": 0.0,
+        "relative_rms": 0.0
+      },
+      "rank_vs_same": {
+        "elements": 24576,
+        "changed": 4,
+        "max_abs": 6.103515625e-05,
+        "relative_rms": 4.667346001951955e-05
+      },
+      "gemm_rank_vs_same": {
+        "elements": 24576,
+        "changed": 4,
+        "max_abs": 1.1920928955078125e-07,
+        "relative_rms": 8.98111878200325e-08
+      },
+      "all_sender_packets_history_equal": true,
+      "gate_decisions": [
+        0
+      ],
+      "independent_sender_and_owner_agree": true,
+      "permuted_arrivals_checked": true
+    },
+    {
+      "model": "olmoe",
+      "arm": "shared32_plain",
+      "layer": 8,
+      "tokens": 12,
+      "messages": 57,
+      "revisits": 52,
+      "external_reference_comparable": true,
+      "external_wire": {
+        "header_diff": 0,
+        "codes_diff": 0,
+        "parameter_diff": 0
+      },
+      "external_output": {
+        "elements": 24576,
+        "changed": 0,
+        "max_abs": 0.0,
+        "relative_rms": 0.0
+      },
+      "rank_vs_same": {
+        "elements": 24576,
+        "changed": 1,
+        "max_abs": 2.384185791015625e-07,
+        "relative_rms": 6.951465536531032e-08
+      },
+      "gemm_rank_vs_same": {
+        "elements": 24576,
+        "changed": 1,
+        "max_abs": 2.384185791015625e-07,
+        "relative_rms": 6.951465536531032e-08
+      },
+      "all_sender_packets_history_equal": true,
+      "gate_decisions": [
+        0,
+        4,
+        8
+      ],
+      "independent_sender_and_owner_agree": true,
+      "permuted_arrivals_checked": true
+    },
+    {
+      "model": "olmoe",
+      "arm": "shared32_single",
+      "layer": 0,
+      "tokens": 12,
+      "messages": 55,
+      "revisits": 0,
+      "external_reference_comparable": true,
+      "external_wire": {
+        "header_diff": 0,
+        "codes_diff": 0,
+        "parameter_diff": 0
+      },
+      "external_output": {
+        "elements": 24576,
+        "changed": 0,
+        "max_abs": 0.0,
+        "relative_rms": 0.0
+      },
+      "rank_vs_same": {
+        "elements": 24576,
+        "changed": 2,
+        "max_abs": 4.76837158203125e-07,
+        "relative_rms": 6.577471935997892e-07
+      },
+      "gemm_rank_vs_same": {
+        "elements": 24576,
+        "changed": 7,
+        "max_abs": 1.52587890625e-05,
+        "relative_rms": 1.920126123877708e-05
+      },
+      "all_sender_packets_history_equal": true,
+      "gate_decisions": [
+        0
+      ],
+      "independent_sender_and_owner_agree": true,
+      "permuted_arrivals_checked": true
+    },
+    {
+      "model": "olmoe",
+      "arm": "shared32_single",
+      "layer": 5,
+      "tokens": 12,
+      "messages": 58,
+      "revisits": 38,
+      "external_reference_comparable": true,
+      "external_wire": {
+        "header_diff": 0,
+        "codes_diff": 0,
+        "parameter_diff": 0
+      },
+      "external_output": {
+        "elements": 24576,
+        "changed": 0,
+        "max_abs": 0.0,
+        "relative_rms": 0.0
+      },
+      "rank_vs_same": {
+        "elements": 24576,
+        "changed": 2,
+        "max_abs": 9.313225746154785e-10,
+        "relative_rms": 7.710402871730082e-10
+      },
+      "gemm_rank_vs_same": {
+        "elements": 24576,
+        "changed": 2,
+        "max_abs": 1.9073486328125e-06,
+        "relative_rms": 1.4123814935373957e-06
+      },
+      "all_sender_packets_history_equal": true,
+      "gate_decisions": [
+        0
+      ],
+      "independent_sender_and_owner_agree": true,
+      "permuted_arrivals_checked": true
+    },
+    {
+      "model": "olmoe",
+      "arm": "shared32_single",
+      "layer": 8,
+      "tokens": 12,
+      "messages": 57,
+      "revisits": 52,
+      "external_reference_comparable": true,
+      "external_wire": {
+        "header_diff": 0,
+        "codes_diff": 0,
+        "parameter_diff": 0
+      },
+      "external_output": {
+        "elements": 24576,
+        "changed": 0,
+        "max_abs": 0.0,
+        "relative_rms": 0.0
+      },
+      "rank_vs_same": {
+        "elements": 24576,
+        "changed": 1,
+        "max_abs": 2.384185791015625e-07,
+        "relative_rms": 6.943231056766308e-08
+      },
+      "gemm_rank_vs_same": {
+        "elements": 24576,
+        "changed": 5,
+        "max_abs": 7.62939453125e-06,
+        "relative_rms": 3.2395960261055734e-06
+      },
+      "all_sender_packets_history_equal": true,
+      "gate_decisions": [
+        0,
+        4,
+        8
+      ],
+      "independent_sender_and_owner_agree": true,
+      "permuted_arrivals_checked": true
+    }
+  ]
+}

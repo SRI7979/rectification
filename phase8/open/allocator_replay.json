@@ -1,0 +1,33 @@
+{
+  "status": "byte-identical on extracted public sources",
+  "sources": {
+    "phase8/open/allocate.py": "038f26da4dc89889cb78fdae80dd12e28bd28efe90d1ba86056c635f8ed46e8c",
+    "phase8/design/panels.py": "50367118e3cd50431ccf52a0b356db5e12cd29965c3d1af955c4cfc16e006d80",
+    "phase7/design/common.py": "051d627599fc5595d43b15936b87ce847dba3c43c20d71c5a5951f4b36007591",
+    "phase7/design/sample.py": "af84486e94ef3fcc1a81b388ac8294cebd9da0e8cbc5b02de383c7bbef6f9773",
+    "phase8/open/historical_exclusions.json": "8a39afd74faf4c5f9cbe90f3a8c942edeebf3a42df80e85d12f8fe66bc9fff02",
+    "phase8/open/historical_exclusions.bin": "ac66ec34c9c7937cad7a090f6946eb20b70487693a2981f8be28f681b3588272"
+  },
+  "historical_sources": 20,
+  "external_public_wikitext_parquets": 5,
+  "public_tokenizers": 2,
+  "historical_titles": 18802,
+  "historical_spans": 633183,
+  "panels": {
+    "confirmation": {
+      "records": 2048,
+      "generated_sha256": "38b2fc04e447b7dfa7b4e4a7e5b36240c4f189100de24d08a99af0e5a412db24",
+      "original_sha256": "38b2fc04e447b7dfa7b4e4a7e5b36240c4f189100de24d08a99af0e5a412db24"
+    },
+    "robust512": {
+      "records": 4,
+      "generated_sha256": "f46e52113a3ecbabc317811c4fdd65b177681f345eba5c92711d61b47aa67abb",
+      "original_sha256": "f46e52113a3ecbabc317811c4fdd65b177681f345eba5c92711d61b47aa67abb"
+    },
+    "robust2048": {
+      "records": 2,
+      "generated_sha256": "e5485215b04712bf2e93635eba0a682c741517cfadde8c879d6288e0a22d3af7",
+      "original_sha256": "e5485215b04712bf2e93635eba0a682c741517cfadde8c879d6288e0a22d3af7"
+    }
+  }
+}

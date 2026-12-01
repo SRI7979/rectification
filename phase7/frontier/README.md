@@ -1,0 +1,23 @@
+# WP1 · Live two-leg frontier experiment
+
+[F] Each BF16 model forward uses eight virtual expert owners. An activation leaving its home is serialized with a 16-byte routing header, one unsigned byte per selected expert, one BF16 gate per selected expert and the BF16 or E4M3FN payload. FP8 adds a two-byte scale per group of 128 coordinates. Local experts use the original BF16 activation. Remote experts consume only the reconstructed activation, apply their original BF16 gates and group their outputs by sender. The home keeps a separate predictor computation from its retained route and reconstructs the same FP8 dispatch from its known input. Following model layers receive the altered hidden states and route normally. [Live operator](model.py) · [Frozen dispatch implementation](../../phase6/sideinfo/protocol.py)
+
+[F] At each rate the four arms use one common return quantizer. Four bits use the fitted affine codec in groups of 64. Three bits add the established signed Hadamard transform of width 128 before fitting each group of 64. Each group transmits an FP16 scale and offset. The four arms use ordinary quantization, direct temporal CR, stateless shared rank-32 prediction, or both modifications. Temporal CR uses gain 0.75 and one q8 residual per token/sender pair. Each independent forward starts with empty history. The compiled-kernel and integer-predictor experiments have their own evidence and qualification. [Codec and state definitions](model.py) · [Packed return implementation](../../phase3/codec.py)
+
+[D] The low-bit return stride in bytes is 16 + db/8 + 4d/64. At 3 and 4 bits this gives 912 and 1,168 bytes on OLMoE and 464 and 592 on Granite. Joint FP8 returns cost 2,096 and 1,056 bytes. A dispatch-dependent message also pays the actual activation, routing and gate charges. Each arm counts sizes of its actual serialized buffers on its own trajectory. These are compact application bytes. Local copies, recipient count discovery, collective framing, alignment and link-layer traffic are outside the emulation. A different rank placement or transport ABI would change totals. [Reference buffer construction](../../phase6/sideinfo/layer.py)
+
+[F] The scoring unit is an article. Teacher forcing scores every next token after the first within the window, and dispatch/return counts include all valid positions in the forward pass. Outputs also record top-1 accuracy, route changes and logit RMSE against the grouped BF16 trajectory on precisely the same examples. The grouped baseline has a physical wire cost and may differ numerically from the original native summation. Each low-bit arm uses its own subsequent routes. Per-layer signal, prediction residual, quantization and reconstruction error sums are archived for mechanism analysis. Cell-level fidelity checks on development compare two independent runner implementations against historical results. [OLMoE development controls](checks/olmoe.json) · [Granite development controls](checks/granite.json)
+
+## Reproduction
+
+[F] Run from the repository root with the Phase 6 BF16 weight, tokenizer and predictor caches installed. Use a separate workspace copy to rerun writers after sealing. Repeated completed batches check their input, configuration and implementation hashes. Separate workers own disjoint global batch indices. Only one checkpoint is loaded at a time across an automatically managed cohort. Setting `--through` stops after a registered look and preserves the current decision. The coordinator checks the frozen design before invoking the next cohort and ends when the decision says to stop.
+
+```sh
+export PYTHONDONTWRITEBYTECODE=1 TOKENIZERS_PARALLELISM=false
+py="$HOME/Library/Caches/errorledger-env/bin/python"
+"$py" -B phase7/frontier/controls.py granite --threads 2
+"$py" -B phase7/frontier/controls.py olmoe --threads 2
+"$py" -B phase7/frontier/cohort.py --workers 2 --threads 2
+```
+
+[F] The `describe.py --look N` command reconstructs article counts, packet widths and totals from the independent records and draws the preregistered descriptive quality–bytes frontier on the first 64 articles for all ten arms on both architectures. If a longer complete paired prefix exists, the command draws a second figure for it. N must be the recorded stopping look. Run `report.py --look N` afterward for the full tables and decision bounds. The nominal paired intervals describe these samples. Confirmatory tests and all arm-specific panel sizes are read from the registered design analysis. [Descriptive verifier and plot](describe.py) · [Report generator](report.py) · [Study design](../design/PROTOCOL.md)

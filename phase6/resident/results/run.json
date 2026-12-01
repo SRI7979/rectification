@@ -1,0 +1,6347 @@
+{
+  "passed": true,
+  "sources": {
+    "phase5/metal/codec.metal": "29d7a4548bd4ef9dacad54f499557ac2bd4316f646286187f761185f4dfcb6b8",
+    "phase6/resident/device.metal": "39289d106332dbd47ddc9f4b50298293851b9936bce692ba70c996f2d8517a24",
+    "phase6/resident/device.py": "f142a574caa24ffad40874408ee67cc3e6363936911118f554e4fb4caf1c8dd1",
+    "live.py": "8f8f6ae7137623f3ee9215b65f5d28e9569ee66770232c61911596d402732c61",
+    "packet_check.py": "828faaa331ad6471ae09a6d51010752030a496a4823b881cc6e3edc47f6d6431",
+    "prior_resident": "5fe100138586fd691de7f66efcbc0754f58f4e0d1bf9ae198c1e90484e41520b"
+  },
+  "layers": 24,
+  "model": "",
+  "arms": [
+    "native/native",
+    "grouped_bf16/staged",
+    "grouped_bf16/same",
+    "rotated2/staged",
+    "rotated2/same",
+    "shared32_single/staged",
+    "shared32_single/weights_only",
+    "shared32_single/same",
+    "shared32_single/rank",
+    "shared32_single/gemm_rank"
+  ],
+  "install_B": 12582912,
+  "gemm_extra_B": 12582912,
+  "quality": [
+    {
+      "document": "wt-train-48-1569",
+      "inputs": [
+        29906,
+        225,
+        35,
+        42,
+        19705,
+        328,
+        322,
+        1884,
+        757,
+        285,
+        4798,
+        2876,
+        40663
+      ],
+      "scores": {
+        "native/native": {
+          "n": 12,
+          "nll_sum": 25.27315183193492,
+          "correct": 8,
+          "logit_sse": 0.0,
+          "logits": 589824,
+          "maxlogit": 0.0,
+          "route_n": 288,
+          "changes": 0,
+          "argmax_disagree": 0,
+          "greedy": [
+            40663,
+            312,
+            12260
+          ],
+          "matched_greedy": 3,
+          "comparator": "native/native",
+          "prefill_return_B": 0,
+          "copies": {}
+        },
+        "instrumented/native": {
+          "n": 12,
+          "nll_sum": 25.27315183193492,
+          "correct": 8,
+          "logit_sse": 0.0,
+          "logits": 589824,
+          "maxlogit": 0.0,
+          "route_n": 288,
+          "changes": 0,
+          "argmax_disagree": 0,
+          "greedy": [
+            40663,
+            312,
+            12260
+          ],
+          "matched_greedy": 3,
+          "comparator": "native/native",
+          "prefill_return_B": 0,
+          "copies": {}
+        },
+        "grouped_bf16/staged": {
+          "n": 12,
+          "nll_sum": 25.056657268340953,
+          "correct": 8,
+          "logit_sse": 0.0,
+          "logits": 589824,
+          "maxlogit": 0.0,
+          "route_n": 288,
+          "changes": 0,
+          "argmax_disagree": 0,
+          "greedy": [
+            40663,
+            312,
+            12260
+          ],
+          "matched_greedy": 3,
+          "comparator": "grouped_bf16/staged",
+          "prefill_return_B": 2978352,
+          "copies": {
+            "MPS_router_to_host_count_values_logical": 18432,
+            "MPS_to_host_slot_order": 21504,
+            "MPS_to_host_gate_weights": 5376,
+            "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+            "host_to_Metal_shared_buffer": 4481040,
+            "Metal_shared_buffer_to_host": 688128,
+            "host_to_MPS_combined_outputs": 688128
+          }
+        },
+        "grouped_bf16/same": {
+          "n": 12,
+          "nll_sum": 25.056657268340953,
+          "correct": 8,
+          "logit_sse": 0.0,
+          "logits": 589824,
+          "maxlogit": 0.0,
+          "route_n": 288,
+          "changes": 0,
+          "argmax_disagree": 0,
+          "greedy": [
+            40663,
+            312,
+            12260
+          ],
+          "matched_greedy": 3,
+          "comparator": "grouped_bf16/staged",
+          "prefill_return_B": 2978352,
+          "copies": {}
+        },
+        "rotated2/staged": {
+          "n": 12,
+          "nll_sum": 27.89702389839612,
+          "correct": 7,
+          "logit_sse": 0.0,
+          "logits": 589824,
+          "maxlogit": 0.0,
+          "route_n": 288,
+          "changes": 0,
+          "argmax_disagree": 0,
+          "greedy": [
+            40663,
+            312,
+            3982
+          ],
+          "matched_greedy": 3,
+          "comparator": "rotated2/staged",
+          "prefill_return_B": 576000,
+          "copies": {
+            "MPS_router_to_host_count_values_logical": 18432,
+            "MPS_to_host_slot_order": 21504,
+            "MPS_to_host_gate_weights": 5376,
+            "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+            "host_to_Metal_shared_buffer": 4470720,
+            "Metal_shared_buffer_to_host": 688128,
+            "host_to_MPS_combined_outputs": 688128
+          }
+        },
+        "rotated2/same": {
+          "n": 12,
+          "nll_sum": 27.89702389839612,
+          "correct": 7,
+          "logit_sse": 0.0,
+          "logits": 589824,
+          "maxlogit": 0.0,
+          "route_n": 288,
+          "changes": 0,
+          "argmax_disagree": 0,
+          "greedy": [
+            40663,
+            312,
+            3982
+          ],
+          "matched_greedy": 3,
+          "comparator": "rotated2/staged",
+          "prefill_return_B": 576000,
+          "copies": {}
+        },
+        "shared32_single/staged": {
+          "n": 12,
+          "nll_sum": 26.993029848410764,
+          "correct": 7,
+          "logit_sse": 0.0,
+          "logits": 589824,
+          "maxlogit": 0.0,
+          "route_n": 288,
+          "changes": 0,
+          "argmax_disagree": 0,
+          "greedy": [
+            40663,
+            312,
+            12260
+          ],
+          "matched_greedy": 3,
+          "comparator": "shared32_single/staged",
+          "prefill_return_B": 575600,
+          "copies": {
+            "MPS_router_to_host_count_values_logical": 18432,
+            "MPS_to_host_slot_order": 21504,
+            "MPS_to_host_gate_weights": 5376,
+            "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+            "MPS_to_host_predictor_inputs": 688128,
+            "host_to_Metal_shared_buffer": 46539984,
+            "Metal_shared_buffer_to_host": 688128,
+            "host_to_MPS_combined_outputs": 688128
+          }
+        },
+        "shared32_single/weights_only": {
+          "n": 12,
+          "nll_sum": 26.993029848410764,
+          "correct": 7,
+          "logit_sse": 0.0,
+          "logits": 589824,
+          "maxlogit": 0.0,
+          "route_n": 288,
+          "changes": 0,
+          "argmax_disagree": 0,
+          "greedy": [
+            40663,
+            312,
+            12260
+          ],
+          "matched_greedy": 3,
+          "comparator": "shared32_single/staged",
+          "prefill_return_B": 575600,
+          "copies": {
+            "MPS_router_to_host_count_values_logical": 18432,
+            "MPS_to_host_slot_order": 21504,
+            "MPS_to_host_gate_weights": 5376,
+            "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+            "MPS_to_host_predictor_inputs": 688128,
+            "host_to_Metal_shared_buffer": 8791248,
+            "Metal_shared_buffer_to_host": 688128,
+            "host_to_MPS_combined_outputs": 688128
+          }
+        },
+        "shared32_single/same": {
+          "n": 12,
+          "nll_sum": 26.993029848410764,
+          "correct": 7,
+          "logit_sse": 0.0,
+          "logits": 589824,
+          "maxlogit": 0.0,
+          "route_n": 288,
+          "changes": 0,
+          "argmax_disagree": 0,
+          "greedy": [
+            40663,
+            312,
+            12260
+          ],
+          "matched_greedy": 3,
+          "comparator": "shared32_single/staged",
+          "prefill_return_B": 575600,
+          "copies": {}
+        },
+        "shared32_single/rank": {
+          "n": 12,
+          "nll_sum": 26.390815583300817,
+          "correct": 8,
+          "logit_sse": 182691.6442008628,
+          "logits": 589824,
+          "maxlogit": 5.140625,
+          "route_n": 288,
+          "changes": 33,
+          "argmax_disagree": 2,
+          "greedy": [
+            40663,
+            312,
+            3982
+          ],
+          "matched_greedy": 2,
+          "comparator": "shared32_single/staged",
+          "prefill_return_B": 574800,
+          "copies": {}
+        },
+        "shared32_single/gemm_rank": {
+          "n": 12,
+          "nll_sum": 25.76768568437646,
+          "correct": 7,
+          "logit_sse": 251089.46091900094,
+          "logits": 589824,
+          "maxlogit": 4.421875,
+          "route_n": 288,
+          "changes": 56,
+          "argmax_disagree": 2,
+          "greedy": [
+            40663,
+            312,
+            3982
+          ],
+          "matched_greedy": 2,
+          "comparator": "shared32_single/staged",
+          "prefill_return_B": 576400,
+          "copies": {}
+        }
+      }
+    },
+    {
+      "document": "wt-train-49-2569",
+      "inputs": [
+        8309,
+        884,
+        2329,
+        10204,
+        21791,
+        2841,
+        2288,
+        645,
+        322,
+        10437,
+        23522,
+        9419,
+        432
+      ],
+      "scores": {
+        "native/native": {
+          "n": 12,
+          "nll_sum": 53.192408767384826,
+          "correct": 4,
+          "logit_sse": 0.0,
+          "logits": 589824,
+          "maxlogit": 0.0,
+          "route_n": 288,
+          "changes": 0,
+          "argmax_disagree": 0,
+          "greedy": [
+            432,
+            322,
+            225
+          ],
+          "matched_greedy": 3,
+          "comparator": "native/native",
+          "prefill_return_B": 0,
+          "copies": {}
+        },
+        "instrumented/native": {
+          "n": 12,
+          "nll_sum": 53.192408767384826,
+          "correct": 4,
+          "logit_sse": 0.0,
+          "logits": 589824,
+          "maxlogit": 0.0,
+          "route_n": 288,
+          "changes": 0,
+          "argmax_disagree": 0,
+          "greedy": [
+            432,
+            322,
+            225
+          ],
+          "matched_greedy": 3,
+          "comparator": "native/native",
+          "prefill_return_B": 0,
+          "copies": {}
+        },
+        "grouped_bf16/staged": {
+          "n": 12,
+          "nll_sum": 52.49855854640353,
+          "correct": 4,
+          "logit_sse": 0.0,
+          "logits": 589824,
+          "maxlogit": 0.0,
+          "route_n": 288,
+          "changes": 0,
+          "argmax_disagree": 0,
+          "greedy": [
+            432,
+            322,
+            225
+          ],
+          "matched_greedy": 3,
+          "comparator": "grouped_bf16/staged",
+          "prefill_return_B": 2945328,
+          "copies": {
+            "MPS_router_to_host_count_values_logical": 18432,
+            "MPS_to_host_slot_order": 21504,
+            "MPS_to_host_gate_weights": 5376,
+            "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+            "host_to_Metal_shared_buffer": 4443888,
+            "Metal_shared_buffer_to_host": 688128,
+            "host_to_MPS_combined_outputs": 688128
+          }
+        },
+        "grouped_bf16/same": {
+          "n": 12,
+          "nll_sum": 52.49855854640353,
+          "correct": 4,
+          "logit_sse": 0.0,
+          "logits": 589824,
+          "maxlogit": 0.0,
+          "route_n": 288,
+          "changes": 0,
+          "argmax_disagree": 0,
+          "greedy": [
+            432,
+            322,
+            225
+          ],
+          "matched_greedy": 3,
+          "comparator": "grouped_bf16/staged",
+          "prefill_return_B": 2945328,
+          "copies": {}
+        },
+        "rotated2/staged": {
+          "n": 12,
+          "nll_sum": 57.8606843938501,
+          "correct": 3,
+          "logit_sse": 0.0,
+          "logits": 589824,
+          "maxlogit": 0.0,
+          "route_n": 288,
+          "changes": 0,
+          "argmax_disagree": 0,
+          "greedy": [
+            432,
+            322,
+            225
+          ],
+          "matched_greedy": 3,
+          "comparator": "rotated2/staged",
+          "prefill_return_B": 568800,
+          "copies": {
+            "MPS_router_to_host_count_values_logical": 18432,
+            "MPS_to_host_slot_order": 21504,
+            "MPS_to_host_gate_weights": 5376,
+            "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+            "host_to_Metal_shared_buffer": 4439760,
+            "Metal_shared_buffer_to_host": 688128,
+            "host_to_MPS_combined_outputs": 688128
+          }
+        },
+        "rotated2/same": {
+          "n": 12,
+          "nll_sum": 57.8606843938501,
+          "correct": 3,
+          "logit_sse": 0.0,
+          "logits": 589824,
+          "maxlogit": 0.0,
+          "route_n": 288,
+          "changes": 0,
+          "argmax_disagree": 0,
+          "greedy": [
+            432,
+            322,
+            225
+          ],
+          "matched_greedy": 3,
+          "comparator": "rotated2/staged",
+          "prefill_return_B": 568800,
+          "copies": {}
+        },
+        "shared32_single/staged": {
+          "n": 12,
+          "nll_sum": 53.575426509347324,
+          "correct": 4,
+          "logit_sse": 0.0,
+          "logits": 589824,
+          "maxlogit": 0.0,
+          "route_n": 288,
+          "changes": 0,
+          "argmax_disagree": 0,
+          "greedy": [
+            432,
+            322,
+            225
+          ],
+          "matched_greedy": 3,
+          "comparator": "shared32_single/staged",
+          "prefill_return_B": 564400,
+          "copies": {
+            "MPS_router_to_host_count_values_logical": 18432,
+            "MPS_to_host_slot_order": 21504,
+            "MPS_to_host_gate_weights": 5376,
+            "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+            "MPS_to_host_predictor_inputs": 688128,
+            "host_to_Metal_shared_buffer": 46396640,
+            "Metal_shared_buffer_to_host": 688128,
+            "host_to_MPS_combined_outputs": 688128
+          }
+        },
+        "shared32_single/weights_only": {
+          "n": 12,
+          "nll_sum": 53.575426509347324,
+          "correct": 4,
+          "logit_sse": 0.0,
+          "logits": 589824,
+          "maxlogit": 0.0,
+          "route_n": 288,
+          "changes": 0,
+          "argmax_disagree": 0,
+          "greedy": [
+            432,
+            322,
+            225
+          ],
+          "matched_greedy": 3,
+          "comparator": "shared32_single/staged",
+          "prefill_return_B": 564400,
+          "copies": {
+            "MPS_router_to_host_count_values_logical": 18432,
+            "MPS_to_host_slot_order": 21504,
+            "MPS_to_host_gate_weights": 5376,
+            "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+            "MPS_to_host_predictor_inputs": 688128,
+            "host_to_Metal_shared_buffer": 8647904,
+            "Metal_shared_buffer_to_host": 688128,
+            "host_to_MPS_combined_outputs": 688128
+          }
+        },
+        "shared32_single/same": {
+          "n": 12,
+          "nll_sum": 53.575426509347324,
+          "correct": 4,
+          "logit_sse": 0.0,
+          "logits": 589824,
+          "maxlogit": 0.0,
+          "route_n": 288,
+          "changes": 0,
+          "argmax_disagree": 0,
+          "greedy": [
+            432,
+            322,
+            225
+          ],
+          "matched_greedy": 3,
+          "comparator": "shared32_single/staged",
+          "prefill_return_B": 564400,
+          "copies": {}
+        },
+        "shared32_single/rank": {
+          "n": 12,
+          "nll_sum": 53.575426509347324,
+          "correct": 4,
+          "logit_sse": 0.0,
+          "logits": 589824,
+          "maxlogit": 0.0,
+          "route_n": 288,
+          "changes": 0,
+          "argmax_disagree": 0,
+          "greedy": [
+            432,
+            322,
+            225
+          ],
+          "matched_greedy": 3,
+          "comparator": "shared32_single/staged",
+          "prefill_return_B": 564400,
+          "copies": {}
+        },
+        "shared32_single/gemm_rank": {
+          "n": 12,
+          "nll_sum": 51.10304787098082,
+          "correct": 4,
+          "logit_sse": 142187.6311594898,
+          "logits": 589824,
+          "maxlogit": 5.5390625,
+          "route_n": 288,
+          "changes": 67,
+          "argmax_disagree": 2,
+          "greedy": [
+            432,
+            322,
+            225
+          ],
+          "matched_greedy": 3,
+          "comparator": "shared32_single/staged",
+          "prefill_return_B": 566000,
+          "copies": {}
+        }
+      }
+    },
+    {
+      "document": "wt-train-50-6909",
+      "inputs": [
+        653,
+        7587,
+        328,
+        34592,
+        225,
+        36,
+        34,
+        35,
+        34,
+        638,
+        313,
+        16155,
+        5511,
+        328,
+        45540,
+        313,
+        1597,
+        13555,
+        10912,
+        544,
+        399,
+        10908,
+        34897,
+        4933,
+        362,
+        328,
+        2148,
+        3281,
+        225,
+        35,
+        810,
+        33022,
+        8085,
+        107,
+        47913,
+        36960,
+        544,
+        322,
+        11898,
+        225,
+        36,
+        2519,
+        1746,
+        328,
+        225,
+        36,
+        34,
+        34,
+        37
+      ],
+      "scores": {
+        "shared32_single/same": {
+          "n": 48,
+          "nll_sum": 139.60057827849855,
+          "correct": 20,
+          "logit_sse": 0.0,
+          "logits": 2359296,
+          "maxlogit": 0.0,
+          "route_n": 1152,
+          "changes": 0,
+          "argmax_disagree": 0,
+          "greedy": [
+            43
+          ],
+          "matched_greedy": 1,
+          "comparator": "shared32_single/same",
+          "prefill_return_B": 2312400,
+          "copies": {}
+        },
+        "shared32_single/rank": {
+          "n": 48,
+          "nll_sum": 141.94831117406514,
+          "correct": 19,
+          "logit_sse": 1628159.1093461723,
+          "logits": 2359296,
+          "maxlogit": 9.203125,
+          "route_n": 1152,
+          "changes": 231,
+          "argmax_disagree": 10,
+          "greedy": [
+            43
+          ],
+          "matched_greedy": 1,
+          "comparator": "shared32_single/same",
+          "prefill_return_B": 2316800,
+          "copies": {}
+        },
+        "shared32_single/gemm_rank": {
+          "n": 48,
+          "nll_sum": 140.60203329668315,
+          "correct": 19,
+          "logit_sse": 1802992.0180953145,
+          "logits": 2359296,
+          "maxlogit": 8.703125,
+          "route_n": 1152,
+          "changes": 374,
+          "argmax_disagree": 14,
+          "greedy": [
+            43
+          ],
+          "matched_greedy": 1,
+          "comparator": "shared32_single/same",
+          "prefill_return_B": 2315200,
+          "copies": {}
+        }
+      }
+    },
+    {
+      "document": "wt-train-51-386",
+      "inputs": [
+        310,
+        42812,
+        11716,
+        2685,
+        1717,
+        461,
+        15564,
+        821,
+        322,
+        20877,
+        432,
+        15449,
+        225,
+        37,
+        42,
+        39,
+        461,
+        489,
+        477,
+        31,
+        50,
+        225,
+        43,
+        36,
+        638,
+        701,
+        225,
+        36,
+        34,
+        35,
+        36,
+        1717,
+        8026,
+        839,
+        912,
+        83,
+        24506,
+        432,
+        11786,
+        8584,
+        308,
+        31500,
+        758,
+        829,
+        16453,
+        619,
+        5075,
+        619,
+        225
+      ],
+      "scores": {
+        "shared32_single/same": {
+          "n": 48,
+          "nll_sum": 163.19946156776024,
+          "correct": 20,
+          "logit_sse": 0.0,
+          "logits": 2359296,
+          "maxlogit": 0.0,
+          "route_n": 1152,
+          "changes": 0,
+          "argmax_disagree": 0,
+          "greedy": [
+            225
+          ],
+          "matched_greedy": 1,
+          "comparator": "shared32_single/same",
+          "prefill_return_B": 2308400,
+          "copies": {}
+        },
+        "shared32_single/rank": {
+          "n": 48,
+          "nll_sum": 159.55594227884907,
+          "correct": 21,
+          "logit_sse": 850919.5133072466,
+          "logits": 2359296,
+          "maxlogit": 5.765625,
+          "route_n": 1152,
+          "changes": 184,
+          "argmax_disagree": 3,
+          "greedy": [
+            225
+          ],
+          "matched_greedy": 1,
+          "comparator": "shared32_single/same",
+          "prefill_return_B": 2306800,
+          "copies": {}
+        },
+        "shared32_single/gemm_rank": {
+          "n": 48,
+          "nll_sum": 157.55766151316794,
+          "correct": 22,
+          "logit_sse": 1161668.9618241722,
+          "logits": 2359296,
+          "maxlogit": 6.203125,
+          "route_n": 1152,
+          "changes": 420,
+          "argmax_disagree": 7,
+          "greedy": [
+            225
+          ],
+          "matched_greedy": 1,
+          "comparator": "shared32_single/same",
+          "prefill_return_B": 2308800,
+          "copies": {}
+        }
+      }
+    },
+    {
+      "document": "wt-train-52-203",
+      "inputs": [
+        225,
+        35,
+        35,
+        1426,
+        808,
+        101,
+        638,
+        4389,
+        1597,
+        600,
+        3367,
+        30775,
+        328,
+        225,
+        35,
+        43,
+        41,
+        35,
+        1717,
+        461,
+        938,
+        1597,
+        2329,
+        8189,
+        3367,
+        477,
+        31,
+        50,
+        7758,
+        43209,
+        328,
+        225,
+        35,
+        43,
+        41,
+        34,
+        638,
+        4389,
+        29906,
+        544,
+        7758,
+        43209,
+        29444,
+        1785,
+        328,
+        4335,
+        225,
+        35,
+        43
+      ],
+      "scores": {
+        "shared32_single/same": {
+          "n": 48,
+          "nll_sum": 125.94426651874353,
+          "correct": 24,
+          "logit_sse": 0.0,
+          "logits": 2359296,
+          "maxlogit": 0.0,
+          "route_n": 1152,
+          "changes": 0,
+          "argmax_disagree": 0,
+          "greedy": [
+            43
+          ],
+          "matched_greedy": 1,
+          "comparator": "shared32_single/same",
+          "prefill_return_B": 2304800,
+          "copies": {}
+        },
+        "shared32_single/rank": {
+          "n": 48,
+          "nll_sum": 124.36671728157172,
+          "correct": 25,
+          "logit_sse": 1191706.4808685163,
+          "logits": 2359296,
+          "maxlogit": 5.703125,
+          "route_n": 1152,
+          "changes": 198,
+          "argmax_disagree": 5,
+          "greedy": [
+            43
+          ],
+          "matched_greedy": 1,
+          "comparator": "shared32_single/same",
+          "prefill_return_B": 2305600,
+          "copies": {}
+        },
+        "shared32_single/gemm_rank": {
+          "n": 48,
+          "nll_sum": 123.0325557169594,
+          "correct": 23,
+          "logit_sse": 1515018.2065765245,
+          "logits": 2359296,
+          "maxlogit": 6.5234375,
+          "route_n": 1152,
+          "changes": 342,
+          "argmax_disagree": 12,
+          "greedy": [
+            43
+          ],
+          "matched_greedy": 1,
+          "comparator": "shared32_single/same",
+          "prefill_return_B": 2310400,
+          "copies": {}
+        }
+      }
+    },
+    {
+      "document": "wt-train-53-5908",
+      "inputs": [
+        432,
+        4335,
+        358,
+        28026,
+        1708,
+        390,
+        417,
+        33233,
+        7614,
+        8880,
+        2953,
+        4528,
+        665,
+        87,
+        733,
+        225,
+        36,
+        8880,
+        225,
+        35,
+        810,
+        6697,
+        31273,
+        5209,
+        559,
+        742,
+        483,
+        328,
+        322,
+        45223,
+        390,
+        417,
+        1273,
+        16673,
+        322,
+        1158,
+        432,
+        322,
+        358,
+        28026,
+        1708,
+        390,
+        417,
+        810,
+        665,
+        87,
+        1741,
+        1258,
+        21566
+      ],
+      "scores": {
+        "shared32_single/same": {
+          "n": 48,
+          "nll_sum": 106.56896144166029,
+          "correct": 25,
+          "logit_sse": 0.0,
+          "logits": 2359296,
+          "maxlogit": 0.0,
+          "route_n": 1152,
+          "changes": 0,
+          "argmax_disagree": 0,
+          "greedy": [
+            44458
+          ],
+          "matched_greedy": 1,
+          "comparator": "shared32_single/same",
+          "prefill_return_B": 2304000,
+          "copies": {}
+        },
+        "shared32_single/rank": {
+          "n": 48,
+          "nll_sum": 104.36379673948417,
+          "correct": 26,
+          "logit_sse": 1437845.3692894948,
+          "logits": 2359296,
+          "maxlogit": 6.9609375,
+          "route_n": 1152,
+          "changes": 271,
+          "argmax_disagree": 4,
+          "greedy": [
+            44458
+          ],
+          "matched_greedy": 1,
+          "comparator": "shared32_single/same",
+          "prefill_return_B": 2310000,
+          "copies": {}
+        },
+        "shared32_single/gemm_rank": {
+          "n": 48,
+          "nll_sum": 105.00247404641095,
+          "correct": 26,
+          "logit_sse": 1518289.0171608152,
+          "logits": 2359296,
+          "maxlogit": 7.15625,
+          "route_n": 1152,
+          "changes": 361,
+          "argmax_disagree": 9,
+          "greedy": [
+            44458
+          ],
+          "matched_greedy": 1,
+          "comparator": "shared32_single/same",
+          "prefill_return_B": 2303600,
+          "copies": {}
+        }
+      }
+    },
+    {
+      "document": "wt-train-54-1478",
+      "inputs": [
+        619,
+        312,
+        420,
+        45566,
+        24070,
+        810,
+        8437,
+        888,
+        340,
+        277,
+        1118,
+        107,
+        16444,
+        6222,
+        322,
+        15883,
+        225,
+        35,
+        43,
+        34,
+        34,
+        101,
+        638,
+        4593,
+        322,
+        1133,
+        432,
+        343,
+        330,
+        2185,
+        100,
+        1525,
+        330,
+        101,
+        2815,
+        22268,
+        322,
+        323,
+        18749,
+        1717,
+        322,
+        24893,
+        1464,
+        4528,
+        14142,
+        477,
+        31,
+        50,
+        2834
+      ],
+      "scores": {
+        "shared32_single/same": {
+          "n": 48,
+          "nll_sum": 185.6473225119482,
+          "correct": 22,
+          "logit_sse": 0.0,
+          "logits": 2359296,
+          "maxlogit": 0.0,
+          "route_n": 1152,
+          "changes": 0,
+          "argmax_disagree": 0,
+          "greedy": [
+            31
+          ],
+          "matched_greedy": 1,
+          "comparator": "shared32_single/same",
+          "prefill_return_B": 2288000,
+          "copies": {}
+        },
+        "shared32_single/rank": {
+          "n": 48,
+          "nll_sum": 187.04349756777796,
+          "correct": 21,
+          "logit_sse": 1264086.427240516,
+          "logits": 2359296,
+          "maxlogit": 6.28125,
+          "route_n": 1152,
+          "changes": 303,
+          "argmax_disagree": 5,
+          "greedy": [
+            31
+          ],
+          "matched_greedy": 1,
+          "comparator": "shared32_single/same",
+          "prefill_return_B": 2298400,
+          "copies": {}
+        },
+        "shared32_single/gemm_rank": {
+          "n": 48,
+          "nll_sum": 182.04620177951952,
+          "correct": 20,
+          "logit_sse": 1447276.3036787058,
+          "logits": 2359296,
+          "maxlogit": 6.125,
+          "route_n": 1152,
+          "changes": 394,
+          "argmax_disagree": 8,
+          "greedy": [
+            31
+          ],
+          "matched_greedy": 1,
+          "comparator": "shared32_single/same",
+          "prefill_return_B": 2294800,
+          "copies": {}
+        }
+      }
+    },
+    {
+      "document": "wt-train-55-1909",
+      "inputs": [
+        10320,
+        372,
+        526,
+        7791,
+        40134,
+        330,
+        101,
+        345,
+        305,
+        493,
+        265,
+        3301,
+        432,
+        559,
+        481,
+        8278,
+        587,
+        265,
+        330,
+        101,
+        409,
+        808,
+        638,
+        20337,
+        316,
+        2243,
+        307,
+        623,
+        25090,
+        5567,
+        328,
+        322,
+        943,
+        2685,
+        15653,
+        299,
+        7791,
+        11169,
+        12535,
+        638,
+        203,
+        203,
+        8483,
+        570,
+        728,
+        619,
+        559,
+        278,
+        1525
+      ],
+      "scores": {
+        "shared32_single/same": {
+          "n": 48,
+          "nll_sum": 165.87339133419624,
+          "correct": 15,
+          "logit_sse": 0.0,
+          "logits": 2359296,
+          "maxlogit": 0.0,
+          "route_n": 1152,
+          "changes": 0,
+          "argmax_disagree": 0,
+          "greedy": [
+            587
+          ],
+          "matched_greedy": 1,
+          "comparator": "shared32_single/same",
+          "prefill_return_B": 2293600,
+          "copies": {}
+        },
+        "shared32_single/rank": {
+          "n": 48,
+          "nll_sum": 164.75868842397134,
+          "correct": 15,
+          "logit_sse": 1197420.727870121,
+          "logits": 2359296,
+          "maxlogit": 6.46875,
+          "route_n": 1152,
+          "changes": 345,
+          "argmax_disagree": 10,
+          "greedy": [
+            14914
+          ],
+          "matched_greedy": 0,
+          "comparator": "shared32_single/same",
+          "prefill_return_B": 2289600,
+          "copies": {}
+        },
+        "shared32_single/gemm_rank": {
+          "n": 48,
+          "nll_sum": 158.98080778325817,
+          "correct": 16,
+          "logit_sse": 1073445.7744899606,
+          "logits": 2359296,
+          "maxlogit": 5.71875,
+          "route_n": 1152,
+          "changes": 302,
+          "argmax_disagree": 5,
+          "greedy": [
+            587
+          ],
+          "matched_greedy": 1,
+          "comparator": "shared32_single/same",
+          "prefill_return_B": 2294800,
+          "copies": {}
+        }
+      }
+    },
+    {
+      "document": "wt-train-56-2313",
+      "inputs": [
+        322,
+        1214,
+        1694,
+        1597,
+        8380,
+        3128,
+        33869,
+        4838,
+        556,
+        25977,
+        638,
+        1348,
+        5964,
+        1169,
+        6518,
+        419,
+        283,
+        3528,
+        328,
+        322,
+        18926,
+        2082,
+        15306,
+        1717,
+        28333,
+        1717,
+        461,
+        13260,
+        11337,
+        43798,
+        2082,
+        461,
+        14854,
+        10737,
+        638,
+        203,
+        203,
+        1318,
+        2063,
+        1062,
+        18802,
+        322,
+        8019,
+        488,
+        1309,
+        6114,
+        2372,
+        20615,
+        20122
+      ],
+      "scores": {
+        "shared32_single/same": {
+          "n": 48,
+          "nll_sum": 149.34485890850206,
+          "correct": 18,
+          "logit_sse": 0.0,
+          "logits": 2359296,
+          "maxlogit": 0.0,
+          "route_n": 1152,
+          "changes": 0,
+          "argmax_disagree": 0,
+          "greedy": [
+            20122
+          ],
+          "matched_greedy": 1,
+          "comparator": "shared32_single/same",
+          "prefill_return_B": 2285600,
+          "copies": {}
+        },
+        "shared32_single/rank": {
+          "n": 48,
+          "nll_sum": 149.6530095348682,
+          "correct": 19,
+          "logit_sse": 1187537.5250401623,
+          "logits": 2359296,
+          "maxlogit": 6.748046875,
+          "route_n": 1152,
+          "changes": 226,
+          "argmax_disagree": 5,
+          "greedy": [
+            20122
+          ],
+          "matched_greedy": 1,
+          "comparator": "shared32_single/same",
+          "prefill_return_B": 2282400,
+          "copies": {}
+        },
+        "shared32_single/gemm_rank": {
+          "n": 48,
+          "nll_sum": 151.09938990279232,
+          "correct": 19,
+          "logit_sse": 1401322.1184285316,
+          "logits": 2359296,
+          "maxlogit": 7.734375,
+          "route_n": 1152,
+          "changes": 351,
+          "argmax_disagree": 5,
+          "greedy": [
+            20122
+          ],
+          "matched_greedy": 1,
+          "comparator": "shared32_single/same",
+          "prefill_return_B": 2284800,
+          "copies": {}
+        }
+      }
+    },
+    {
+      "document": "wt-train-57-1244",
+      "inputs": [
+        638,
+        886,
+        45462,
+        13260,
+        438,
+        32873,
+        477,
+        31,
+        50,
+        2099,
+        314,
+        461,
+        438,
+        1654,
+        436,
+        540,
+        2638,
+        299,
+        461,
+        1604,
+        312,
+        771,
+        10234,
+        5361,
+        14998,
+        638,
+        886,
+        323,
+        395,
+        8015,
+        438,
+        11870,
+        1361,
+        102,
+        1962,
+        1578,
+        1717,
+        461,
+        1597,
+        10303,
+        810,
+        570,
+        303,
+        6837,
+        551,
+        1088,
+        42217,
+        619,
+        313
+      ],
+      "scores": {
+        "shared32_single/same": {
+          "n": 48,
+          "nll_sum": 171.79297589563308,
+          "correct": 17,
+          "logit_sse": 0.0,
+          "logits": 2359296,
+          "maxlogit": 0.0,
+          "route_n": 1152,
+          "changes": 0,
+          "argmax_disagree": 0,
+          "greedy": [
+            312
+          ],
+          "matched_greedy": 1,
+          "comparator": "shared32_single/same",
+          "prefill_return_B": 2278000,
+          "copies": {}
+        },
+        "shared32_single/rank": {
+          "n": 48,
+          "nll_sum": 178.33991982414466,
+          "correct": 16,
+          "logit_sse": 981931.1757321716,
+          "logits": 2359296,
+          "maxlogit": 6.7734375,
+          "route_n": 1152,
+          "changes": 221,
+          "argmax_disagree": 10,
+          "greedy": [
+            7696
+          ],
+          "matched_greedy": 0,
+          "comparator": "shared32_single/same",
+          "prefill_return_B": 2279600,
+          "copies": {}
+        },
+        "shared32_single/gemm_rank": {
+          "n": 48,
+          "nll_sum": 172.80787929575175,
+          "correct": 16,
+          "logit_sse": 1137004.0469330573,
+          "logits": 2359296,
+          "maxlogit": 6.3515625,
+          "route_n": 1152,
+          "changes": 309,
+          "argmax_disagree": 11,
+          "greedy": [
+            7696
+          ],
+          "matched_greedy": 0,
+          "comparator": "shared32_single/same",
+          "prefill_return_B": 2275600,
+          "copies": {}
+        }
+      }
+    },
+    {
+      "document": "wt-train-58-755",
+      "inputs": [
+        867,
+        278,
+        623,
+        447,
+        3463,
+        23974,
+        461,
+        4211,
+        277,
+        424,
+        723,
+        372,
+        4719,
+        461,
+        17787,
+        322,
+        43652,
+        787,
+        9510,
+        372,
+        7279,
+        2953,
+        4528,
+        646,
+        18499,
+        299,
+        345,
+        47238,
+        11066,
+        6827,
+        638,
+        2894,
+        35142,
+        20158,
+        3251,
+        322,
+        42754,
+        787,
+        9510,
+        461,
+        4618,
+        2959,
+        1966,
+        372,
+        17787,
+        3026,
+        1717,
+        6700,
+        867
+      ],
+      "scores": {
+        "shared32_single/same": {
+          "n": 48,
+          "nll_sum": 170.40045469307057,
+          "correct": 18,
+          "logit_sse": 0.0,
+          "logits": 2359296,
+          "maxlogit": 0.0,
+          "route_n": 1152,
+          "changes": 0,
+          "argmax_disagree": 0,
+          "greedy": [
+            1226
+          ],
+          "matched_greedy": 1,
+          "comparator": "shared32_single/same",
+          "prefill_return_B": 2298400,
+          "copies": {}
+        },
+        "shared32_single/rank": {
+          "n": 48,
+          "nll_sum": 174.87802677554214,
+          "correct": 15,
+          "logit_sse": 982880.77435915,
+          "logits": 2359296,
+          "maxlogit": 6.3125,
+          "route_n": 1152,
+          "changes": 262,
+          "argmax_disagree": 11,
+          "greedy": [
+            788
+          ],
+          "matched_greedy": 0,
+          "comparator": "shared32_single/same",
+          "prefill_return_B": 2295200,
+          "copies": {}
+        },
+        "shared32_single/gemm_rank": {
+          "n": 48,
+          "nll_sum": 172.4165575487754,
+          "correct": 18,
+          "logit_sse": 1085504.6520114783,
+          "logits": 2359296,
+          "maxlogit": 6.796875,
+          "route_n": 1152,
+          "changes": 329,
+          "argmax_disagree": 10,
+          "greedy": [
+            8000
+          ],
+          "matched_greedy": 0,
+          "comparator": "shared32_single/same",
+          "prefill_return_B": 2295600,
+          "copies": {}
+        }
+      }
+    },
+    {
+      "document": "wt-train-59-1332",
+      "inputs": [
+        438,
+        8295,
+        30421,
+        318,
+        1991,
+        19383,
+        688,
+        6697,
+        15853,
+        1597,
+        11495,
+        1717,
+        1273,
+        25849,
+        554,
+        4965,
+        6517,
+        312,
+        10670,
+        14457,
+        308,
+        313,
+        35031,
+        328,
+        312,
+        17119,
+        5531,
+        313,
+        829,
+        638,
+        829,
+        203,
+        203,
+        48824,
+        912,
+        91,
+        330,
+        101,
+        1123,
+        18507,
+        1453,
+        821,
+        1471,
+        322,
+        11337,
+        265,
+        1597,
+        484,
+        3843
+      ],
+      "scores": {
+        "shared32_single/same": {
+          "n": 48,
+          "nll_sum": 176.8859036691663,
+          "correct": 18,
+          "logit_sse": 0.0,
+          "logits": 2359296,
+          "maxlogit": 0.0,
+          "route_n": 1152,
+          "changes": 0,
+          "argmax_disagree": 0,
+          "greedy": [
+            3843
+          ],
+          "matched_greedy": 1,
+          "comparator": "shared32_single/same",
+          "prefill_return_B": 2295200,
+          "copies": {}
+        },
+        "shared32_single/rank": {
+          "n": 48,
+          "nll_sum": 179.919638049672,
+          "correct": 20,
+          "logit_sse": 1306360.438084796,
+          "logits": 2359296,
+          "maxlogit": 6.984375,
+          "route_n": 1152,
+          "changes": 360,
+          "argmax_disagree": 7,
+          "greedy": [
+            3843
+          ],
+          "matched_greedy": 1,
+          "comparator": "shared32_single/same",
+          "prefill_return_B": 2294800,
+          "copies": {}
+        },
+        "shared32_single/gemm_rank": {
+          "n": 48,
+          "nll_sum": 181.57932717063218,
+          "correct": 18,
+          "logit_sse": 1251245.143226095,
+          "logits": 2359296,
+          "maxlogit": 6.60546875,
+          "route_n": 1152,
+          "changes": 371,
+          "argmax_disagree": 9,
+          "greedy": [
+            3843
+          ],
+          "matched_greedy": 1,
+          "comparator": "shared32_single/same",
+          "prefill_return_B": 2289600,
+          "copies": {}
+        }
+      }
+    }
+  ],
+  "timing": [
+    {
+      "document": "wt-train-48-1569",
+      "orders": [
+        [
+          "shared32_single/gemm_rank",
+          "shared32_single/rank",
+          "shared32_single/staged",
+          "rotated2/same",
+          "shared32_single/same",
+          "grouped_bf16/staged",
+          "grouped_bf16/same",
+          "shared32_single/weights_only",
+          "native/native",
+          "rotated2/staged"
+        ],
+        [
+          "rotated2/staged",
+          "grouped_bf16/same",
+          "shared32_single/rank",
+          "shared32_single/weights_only",
+          "rotated2/same",
+          "shared32_single/same",
+          "grouped_bf16/staged",
+          "shared32_single/gemm_rank",
+          "shared32_single/staged",
+          "native/native"
+        ],
+        [
+          "rotated2/staged",
+          "shared32_single/rank",
+          "shared32_single/weights_only",
+          "shared32_single/gemm_rank",
+          "grouped_bf16/same",
+          "native/native",
+          "shared32_single/same",
+          "rotated2/same",
+          "grouped_bf16/staged",
+          "shared32_single/staged"
+        ],
+        [
+          "rotated2/staged",
+          "grouped_bf16/staged",
+          "shared32_single/gemm_rank",
+          "native/native",
+          "shared32_single/same",
+          "shared32_single/staged",
+          "shared32_single/weights_only",
+          "rotated2/same",
+          "grouped_bf16/same",
+          "shared32_single/rank"
+        ],
+        [
+          "shared32_single/staged",
+          "shared32_single/same",
+          "shared32_single/weights_only",
+          "grouped_bf16/same",
+          "grouped_bf16/staged",
+          "rotated2/staged",
+          "native/native",
+          "shared32_single/rank",
+          "shared32_single/gemm_rank",
+          "rotated2/same"
+        ],
+        [
+          "shared32_single/staged",
+          "grouped_bf16/staged",
+          "native/native",
+          "shared32_single/gemm_rank",
+          "shared32_single/same",
+          "rotated2/same",
+          "shared32_single/weights_only",
+          "grouped_bf16/same",
+          "rotated2/staged",
+          "shared32_single/rank"
+        ],
+        [
+          "rotated2/same",
+          "shared32_single/weights_only",
+          "shared32_single/staged",
+          "grouped_bf16/staged",
+          "native/native",
+          "shared32_single/gemm_rank",
+          "grouped_bf16/same",
+          "shared32_single/rank",
+          "rotated2/staged",
+          "shared32_single/same"
+        ],
+        [
+          "shared32_single/same",
+          "native/native",
+          "rotated2/staged",
+          "grouped_bf16/staged",
+          "rotated2/same",
+          "shared32_single/rank",
+          "grouped_bf16/same",
+          "shared32_single/staged",
+          "shared32_single/gemm_rank",
+          "shared32_single/weights_only"
+        ],
+        [
+          "shared32_single/gemm_rank",
+          "shared32_single/same",
+          "shared32_single/rank",
+          "grouped_bf16/staged",
+          "shared32_single/staged",
+          "grouped_bf16/same",
+          "shared32_single/weights_only",
+          "rotated2/same",
+          "native/native",
+          "rotated2/staged"
+        ]
+      ],
+      "warmups": 3,
+      "repeats": 9,
+      "samples": {
+        "native/native": [
+          {
+            "request_ms": 237.1380419936031,
+            "step_ms": [
+              106.83958302251995,
+              65.05741714499891,
+              65.23833307437599
+            ],
+            "generated": [
+              40663,
+              312,
+              12260
+            ],
+            "wire": [
+              0,
+              0,
+              0
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3387883520
+          },
+          {
+            "request_ms": 255.63108292408288,
+            "step_ms": [
+              123.46525001339614,
+              65.70191704668105,
+              66.46024994552135
+            ],
+            "generated": [
+              40663,
+              312,
+              12260
+            ],
+            "wire": [
+              0,
+              0,
+              0
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3392339968
+          },
+          {
+            "request_ms": 275.2040000632405,
+            "step_ms": [
+              120.93800003640354,
+              85.26654099114239,
+              68.99679196067154
+            ],
+            "generated": [
+              40663,
+              312,
+              12260
+            ],
+            "wire": [
+              0,
+              0,
+              0
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3394174976
+          },
+          {
+            "request_ms": 268.0369580630213,
+            "step_ms": [
+              129.10120910964906,
+              68.84925020858645,
+              70.08391595445573
+            ],
+            "generated": [
+              40663,
+              312,
+              12260
+            ],
+            "wire": [
+              0,
+              0,
+              0
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3397713920
+          },
+          {
+            "request_ms": 268.73041689395905,
+            "step_ms": [
+              126.72162498347461,
+              71.54937507584691,
+              70.45579189434648
+            ],
+            "generated": [
+              40663,
+              312,
+              12260
+            ],
+            "wire": [
+              0,
+              0,
+              0
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3403087872
+          },
+          {
+            "request_ms": 248.26600006781518,
+            "step_ms": [
+              108.0680419690907,
+              70.14875020831823,
+              70.04625000990927
+            ],
+            "generated": [
+              40663,
+              312,
+              12260
+            ],
+            "wire": [
+              0,
+              0,
+              0
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3404791808
+          },
+          {
+            "request_ms": 253.50699992850423,
+            "step_ms": [
+              114.70504198223352,
+              69.52745793387294,
+              69.27137495949864
+            ],
+            "generated": [
+              40663,
+              312,
+              12260
+            ],
+            "wire": [
+              0,
+              0,
+              0
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3409248256
+          },
+          {
+            "request_ms": 268.0416661314666,
+            "step_ms": [
+              130.11479191482067,
+              69.35058417730033,
+              68.573750089854
+            ],
+            "generated": [
+              40663,
+              312,
+              12260
+            ],
+            "wire": [
+              0,
+              0,
+              0
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3410165760
+          },
+          {
+            "request_ms": 269.21420893631876,
+            "step_ms": [
+              129.85833291895688,
+              69.54991701059043,
+              69.8037080001086
+            ],
+            "generated": [
+              40663,
+              312,
+              12260
+            ],
+            "wire": [
+              0,
+              0,
+              0
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3416326144
+          }
+        ],
+        "grouped_bf16/staged": [
+          {
+            "request_ms": 405.93491587787867,
+            "step_ms": [
+              188.68995807133615,
+              108.06933301500976,
+              109.17279194109142
+            ],
+            "generated": [
+              40663,
+              312,
+              12260
+            ],
+            "wire": [
+              2978352,
+              255936,
+              251808
+            ],
+            "legacy_copies": {
+              "MPS_router_to_host_count_values_logical": 18432,
+              "MPS_to_host_slot_order": 21504,
+              "MPS_to_host_gate_weights": 5376,
+              "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+              "host_to_Metal_shared_buffer": 4481040,
+              "Metal_shared_buffer_to_host": 688128,
+              "host_to_MPS_combined_outputs": 688128
+            },
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3387097088
+          },
+          {
+            "request_ms": 385.58462518267334,
+            "step_ms": [
+              169.24595786258578,
+              105.98754184320569,
+              110.34883302636445
+            ],
+            "generated": [
+              40663,
+              312,
+              12260
+            ],
+            "wire": [
+              2978352,
+              255936,
+              251808
+            ],
+            "legacy_copies": {
+              "MPS_router_to_host_count_values_logical": 18432,
+              "MPS_to_host_slot_order": 21504,
+              "MPS_to_host_gate_weights": 5376,
+              "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+              "host_to_Metal_shared_buffer": 4481040,
+              "Metal_shared_buffer_to_host": 688128,
+              "host_to_MPS_combined_outputs": 688128
+            },
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3391553536
+          },
+          {
+            "request_ms": 384.4590410590172,
+            "step_ms": [
+              171.252166852355,
+              105.20504112355411,
+              107.9997078049928
+            ],
+            "generated": [
+              40663,
+              312,
+              12260
+            ],
+            "wire": [
+              2978352,
+              255936,
+              251808
+            ],
+            "legacy_copies": {
+              "MPS_router_to_host_count_values_logical": 18432,
+              "MPS_to_host_slot_order": 21504,
+              "MPS_to_host_gate_weights": 5376,
+              "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+              "host_to_Metal_shared_buffer": 4481040,
+              "Metal_shared_buffer_to_host": 688128,
+              "host_to_MPS_combined_outputs": 688128
+            },
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3395092480
+          },
+          {
+            "request_ms": 460.5632498860359,
+            "step_ms": [
+              186.34599982760847,
+              123.17108386196196,
+              151.04312496259809
+            ],
+            "generated": [
+              40663,
+              312,
+              12260
+            ],
+            "wire": [
+              2978352,
+              255936,
+              251808
+            ],
+            "legacy_copies": {
+              "MPS_router_to_host_count_values_logical": 18432,
+              "MPS_to_host_slot_order": 21504,
+              "MPS_to_host_gate_weights": 5376,
+              "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+              "host_to_Metal_shared_buffer": 4481040,
+              "Metal_shared_buffer_to_host": 688128,
+              "host_to_MPS_combined_outputs": 688128
+            },
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3397713920
+          },
+          {
+            "request_ms": 412.3075830284506,
+            "step_ms": [
+              181.4868338406086,
+              118.98262496106327,
+              111.83608300052583
+            ],
+            "generated": [
+              40663,
+              312,
+              12260
+            ],
+            "wire": [
+              2978352,
+              255936,
+              251808
+            ],
+            "legacy_copies": {
+              "MPS_router_to_host_count_values_logical": 18432,
+              "MPS_to_host_slot_order": 21504,
+              "MPS_to_host_gate_weights": 5376,
+              "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+              "host_to_Metal_shared_buffer": 4481040,
+              "Metal_shared_buffer_to_host": 688128,
+              "host_to_MPS_combined_outputs": 688128
+            },
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3402170368
+          },
+          {
+            "request_ms": 400.62666591256857,
+            "step_ms": [
+              154.0136670228094,
+              130.34987496212125,
+              116.26074998639524
+            ],
+            "generated": [
+              40663,
+              312,
+              12260
+            ],
+            "wire": [
+              2978352,
+              255936,
+              251808
+            ],
+            "legacy_copies": {
+              "MPS_router_to_host_count_values_logical": 18432,
+              "MPS_to_host_slot_order": 21504,
+              "MPS_to_host_gate_weights": 5376,
+              "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+              "host_to_Metal_shared_buffer": 4481040,
+              "Metal_shared_buffer_to_host": 688128,
+              "host_to_MPS_combined_outputs": 688128
+            },
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3404791808
+          },
+          {
+            "request_ms": 387.0557500049472,
+            "step_ms": [
+              142.73012499324977,
+              123.62774997018278,
+              120.69216696545482
+            ],
+            "generated": [
+              40663,
+              312,
+              12260
+            ],
+            "wire": [
+              2978352,
+              255936,
+              251808
+            ],
+            "legacy_copies": {
+              "MPS_router_to_host_count_values_logical": 18432,
+              "MPS_to_host_slot_order": 21504,
+              "MPS_to_host_gate_weights": 5376,
+              "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+              "host_to_Metal_shared_buffer": 4481040,
+              "Metal_shared_buffer_to_host": 688128,
+              "host_to_MPS_combined_outputs": 688128
+            },
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3409248256
+          },
+          {
+            "request_ms": 424.12541690282524,
+            "step_ms": [
+              164.67729210853577,
+              139.05558385886252,
+              120.38720911368728
+            ],
+            "generated": [
+              40663,
+              312,
+              12260
+            ],
+            "wire": [
+              2978352,
+              255936,
+              251808
+            ],
+            "legacy_copies": {
+              "MPS_router_to_host_count_values_logical": 18432,
+              "MPS_to_host_slot_order": 21504,
+              "MPS_to_host_gate_weights": 5376,
+              "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+              "host_to_Metal_shared_buffer": 4481040,
+              "Metal_shared_buffer_to_host": 688128,
+              "host_to_MPS_combined_outputs": 688128
+            },
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3411869696
+          },
+          {
+            "request_ms": 429.9604999832809,
+            "step_ms": [
+              189.26229211501777,
+              123.72679216787219,
+              116.96625011973083
+            ],
+            "generated": [
+              40663,
+              312,
+              12260
+            ],
+            "wire": [
+              2978352,
+              255936,
+              251808
+            ],
+            "legacy_copies": {
+              "MPS_router_to_host_count_values_logical": 18432,
+              "MPS_to_host_slot_order": 21504,
+              "MPS_to_host_gate_weights": 5376,
+              "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+              "host_to_Metal_shared_buffer": 4481040,
+              "Metal_shared_buffer_to_host": 688128,
+              "host_to_MPS_combined_outputs": 688128
+            },
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3414622208
+          }
+        ],
+        "grouped_bf16/same": [
+          {
+            "request_ms": 257.24654202349484,
+            "step_ms": [
+              123.24183410964906,
+              67.74912495166063,
+              66.25275011174381
+            ],
+            "generated": [
+              40663,
+              312,
+              12260
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3387097088
+          },
+          {
+            "request_ms": 255.70495799183846,
+            "step_ms": [
+              122.16770788654685,
+              67.16699991375208,
+              66.36754097416997
+            ],
+            "generated": [
+              40663,
+              312,
+              12260
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3389718528
+          },
+          {
+            "request_ms": 260.66445792093873,
+            "step_ms": [
+              128.21112503297627,
+              66.70075003057718,
+              65.74945896863937
+            ],
+            "generated": [
+              40663,
+              312,
+              12260
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3394174976
+          },
+          {
+            "request_ms": 261.6071670781821,
+            "step_ms": [
+              124.11320791579783,
+              67.51850014552474,
+              69.97270905412734
+            ],
+            "generated": [
+              40663,
+              312,
+              12260
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3399548928
+          },
+          {
+            "request_ms": 257.99108389765024,
+            "step_ms": [
+              123.27370792627335,
+              67.56320805288851,
+              67.15116603299975
+            ],
+            "generated": [
+              40663,
+              312,
+              12260
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3401252864
+          },
+          {
+            "request_ms": 233.7562080938369,
+            "step_ms": [
+              93.28479086980224,
+              70.12662501074374,
+              70.34224993549287
+            ],
+            "generated": [
+              40663,
+              312,
+              12260
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3405709312
+          },
+          {
+            "request_ms": 273.82400003261864,
+            "step_ms": [
+              131.201250012964,
+              72.16733298264444,
+              70.45233296230435
+            ],
+            "generated": [
+              40663,
+              312,
+              12260
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3409248256
+          },
+          {
+            "request_ms": 268.55433406308293,
+            "step_ms": [
+              127.76495912112296,
+              71.18554203771055,
+              69.60125011391938
+            ],
+            "generated": [
+              40663,
+              312,
+              12260
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3411869696
+          },
+          {
+            "request_ms": 273.02641700953245,
+            "step_ms": [
+              130.44754206202924,
+              71.25604199245572,
+              71.32075005210936
+            ],
+            "generated": [
+              40663,
+              312,
+              12260
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3415539712
+          }
+        ],
+        "rotated2/staged": [
+          {
+            "request_ms": 387.0158330537379,
+            "step_ms": [
+              171.83237499557436,
+              107.87195805460215,
+              107.30937495827675
+            ],
+            "generated": [
+              40663,
+              312,
+              3982
+            ],
+            "wire": [
+              576000,
+              48800,
+              48800
+            ],
+            "legacy_copies": {
+              "MPS_router_to_host_count_values_logical": 18432,
+              "MPS_to_host_slot_order": 21504,
+              "MPS_to_host_gate_weights": 5376,
+              "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+              "host_to_Metal_shared_buffer": 4470720,
+              "Metal_shared_buffer_to_host": 688128,
+              "host_to_MPS_combined_outputs": 688128
+            },
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3388801024
+          },
+          {
+            "request_ms": 398.16637500189245,
+            "step_ms": [
+              171.13362508825958,
+              119.91175008006394,
+              107.11879190057516
+            ],
+            "generated": [
+              40663,
+              312,
+              3982
+            ],
+            "wire": [
+              576000,
+              48800,
+              48800
+            ],
+            "legacy_copies": {
+              "MPS_router_to_host_count_values_logical": 18432,
+              "MPS_to_host_slot_order": 21504,
+              "MPS_to_host_gate_weights": 5376,
+              "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+              "host_to_Metal_shared_buffer": 4470720,
+              "Metal_shared_buffer_to_host": 688128,
+              "host_to_MPS_combined_outputs": 688128
+            },
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3389718528
+          },
+          {
+            "request_ms": 397.76879106648266,
+            "step_ms": [
+              175.875874934718,
+              111.85370804741979,
+              110.03591702319682
+            ],
+            "generated": [
+              40663,
+              312,
+              3982
+            ],
+            "wire": [
+              576000,
+              48800,
+              48800
+            ],
+            "legacy_copies": {
+              "MPS_router_to_host_count_values_logical": 18432,
+              "MPS_to_host_slot_order": 21504,
+              "MPS_to_host_gate_weights": 5376,
+              "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+              "host_to_Metal_shared_buffer": 4470720,
+              "Metal_shared_buffer_to_host": 688128,
+              "host_to_MPS_combined_outputs": 688128
+            },
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3393257472
+          },
+          {
+            "request_ms": 387.7342918422073,
+            "step_ms": [
+              163.526542019099,
+              110.63624988310039,
+              113.5664579924196
+            ],
+            "generated": [
+              40663,
+              312,
+              3982
+            ],
+            "wire": [
+              576000,
+              48800,
+              48800
+            ],
+            "legacy_copies": {
+              "MPS_router_to_host_count_values_logical": 18432,
+              "MPS_to_host_slot_order": 21504,
+              "MPS_to_host_gate_weights": 5376,
+              "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+              "host_to_Metal_shared_buffer": 4470720,
+              "Metal_shared_buffer_to_host": 688128,
+              "host_to_MPS_combined_outputs": 688128
+            },
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3396796416
+          },
+          {
+            "request_ms": 409.6222079824656,
+            "step_ms": [
+              177.37845913507044,
+              110.06887489929795,
+              122.17204202897847
+            ],
+            "generated": [
+              40663,
+              312,
+              3982
+            ],
+            "wire": [
+              576000,
+              48800,
+              48800
+            ],
+            "legacy_copies": {
+              "MPS_router_to_host_count_values_logical": 18432,
+              "MPS_to_host_slot_order": 21504,
+              "MPS_to_host_gate_weights": 5376,
+              "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+              "host_to_Metal_shared_buffer": 4470720,
+              "Metal_shared_buffer_to_host": 688128,
+              "host_to_MPS_combined_outputs": 688128
+            },
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3403087872
+          },
+          {
+            "request_ms": 437.5227091368288,
+            "step_ms": [
+              191.04208308272064,
+              122.31120793148875,
+              124.16470819152892
+            ],
+            "generated": [
+              40663,
+              312,
+              3982
+            ],
+            "wire": [
+              576000,
+              48800,
+              48800
+            ],
+            "legacy_copies": {
+              "MPS_router_to_host_count_values_logical": 18432,
+              "MPS_to_host_slot_order": 21504,
+              "MPS_to_host_gate_weights": 5376,
+              "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+              "host_to_Metal_shared_buffer": 4470720,
+              "Metal_shared_buffer_to_host": 688128,
+              "host_to_MPS_combined_outputs": 688128
+            },
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3406626816
+          },
+          {
+            "request_ms": 409.0882921591401,
+            "step_ms": [
+              187.38779099658132,
+              124.2298330180347,
+              97.46566601097584
+            ],
+            "generated": [
+              40663,
+              312,
+              3982
+            ],
+            "wire": [
+              576000,
+              48800,
+              48800
+            ],
+            "legacy_copies": {
+              "MPS_router_to_host_count_values_logical": 18432,
+              "MPS_to_host_slot_order": 21504,
+              "MPS_to_host_gate_weights": 5376,
+              "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+              "host_to_Metal_shared_buffer": 4470720,
+              "Metal_shared_buffer_to_host": 688128,
+              "host_to_MPS_combined_outputs": 688128
+            },
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3410165760
+          },
+          {
+            "request_ms": 420.85787490941584,
+            "step_ms": [
+              188.13954200595617,
+              122.91808309964836,
+              109.79024996049702
+            ],
+            "generated": [
+              40663,
+              312,
+              3982
+            ],
+            "wire": [
+              576000,
+              48800,
+              48800
+            ],
+            "legacy_copies": {
+              "MPS_router_to_host_count_values_logical": 18432,
+              "MPS_to_host_slot_order": 21504,
+              "MPS_to_host_gate_weights": 5376,
+              "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+              "host_to_Metal_shared_buffer": 4470720,
+              "Metal_shared_buffer_to_host": 688128,
+              "host_to_MPS_combined_outputs": 688128
+            },
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3411083264
+          },
+          {
+            "request_ms": 418.5593749862164,
+            "step_ms": [
+              186.16604199633002,
+              121.4897078461945,
+              110.89829192496836
+            ],
+            "generated": [
+              40663,
+              312,
+              3982
+            ],
+            "wire": [
+              576000,
+              48800,
+              48800
+            ],
+            "legacy_copies": {
+              "MPS_router_to_host_count_values_logical": 18432,
+              "MPS_to_host_slot_order": 21504,
+              "MPS_to_host_gate_weights": 5376,
+              "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+              "host_to_Metal_shared_buffer": 4470720,
+              "Metal_shared_buffer_to_host": 688128,
+              "host_to_MPS_combined_outputs": 688128
+            },
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3417243648
+          }
+        ],
+        "rotated2/same": [
+          {
+            "request_ms": 241.68741703033447,
+            "step_ms": [
+              108.55212504975498,
+              66.93883310072124,
+              66.1936670076102
+            ],
+            "generated": [
+              40663,
+              312,
+              3982
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3386179584
+          },
+          {
+            "request_ms": 225.54287500679493,
+            "step_ms": [
+              94.0114171244204,
+              65.35275001078844,
+              66.17616605944932
+            ],
+            "generated": [
+              40663,
+              312,
+              3982
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3390636032
+          },
+          {
+            "request_ms": 256.37225015088916,
+            "step_ms": [
+              122.85237479954958,
+              66.72116601839662,
+              66.79612514562905
+            ],
+            "generated": [
+              40663,
+              312,
+              3982
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3394174976
+          },
+          {
+            "request_ms": 272.375833010301,
+            "step_ms": [
+              129.67237504199147,
+              71.29029207862914,
+              71.4110410772264
+            ],
+            "generated": [
+              40663,
+              312,
+              3982
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3399548928
+          },
+          {
+            "request_ms": 277.23970799706876,
+            "step_ms": [
+              134.96208400465548,
+              71.74249994568527,
+              70.53229189477861
+            ],
+            "generated": [
+              40663,
+              312,
+              3982
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3403087872
+          },
+          {
+            "request_ms": 273.86220800690353,
+            "step_ms": [
+              129.99887485057116,
+              72.01362494379282,
+              71.84729096479714
+            ],
+            "generated": [
+              40663,
+              312,
+              3982
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3404791808
+          },
+          {
+            "request_ms": 200.476709054783,
+            "step_ms": [
+              82.99758401699364,
+              57.2114170063287,
+              60.265541076660156
+            ],
+            "generated": [
+              40663,
+              312,
+              3982
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3406626816
+          },
+          {
+            "request_ms": 249.94066590443254,
+            "step_ms": [
+              111.93799995817244,
+              69.23716701567173,
+              68.76291683875024
+            ],
+            "generated": [
+              40663,
+              312,
+              3982
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3411869696
+          },
+          {
+            "request_ms": 246.15637492388487,
+            "step_ms": [
+              104.297999991104,
+              70.66716579720378,
+              71.18895906023681
+            ],
+            "generated": [
+              40663,
+              312,
+              3982
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3416326144
+          }
+        ],
+        "shared32_single/staged": [
+          {
+            "request_ms": 448.25541717000306,
+            "step_ms": [
+              199.1909579373896,
+              126.61962490528822,
+              122.44245898909867
+            ],
+            "generated": [
+              40663,
+              312,
+              12260
+            ],
+            "wire": [
+              575600,
+              50000,
+              48800
+            ],
+            "legacy_copies": {
+              "MPS_router_to_host_count_values_logical": 18432,
+              "MPS_to_host_slot_order": 21504,
+              "MPS_to_host_gate_weights": 5376,
+              "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+              "MPS_to_host_predictor_inputs": 688128,
+              "host_to_Metal_shared_buffer": 46539984,
+              "Metal_shared_buffer_to_host": 688128,
+              "host_to_MPS_combined_outputs": 688128
+            },
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3386179584
+          },
+          {
+            "request_ms": 469.3875410594046,
+            "step_ms": [
+              202.68645812757313,
+              135.46191714704037,
+              131.23620813712478
+            ],
+            "generated": [
+              40663,
+              312,
+              12260
+            ],
+            "wire": [
+              575600,
+              50000,
+              48800
+            ],
+            "legacy_copies": {
+              "MPS_router_to_host_count_values_logical": 18432,
+              "MPS_to_host_slot_order": 21504,
+              "MPS_to_host_gate_weights": 5376,
+              "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+              "MPS_to_host_predictor_inputs": 688128,
+              "host_to_Metal_shared_buffer": 46539984,
+              "Metal_shared_buffer_to_host": 688128,
+              "host_to_MPS_combined_outputs": 688128
+            },
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3392339968
+          },
+          {
+            "request_ms": 449.65924997814,
+            "step_ms": [
+              199.36074991710484,
+              126.82229094207287,
+              123.47345915623009
+            ],
+            "generated": [
+              40663,
+              312,
+              12260
+            ],
+            "wire": [
+              575600,
+              50000,
+              48800
+            ],
+            "legacy_copies": {
+              "MPS_router_to_host_count_values_logical": 18432,
+              "MPS_to_host_slot_order": 21504,
+              "MPS_to_host_gate_weights": 5376,
+              "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+              "MPS_to_host_predictor_inputs": 688128,
+              "host_to_Metal_shared_buffer": 46539984,
+              "Metal_shared_buffer_to_host": 688128,
+              "host_to_MPS_combined_outputs": 688128
+            },
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3395878912
+          },
+          {
+            "request_ms": 424.49999996460974,
+            "step_ms": [
+              169.00929203256965,
+              142.69374986179173,
+              112.79379087500274
+            ],
+            "generated": [
+              40663,
+              312,
+              12260
+            ],
+            "wire": [
+              575600,
+              50000,
+              48800
+            ],
+            "legacy_copies": {
+              "MPS_router_to_host_count_values_logical": 18432,
+              "MPS_to_host_slot_order": 21504,
+              "MPS_to_host_gate_weights": 5376,
+              "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+              "MPS_to_host_predictor_inputs": 688128,
+              "host_to_Metal_shared_buffer": 46539984,
+              "Metal_shared_buffer_to_host": 688128,
+              "host_to_MPS_combined_outputs": 688128
+            },
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3398631424
+          },
+          {
+            "request_ms": 475.74612498283386,
+            "step_ms": [
+              198.31241597421467,
+              147.26237510330975,
+              130.16770803369582
+            ],
+            "generated": [
+              40663,
+              312,
+              12260
+            ],
+            "wire": [
+              575600,
+              50000,
+              48800
+            ],
+            "legacy_copies": {
+              "MPS_router_to_host_count_values_logical": 18432,
+              "MPS_to_host_slot_order": 21504,
+              "MPS_to_host_gate_weights": 5376,
+              "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+              "MPS_to_host_predictor_inputs": 688128,
+              "host_to_Metal_shared_buffer": 46539984,
+              "Metal_shared_buffer_to_host": 688128,
+              "host_to_MPS_combined_outputs": 688128
+            },
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3400335360
+          },
+          {
+            "request_ms": 465.112583944574,
+            "step_ms": [
+              220.03774996846914,
+              141.13287487998605,
+              103.93766709603369
+            ],
+            "generated": [
+              40663,
+              312,
+              12260
+            ],
+            "wire": [
+              575600,
+              50000,
+              48800
+            ],
+            "legacy_copies": {
+              "MPS_router_to_host_count_values_logical": 18432,
+              "MPS_to_host_slot_order": 21504,
+              "MPS_to_host_gate_weights": 5376,
+              "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+              "MPS_to_host_predictor_inputs": 688128,
+              "host_to_Metal_shared_buffer": 46539984,
+              "Metal_shared_buffer_to_host": 688128,
+              "host_to_MPS_combined_outputs": 688128
+            },
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3403874304
+          },
+          {
+            "request_ms": 420.9410829935223,
+            "step_ms": [
+              172.04999993555248,
+              142.62233301997185,
+              106.26383405178785
+            ],
+            "generated": [
+              40663,
+              312,
+              12260
+            ],
+            "wire": [
+              575600,
+              50000,
+              48800
+            ],
+            "legacy_copies": {
+              "MPS_router_to_host_count_values_logical": 18432,
+              "MPS_to_host_slot_order": 21504,
+              "MPS_to_host_gate_weights": 5376,
+              "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+              "MPS_to_host_predictor_inputs": 688128,
+              "host_to_Metal_shared_buffer": 46539984,
+              "Metal_shared_buffer_to_host": 688128,
+              "host_to_MPS_combined_outputs": 688128
+            },
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3408330752
+          },
+          {
+            "request_ms": 466.014375211671,
+            "step_ms": [
+              216.51737485080957,
+              144.78991692885756,
+              104.70254207029939
+            ],
+            "generated": [
+              40663,
+              312,
+              12260
+            ],
+            "wire": [
+              575600,
+              50000,
+              48800
+            ],
+            "legacy_copies": {
+              "MPS_router_to_host_count_values_logical": 18432,
+              "MPS_to_host_slot_order": 21504,
+              "MPS_to_host_gate_weights": 5376,
+              "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+              "MPS_to_host_predictor_inputs": 688128,
+              "host_to_Metal_shared_buffer": 46539984,
+              "Metal_shared_buffer_to_host": 688128,
+              "host_to_MPS_combined_outputs": 688128
+            },
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3412787200
+          },
+          {
+            "request_ms": 493.58416604809463,
+            "step_ms": [
+              198.66533298045397,
+              147.50054199248552,
+              147.41258299909532
+            ],
+            "generated": [
+              40663,
+              312,
+              12260
+            ],
+            "wire": [
+              575600,
+              50000,
+              48800
+            ],
+            "legacy_copies": {
+              "MPS_router_to_host_count_values_logical": 18432,
+              "MPS_to_host_slot_order": 21504,
+              "MPS_to_host_gate_weights": 5376,
+              "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+              "MPS_to_host_predictor_inputs": 688128,
+              "host_to_Metal_shared_buffer": 46539984,
+              "Metal_shared_buffer_to_host": 688128,
+              "host_to_MPS_combined_outputs": 688128
+            },
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3415539712
+          }
+        ],
+        "shared32_single/weights_only": [
+          {
+            "request_ms": 438.5551670566201,
+            "step_ms": [
+              197.32716702856123,
+              124.79387503117323,
+              116.43187492154539
+            ],
+            "generated": [
+              40663,
+              312,
+              12260
+            ],
+            "wire": [
+              575600,
+              50000,
+              48800
+            ],
+            "legacy_copies": {
+              "MPS_router_to_host_count_values_logical": 18432,
+              "MPS_to_host_slot_order": 21504,
+              "MPS_to_host_gate_weights": 5376,
+              "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+              "MPS_to_host_predictor_inputs": 688128,
+              "host_to_Metal_shared_buffer": 8791248,
+              "Metal_shared_buffer_to_host": 688128,
+              "host_to_MPS_combined_outputs": 688128
+            },
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3387883520
+          },
+          {
+            "request_ms": 506.5272080246359,
+            "step_ms": [
+              198.99891689419746,
+              206.28137490712106,
+              101.24325007200241
+            ],
+            "generated": [
+              40663,
+              312,
+              12260
+            ],
+            "wire": [
+              575600,
+              50000,
+              48800
+            ],
+            "legacy_copies": {
+              "MPS_router_to_host_count_values_logical": 18432,
+              "MPS_to_host_slot_order": 21504,
+              "MPS_to_host_gate_weights": 5376,
+              "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+              "MPS_to_host_predictor_inputs": 688128,
+              "host_to_Metal_shared_buffer": 8791248,
+              "Metal_shared_buffer_to_host": 688128,
+              "host_to_MPS_combined_outputs": 688128
+            },
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3390636032
+          },
+          {
+            "request_ms": 459.3236248474568,
+            "step_ms": [
+              201.08112506568432,
+              131.75874995067716,
+              126.48104201070964
+            ],
+            "generated": [
+              40663,
+              312,
+              12260
+            ],
+            "wire": [
+              575600,
+              50000,
+              48800
+            ],
+            "legacy_copies": {
+              "MPS_router_to_host_count_values_logical": 18432,
+              "MPS_to_host_slot_order": 21504,
+              "MPS_to_host_gate_weights": 5376,
+              "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+              "MPS_to_host_predictor_inputs": 688128,
+              "host_to_Metal_shared_buffer": 8791248,
+              "Metal_shared_buffer_to_host": 688128,
+              "host_to_MPS_combined_outputs": 688128
+            },
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3394174976
+          },
+          {
+            "request_ms": 427.4790838826448,
+            "step_ms": [
+              174.89704093895853,
+              146.55983308330178,
+              106.01920797489583
+            ],
+            "generated": [
+              40663,
+              312,
+              12260
+            ],
+            "wire": [
+              575600,
+              50000,
+              48800
+            ],
+            "legacy_copies": {
+              "MPS_router_to_host_count_values_logical": 18432,
+              "MPS_to_host_slot_order": 21504,
+              "MPS_to_host_gate_weights": 5376,
+              "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+              "MPS_to_host_predictor_inputs": 688128,
+              "host_to_Metal_shared_buffer": 8791248,
+              "Metal_shared_buffer_to_host": 688128,
+              "host_to_MPS_combined_outputs": 688128
+            },
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3399548928
+          },
+          {
+            "request_ms": 453.9365409873426,
+            "step_ms": [
+              199.2013338021934,
+              126.41208386048675,
+              128.32087511196733
+            ],
+            "generated": [
+              40663,
+              312,
+              12260
+            ],
+            "wire": [
+              575600,
+              50000,
+              48800
+            ],
+            "legacy_copies": {
+              "MPS_router_to_host_count_values_logical": 18432,
+              "MPS_to_host_slot_order": 21504,
+              "MPS_to_host_gate_weights": 5376,
+              "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+              "MPS_to_host_predictor_inputs": 688128,
+              "host_to_Metal_shared_buffer": 8791248,
+              "Metal_shared_buffer_to_host": 688128,
+              "host_to_MPS_combined_outputs": 688128
+            },
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3401252864
+          },
+          {
+            "request_ms": 470.09304095990956,
+            "step_ms": [
+              220.41175002232194,
+              145.4299590550363,
+              104.24641706049442
+            ],
+            "generated": [
+              40663,
+              312,
+              12260
+            ],
+            "wire": [
+              575600,
+              50000,
+              48800
+            ],
+            "legacy_copies": {
+              "MPS_router_to_host_count_values_logical": 18432,
+              "MPS_to_host_slot_order": 21504,
+              "MPS_to_host_gate_weights": 5376,
+              "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+              "MPS_to_host_predictor_inputs": 688128,
+              "host_to_Metal_shared_buffer": 8791248,
+              "Metal_shared_buffer_to_host": 688128,
+              "host_to_MPS_combined_outputs": 688128
+            },
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3405709312
+          },
+          {
+            "request_ms": 477.6437079999596,
+            "step_ms": [
+              217.32920804060996,
+              143.03045789711177,
+              117.27870907634497
+            ],
+            "generated": [
+              40663,
+              312,
+              12260
+            ],
+            "wire": [
+              575600,
+              50000,
+              48800
+            ],
+            "legacy_copies": {
+              "MPS_router_to_host_count_values_logical": 18432,
+              "MPS_to_host_slot_order": 21504,
+              "MPS_to_host_gate_weights": 5376,
+              "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+              "MPS_to_host_predictor_inputs": 688128,
+              "host_to_Metal_shared_buffer": 8791248,
+              "Metal_shared_buffer_to_host": 688128,
+              "host_to_MPS_combined_outputs": 688128
+            },
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3407544320
+          },
+          {
+            "request_ms": 469.89249996840954,
+            "step_ms": [
+              220.04074999131262,
+              144.05808318406343,
+              105.78929190523922
+            ],
+            "generated": [
+              40663,
+              312,
+              12260
+            ],
+            "wire": [
+              575600,
+              50000,
+              48800
+            ],
+            "legacy_copies": {
+              "MPS_router_to_host_count_values_logical": 18432,
+              "MPS_to_host_slot_order": 21504,
+              "MPS_to_host_gate_weights": 5376,
+              "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+              "MPS_to_host_predictor_inputs": 688128,
+              "host_to_Metal_shared_buffer": 8791248,
+              "Metal_shared_buffer_to_host": 688128,
+              "host_to_MPS_combined_outputs": 688128
+            },
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3413704704
+          },
+          {
+            "request_ms": 497.32633400708437,
+            "step_ms": [
+              219.7967078536749,
+              143.8746249768883,
+              133.6435000412166
+            ],
+            "generated": [
+              40663,
+              312,
+              12260
+            ],
+            "wire": [
+              575600,
+              50000,
+              48800
+            ],
+            "legacy_copies": {
+              "MPS_router_to_host_count_values_logical": 18432,
+              "MPS_to_host_slot_order": 21504,
+              "MPS_to_host_gate_weights": 5376,
+              "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+              "MPS_to_host_predictor_inputs": 688128,
+              "host_to_Metal_shared_buffer": 8791248,
+              "Metal_shared_buffer_to_host": 688128,
+              "host_to_MPS_combined_outputs": 688128
+            },
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3416326144
+          }
+        ],
+        "shared32_single/same": [
+          {
+            "request_ms": 286.4087079651654,
+            "step_ms": [
+              135.79333294183016,
+              75.20516705699265,
+              75.40770899504423
+            ],
+            "generated": [
+              40663,
+              312,
+              12260
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3386179584
+          },
+          {
+            "request_ms": 286.90279205329716,
+            "step_ms": [
+              135.92770788818598,
+              75.49525005742908,
+              75.47749998047948
+            ],
+            "generated": [
+              40663,
+              312,
+              12260
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3390636032
+          },
+          {
+            "request_ms": 287.06554183736444,
+            "step_ms": [
+              136.2525410950184,
+              75.55679208599031,
+              75.25345915928483
+            ],
+            "generated": [
+              40663,
+              312,
+              12260
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3394174976
+          },
+          {
+            "request_ms": 255.6509580463171,
+            "step_ms": [
+              145.06891602650285,
+              54.79550012387335,
+              55.78408297151327
+            ],
+            "generated": [
+              40663,
+              312,
+              12260
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3397713920
+          },
+          {
+            "request_ms": 287.735166028142,
+            "step_ms": [
+              136.50791603140533,
+              76.2114580720663,
+              75.01262496225536
+            ],
+            "generated": [
+              40663,
+              312,
+              12260
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3400335360
+          },
+          {
+            "request_ms": 320.5209590960294,
+            "step_ms": [
+              146.3087908923626,
+              87.64658402651548,
+              86.56312501989305
+            ],
+            "generated": [
+              40663,
+              312,
+              12260
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3404791808
+          },
+          {
+            "request_ms": 260.04249998368323,
+            "step_ms": [
+              98.0544169433415,
+              75.53124986588955,
+              86.45499986596406
+            ],
+            "generated": [
+              40663,
+              312,
+              12260
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3410165760
+          },
+          {
+            "request_ms": 317.78795877471566,
+            "step_ms": [
+              145.19774983637035,
+              87.33012503944337,
+              85.25741682387888
+            ],
+            "generated": [
+              40663,
+              312,
+              12260
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3410165760
+          },
+          {
+            "request_ms": 319.3566668778658,
+            "step_ms": [
+              146.5004999190569,
+              87.10408303886652,
+              85.74949996545911
+            ],
+            "generated": [
+              40663,
+              312,
+              12260
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3413704704
+          }
+        ],
+        "shared32_single/rank": [
+          {
+            "request_ms": 286.715375026688,
+            "step_ms": [
+              135.25837496854365,
+              75.7917498704046,
+              75.66287484951317
+            ],
+            "generated": [
+              40663,
+              312,
+              3982
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3385262080
+          },
+          {
+            "request_ms": 286.68720787391067,
+            "step_ms": [
+              134.98816592618823,
+              76.10141695477068,
+              75.59508294798434
+            ],
+            "generated": [
+              40663,
+              312,
+              3982
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3389718528
+          },
+          {
+            "request_ms": 288.07204216718674,
+            "step_ms": [
+              135.43666596524417,
+              76.5765830874443,
+              76.05649996548891
+            ],
+            "generated": [
+              40663,
+              312,
+              3982
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3393257472
+          },
+          {
+            "request_ms": 286.322999978438,
+            "step_ms": [
+              135.08829195052385,
+              75.52620908245444,
+              75.70595806464553
+            ],
+            "generated": [
+              40663,
+              312,
+              3982
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3399548928
+          },
+          {
+            "request_ms": 330.1690418738872,
+            "step_ms": [
+              163.2817080244422,
+              83.52279104292393,
+              83.36124988272786
+            ],
+            "generated": [
+              40663,
+              312,
+              3982
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3403087872
+          },
+          {
+            "request_ms": 257.9499171115458,
+            "step_ms": [
+              145.0711248908192,
+              55.82562508061528,
+              57.05050006508827
+            ],
+            "generated": [
+              40663,
+              312,
+              3982
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3406626816
+          },
+          {
+            "request_ms": 318.8916251529008,
+            "step_ms": [
+              144.73870815709233,
+              87.75074989534914,
+              86.39970794320107
+            ],
+            "generated": [
+              40663,
+              312,
+              3982
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3409248256
+          },
+          {
+            "request_ms": 318.47491604276,
+            "step_ms": [
+              138.9911249279976,
+              96.86366701498628,
+              82.61720812879503
+            ],
+            "generated": [
+              40663,
+              312,
+              3982
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3411869696
+          },
+          {
+            "request_ms": 314.86125010997057,
+            "step_ms": [
+              144.90674994885921,
+              82.09879184141755,
+              87.84770802594721
+            ],
+            "generated": [
+              40663,
+              312,
+              3982
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3413704704
+          }
+        ],
+        "shared32_single/gemm_rank": [
+          {
+            "request_ms": 279.15449999272823,
+            "step_ms": [
+              132.81562505289912,
+              73.05700005963445,
+              73.2792909257114
+            ],
+            "generated": [
+              40663,
+              312,
+              3982
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3385262080
+          },
+          {
+            "request_ms": 279.2312088422477,
+            "step_ms": [
+              134.23945801332593,
+              72.71549990400672,
+              72.27383297868073
+            ],
+            "generated": [
+              40663,
+              312,
+              3982
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3391553536
+          },
+          {
+            "request_ms": 278.24750007130206,
+            "step_ms": [
+              132.61433294974267,
+              73.17625009454787,
+              72.4542080424726
+            ],
+            "generated": [
+              40663,
+              312,
+              3982
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3394174976
+          },
+          {
+            "request_ms": 301.25100002624094,
+            "step_ms": [
+              139.6042921114713,
+              81.2834168318659,
+              80.36041702143848
+            ],
+            "generated": [
+              40663,
+              312,
+              3982
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3397713920
+          },
+          {
+            "request_ms": 289.4875411875546,
+            "step_ms": [
+              136.0745830461383,
+              78.02379108034074,
+              75.38366713561118
+            ],
+            "generated": [
+              40663,
+              312,
+              3982
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3403087872
+          },
+          {
+            "request_ms": 302.9022919945419,
+            "step_ms": [
+              140.1194161735475,
+              81.15449990145862,
+              81.62595890462399
+            ],
+            "generated": [
+              40663,
+              312,
+              3982
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3404791808
+          },
+          {
+            "request_ms": 297.6720000151545,
+            "step_ms": [
+              139.58487496711314,
+              79.8139579128474,
+              78.26995896175504
+            ],
+            "generated": [
+              40663,
+              312,
+              3982
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3409248256
+          },
+          {
+            "request_ms": 260.28337492607534,
+            "step_ms": [
+              98.503208020702,
+              80.47350007109344,
+              81.30454202182591
+            ],
+            "generated": [
+              40663,
+              312,
+              3982
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3412787200
+          },
+          {
+            "request_ms": 281.7044579423964,
+            "step_ms": [
+              110.87837489321828,
+              80.96829196438193,
+              89.85408395528793
+            ],
+            "generated": [
+              40663,
+              312,
+              3982
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704089856,
+            "driver_B": 3413704704
+          }
+        ]
+      }
+    },
+    {
+      "document": "wt-train-49-2569",
+      "orders": [
+        [
+          "native/native",
+          "shared32_single/same",
+          "grouped_bf16/same",
+          "shared32_single/gemm_rank",
+          "rotated2/same",
+          "shared32_single/staged",
+          "shared32_single/rank",
+          "grouped_bf16/staged",
+          "rotated2/staged",
+          "shared32_single/weights_only"
+        ],
+        [
+          "shared32_single/gemm_rank",
+          "shared32_single/same",
+          "rotated2/same",
+          "grouped_bf16/staged",
+          "grouped_bf16/same",
+          "shared32_single/staged",
+          "shared32_single/weights_only",
+          "shared32_single/rank",
+          "native/native",
+          "rotated2/staged"
+        ],
+        [
+          "shared32_single/gemm_rank",
+          "shared32_single/rank",
+          "rotated2/same",
+          "grouped_bf16/same",
+          "shared32_single/same",
+          "rotated2/staged",
+          "grouped_bf16/staged",
+          "shared32_single/staged",
+          "native/native",
+          "shared32_single/weights_only"
+        ],
+        [
+          "rotated2/staged",
+          "shared32_single/gemm_rank",
+          "rotated2/same",
+          "grouped_bf16/staged",
+          "shared32_single/weights_only",
+          "grouped_bf16/same",
+          "shared32_single/same",
+          "shared32_single/staged",
+          "native/native",
+          "shared32_single/rank"
+        ],
+        [
+          "grouped_bf16/same",
+          "shared32_single/staged",
+          "rotated2/same",
+          "shared32_single/gemm_rank",
+          "rotated2/staged",
+          "shared32_single/same",
+          "shared32_single/rank",
+          "shared32_single/weights_only",
+          "native/native",
+          "grouped_bf16/staged"
+        ],
+        [
+          "rotated2/same",
+          "grouped_bf16/staged",
+          "rotated2/staged",
+          "shared32_single/gemm_rank",
+          "shared32_single/rank",
+          "shared32_single/same",
+          "native/native",
+          "shared32_single/staged",
+          "grouped_bf16/same",
+          "shared32_single/weights_only"
+        ],
+        [
+          "grouped_bf16/same",
+          "shared32_single/rank",
+          "rotated2/staged",
+          "grouped_bf16/staged",
+          "rotated2/same",
+          "shared32_single/weights_only",
+          "native/native",
+          "shared32_single/staged",
+          "shared32_single/same",
+          "shared32_single/gemm_rank"
+        ],
+        [
+          "shared32_single/gemm_rank",
+          "grouped_bf16/same",
+          "shared32_single/same",
+          "grouped_bf16/staged",
+          "rotated2/staged",
+          "shared32_single/rank",
+          "rotated2/same",
+          "native/native",
+          "shared32_single/staged",
+          "shared32_single/weights_only"
+        ],
+        [
+          "shared32_single/rank",
+          "shared32_single/weights_only",
+          "shared32_single/gemm_rank",
+          "grouped_bf16/same",
+          "shared32_single/same",
+          "grouped_bf16/staged",
+          "rotated2/staged",
+          "rotated2/same",
+          "shared32_single/staged",
+          "native/native"
+        ]
+      ],
+      "warmups": 3,
+      "repeats": 9,
+      "samples": {
+        "native/native": [
+          {
+            "request_ms": 230.07025010883808,
+            "step_ms": [
+              97.11237507872283,
+              66.8412921950221,
+              66.11425010487437
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              0,
+              0,
+              0
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3431530496
+          },
+          {
+            "request_ms": 267.77837495319545,
+            "step_ms": [
+              128.8072920870036,
+              69.86304209567606,
+              69.10004187375307
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              0,
+              0,
+              0
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3437690880
+          },
+          {
+            "request_ms": 225.4866249859333,
+            "step_ms": [
+              92.16304193250835,
+              65.53345895372331,
+              67.78816715814173
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              0,
+              0,
+              0
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3441360896
+          },
+          {
+            "request_ms": 230.29216704890132,
+            "step_ms": [
+              93.23200001381338,
+              68.95354203879833,
+              68.10475001111627
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              0,
+              0,
+              0
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3445817344
+          },
+          {
+            "request_ms": 233.96529210731387,
+            "step_ms": [
+              93.59537484124303,
+              71.48145791143179,
+              68.88612499460578
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              0,
+              0,
+              0
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3448438784
+          },
+          {
+            "request_ms": 285.53345799446106,
+            "step_ms": [
+              139.65537515468895,
+              75.48604090698063,
+              70.38874994032085
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              0,
+              0,
+              0
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3451060224
+          },
+          {
+            "request_ms": 262.45891698636115,
+            "step_ms": [
+              126.59649993292987,
+              67.2340418677777,
+              68.62579216249287
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              0,
+              0,
+              0
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3455516672
+          },
+          {
+            "request_ms": 268.3717079926282,
+            "step_ms": [
+              129.59837494418025,
+              68.6420421116054,
+              70.12887508608401
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              0,
+              0,
+              0
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3458269184
+          },
+          {
+            "request_ms": 267.0538329984993,
+            "step_ms": [
+              128.62112489528954,
+              68.79095919430256,
+              69.63879195973277
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              0,
+              0,
+              0
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3463512064
+          }
+        ],
+        "grouped_bf16/staged": [
+          {
+            "request_ms": 414.26533414050937,
+            "step_ms": [
+              185.97020814195275,
+              121.01429095491767,
+              107.27633419446647
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              2945328,
+              258000,
+              245616
+            ],
+            "legacy_copies": {
+              "MPS_router_to_host_count_values_logical": 18432,
+              "MPS_to_host_slot_order": 21504,
+              "MPS_to_host_gate_weights": 5376,
+              "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+              "host_to_Metal_shared_buffer": 4443888,
+              "Metal_shared_buffer_to_host": 688128,
+              "host_to_MPS_combined_outputs": 688128
+            },
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3433234432
+          },
+          {
+            "request_ms": 411.0517499502748,
+            "step_ms": [
+              185.80141593702137,
+              120.63270807266235,
+              104.61454093456268
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              2945328,
+              258000,
+              245616
+            ],
+            "legacy_copies": {
+              "MPS_router_to_host_count_values_logical": 18432,
+              "MPS_to_host_slot_order": 21504,
+              "MPS_to_host_gate_weights": 5376,
+              "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+              "host_to_Metal_shared_buffer": 4443888,
+              "Metal_shared_buffer_to_host": 688128,
+              "host_to_MPS_combined_outputs": 688128
+            },
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3435986944
+          },
+          {
+            "request_ms": 371.6805409640074,
+            "step_ms": [
+              141.60412503406405,
+              123.2719998806715,
+              106.79950006306171
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              2945328,
+              258000,
+              245616
+            ],
+            "legacy_copies": {
+              "MPS_router_to_host_count_values_logical": 18432,
+              "MPS_to_host_slot_order": 21504,
+              "MPS_to_host_gate_weights": 5376,
+              "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+              "host_to_Metal_shared_buffer": 4443888,
+              "Metal_shared_buffer_to_host": 688128,
+              "host_to_MPS_combined_outputs": 688128
+            },
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3440443392
+          },
+          {
+            "request_ms": 439.3707911949605,
+            "step_ms": [
+              195.3853750601411,
+              122.39137501455843,
+              121.58829090185463
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              2945328,
+              258000,
+              245616
+            ],
+            "legacy_copies": {
+              "MPS_router_to_host_count_values_logical": 18432,
+              "MPS_to_host_slot_order": 21504,
+              "MPS_to_host_gate_weights": 5376,
+              "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+              "host_to_Metal_shared_buffer": 4443888,
+              "Metal_shared_buffer_to_host": 688128,
+              "host_to_MPS_combined_outputs": 688128
+            },
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3443982336
+          },
+          {
+            "request_ms": 440.85304206237197,
+            "step_ms": [
+              185.89370790868998,
+              121.63241603411734,
+              133.32308316603303
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              2945328,
+              258000,
+              245616
+            ],
+            "legacy_copies": {
+              "MPS_router_to_host_count_values_logical": 18432,
+              "MPS_to_host_slot_order": 21504,
+              "MPS_to_host_gate_weights": 5376,
+              "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+              "host_to_Metal_shared_buffer": 4443888,
+              "Metal_shared_buffer_to_host": 688128,
+              "host_to_MPS_combined_outputs": 688128
+            },
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3449356288
+          },
+          {
+            "request_ms": 440.0680421385914,
+            "step_ms": [
+              196.2112500332296,
+              125.72083296254277,
+              118.13266691751778
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              2945328,
+              258000,
+              245616
+            ],
+            "legacy_copies": {
+              "MPS_router_to_host_count_values_logical": 18432,
+              "MPS_to_host_slot_order": 21504,
+              "MPS_to_host_gate_weights": 5376,
+              "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+              "host_to_Metal_shared_buffer": 4443888,
+              "Metal_shared_buffer_to_host": 688128,
+              "host_to_MPS_combined_outputs": 688128
+            },
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3450142720
+          },
+          {
+            "request_ms": 369.2303749267012,
+            "step_ms": [
+              144.24204104579985,
+              122.37741705030203,
+              102.60583297349513
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              2945328,
+              258000,
+              245616
+            ],
+            "legacy_copies": {
+              "MPS_router_to_host_count_values_logical": 18432,
+              "MPS_to_host_slot_order": 21504,
+              "MPS_to_host_gate_weights": 5376,
+              "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+              "host_to_Metal_shared_buffer": 4443888,
+              "Metal_shared_buffer_to_host": 688128,
+              "host_to_MPS_combined_outputs": 688128
+            },
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3454599168
+          },
+          {
+            "request_ms": 408.84254197590053,
+            "step_ms": [
+              184.91641711443663,
+              121.47258315235376,
+              102.44937497191131
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              2945328,
+              258000,
+              245616
+            ],
+            "legacy_copies": {
+              "MPS_router_to_host_count_values_logical": 18432,
+              "MPS_to_host_slot_order": 21504,
+              "MPS_to_host_gate_weights": 5376,
+              "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+              "host_to_Metal_shared_buffer": 4443888,
+              "Metal_shared_buffer_to_host": 688128,
+              "host_to_MPS_combined_outputs": 688128
+            },
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3457351680
+          },
+          {
+            "request_ms": 405.38029186427593,
+            "step_ms": [
+              185.99737505428493,
+              121.0531669203192,
+              98.32650003954768
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              2945328,
+              258000,
+              245616
+            ],
+            "legacy_copies": {
+              "MPS_router_to_host_count_values_logical": 18432,
+              "MPS_to_host_slot_order": 21504,
+              "MPS_to_host_gate_weights": 5376,
+              "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+              "host_to_Metal_shared_buffer": 4443888,
+              "Metal_shared_buffer_to_host": 688128,
+              "host_to_MPS_combined_outputs": 688128
+            },
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3461808128
+          }
+        ],
+        "grouped_bf16/same": [
+          {
+            "request_ms": 270.10587486438453,
+            "step_ms": [
+              129.12649987265468,
+              70.59158314950764,
+              70.38529100827873
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3431530496
+          },
+          {
+            "request_ms": 250.63220807351172,
+            "step_ms": [
+              110.19058316014707,
+              70.10849984362721,
+              70.33062516711652
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3435986944
+          },
+          {
+            "request_ms": 270.63104207627475,
+            "step_ms": [
+              129.8403749242425,
+              70.54975000210106,
+              70.23849990218878
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3438608384
+          },
+          {
+            "request_ms": 232.19995899125934,
+            "step_ms": [
+              95.03658302128315,
+              67.48925009742379,
+              69.67233400791883
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3444899840
+          },
+          {
+            "request_ms": 267.31329201720655,
+            "step_ms": [
+              128.57187492772937,
+              68.65337491035461,
+              70.0859590433538
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3445817344
+          },
+          {
+            "request_ms": 224.71654182299972,
+            "step_ms": [
+              90.4230831656605,
+              66.67849980294704,
+              67.61287502013147
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3451977728
+          },
+          {
+            "request_ms": 241.03062483482063,
+            "step_ms": [
+              92.93462499044836,
+              78.18779209628701,
+              69.90558397956192
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3452895232
+          },
+          {
+            "request_ms": 269.05820798128843,
+            "step_ms": [
+              127.91487481445074,
+              70.29216596856713,
+              70.84879092872143
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3456434176
+          },
+          {
+            "request_ms": 270.13154118321836,
+            "step_ms": [
+              129.3416670523584,
+              70.90287515893579,
+              69.88470908254385
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3460890624
+          }
+        ],
+        "rotated2/staged": [
+          {
+            "request_ms": 402.50354213640094,
+            "step_ms": [
+              158.27724989503622,
+              123.54962481185794,
+              120.67241710610688
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              568800,
+              49200,
+              49600
+            ],
+            "legacy_copies": {
+              "MPS_router_to_host_count_values_logical": 18432,
+              "MPS_to_host_slot_order": 21504,
+              "MPS_to_host_gate_weights": 5376,
+              "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+              "host_to_Metal_shared_buffer": 4439760,
+              "Metal_shared_buffer_to_host": 688128,
+              "host_to_MPS_combined_outputs": 688128
+            },
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3434151936
+          },
+          {
+            "request_ms": 432.7304170001298,
+            "step_ms": [
+              186.22000003233552,
+              122.76416597887874,
+              123.7407501321286
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              568800,
+              49200,
+              49600
+            ],
+            "legacy_copies": {
+              "MPS_router_to_host_count_values_logical": 18432,
+              "MPS_to_host_slot_order": 21504,
+              "MPS_to_host_gate_weights": 5376,
+              "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+              "host_to_Metal_shared_buffer": 4439760,
+              "Metal_shared_buffer_to_host": 688128,
+              "host_to_MPS_combined_outputs": 688128
+            },
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3438608384
+          },
+          {
+            "request_ms": 410.68154107779264,
+            "step_ms": [
+              186.1300829332322,
+              122.33520904555917,
+              102.21108398400247
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              568800,
+              49200,
+              49600
+            ],
+            "legacy_copies": {
+              "MPS_router_to_host_count_values_logical": 18432,
+              "MPS_to_host_slot_order": 21504,
+              "MPS_to_host_gate_weights": 5376,
+              "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+              "host_to_Metal_shared_buffer": 4439760,
+              "Metal_shared_buffer_to_host": 688128,
+              "host_to_MPS_combined_outputs": 688128
+            },
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3439525888
+          },
+          {
+            "request_ms": 415.37941596470773,
+            "step_ms": [
+              174.0036669652909,
+              121.66075012646616,
+              119.71008311957121
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              568800,
+              49200,
+              49600
+            ],
+            "legacy_copies": {
+              "MPS_router_to_host_count_values_logical": 18432,
+              "MPS_to_host_slot_order": 21504,
+              "MPS_to_host_gate_weights": 5376,
+              "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+              "host_to_Metal_shared_buffer": 4439760,
+              "Metal_shared_buffer_to_host": 688128,
+              "host_to_MPS_combined_outputs": 688128
+            },
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3443064832
+          },
+          {
+            "request_ms": 432.11116711609066,
+            "step_ms": [
+              187.81029200181365,
+              122.90466600097716,
+              121.39033409766853
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              568800,
+              49200,
+              49600
+            ],
+            "legacy_copies": {
+              "MPS_router_to_host_count_values_logical": 18432,
+              "MPS_to_host_slot_order": 21504,
+              "MPS_to_host_gate_weights": 5376,
+              "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+              "host_to_Metal_shared_buffer": 4439760,
+              "Metal_shared_buffer_to_host": 688128,
+              "host_to_MPS_combined_outputs": 688128
+            },
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3447521280
+          },
+          {
+            "request_ms": 407.36358403228223,
+            "step_ms": [
+              182.70574999041855,
+              126.08662503771484,
+              98.5664171166718
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              568800,
+              49200,
+              49600
+            ],
+            "legacy_copies": {
+              "MPS_router_to_host_count_values_logical": 18432,
+              "MPS_to_host_slot_order": 21504,
+              "MPS_to_host_gate_weights": 5376,
+              "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+              "host_to_Metal_shared_buffer": 4439760,
+              "Metal_shared_buffer_to_host": 688128,
+              "host_to_MPS_combined_outputs": 688128
+            },
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3451060224
+          },
+          {
+            "request_ms": 409.42091681063175,
+            "step_ms": [
+              185.82445802167058,
+              123.38337511755526,
+              100.20795813761652
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              568800,
+              49200,
+              49600
+            ],
+            "legacy_copies": {
+              "MPS_router_to_host_count_values_logical": 18432,
+              "MPS_to_host_slot_order": 21504,
+              "MPS_to_host_gate_weights": 5376,
+              "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+              "host_to_Metal_shared_buffer": 4439760,
+              "Metal_shared_buffer_to_host": 688128,
+              "host_to_MPS_combined_outputs": 688128
+            },
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3453812736
+          },
+          {
+            "request_ms": 380.27304178103805,
+            "step_ms": [
+              147.29854208417237,
+              121.4357081335038,
+              111.53395799919963
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              568800,
+              49200,
+              49600
+            ],
+            "legacy_copies": {
+              "MPS_router_to_host_count_values_logical": 18432,
+              "MPS_to_host_slot_order": 21504,
+              "MPS_to_host_gate_weights": 5376,
+              "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+              "host_to_Metal_shared_buffer": 4439760,
+              "Metal_shared_buffer_to_host": 688128,
+              "host_to_MPS_combined_outputs": 688128
+            },
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3458269184
+          },
+          {
+            "request_ms": 376.5757088549435,
+            "step_ms": [
+              148.3872919343412,
+              122.78041685931385,
+              105.40333297103643
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              568800,
+              49200,
+              49600
+            ],
+            "legacy_copies": {
+              "MPS_router_to_host_count_values_logical": 18432,
+              "MPS_to_host_slot_order": 21504,
+              "MPS_to_host_gate_weights": 5376,
+              "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+              "host_to_Metal_shared_buffer": 4439760,
+              "Metal_shared_buffer_to_host": 688128,
+              "host_to_MPS_combined_outputs": 688128
+            },
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3462725632
+          }
+        ],
+        "rotated2/same": [
+          {
+            "request_ms": 271.728791994974,
+            "step_ms": [
+              129.23204200342298,
+              71.50083291344345,
+              70.99374989047647
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3431530496
+          },
+          {
+            "request_ms": 268.8124170526862,
+            "step_ms": [
+              128.97525005973876,
+              69.89466608501971,
+              69.93983290158212
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3435069440
+          },
+          {
+            "request_ms": 269.7985840495676,
+            "step_ms": [
+              128.3018330577761,
+              70.48204215243459,
+              71.01266598328948
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3438608384
+          },
+          {
+            "request_ms": 270.4588749911636,
+            "step_ms": [
+              128.15716699697077,
+              71.58474996685982,
+              70.7142089959234
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3443064832
+          },
+          {
+            "request_ms": 238.50074992515147,
+            "step_ms": [
+              92.71520795300603,
+              75.13737492263317,
+              70.64516679383814
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3446603776
+          },
+          {
+            "request_ms": 281.00425004959106,
+            "step_ms": [
+              128.700332948938,
+              77.13270909152925,
+              75.16741706058383
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3449356288
+          },
+          {
+            "request_ms": 230.19974981434643,
+            "step_ms": [
+              91.94012498483062,
+              67.11233407258987,
+              71.14487490616739
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3454599168
+          },
+          {
+            "request_ms": 269.9508329387754,
+            "step_ms": [
+              128.61420796252787,
+              68.82291682995856,
+              72.51104107126594
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3458269184
+          },
+          {
+            "request_ms": 228.7351661361754,
+            "step_ms": [
+              93.12999993562698,
+              66.952999914065,
+              68.65054205991328
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3462725632
+          }
+        ],
+        "shared32_single/staged": [
+          {
+            "request_ms": 478.25270891189575,
+            "step_ms": [
+              215.2686659246683,
+              144.43670795299113,
+              118.54245909489691
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              564400,
+              49200,
+              47200
+            ],
+            "legacy_copies": {
+              "MPS_router_to_host_count_values_logical": 18432,
+              "MPS_to_host_slot_order": 21504,
+              "MPS_to_host_gate_weights": 5376,
+              "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+              "MPS_to_host_predictor_inputs": 688128,
+              "host_to_Metal_shared_buffer": 46396640,
+              "Metal_shared_buffer_to_host": 688128,
+              "host_to_MPS_combined_outputs": 688128
+            },
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3432448000
+          },
+          {
+            "request_ms": 471.068250015378,
+            "step_ms": [
+              216.80595795623958,
+              142.51908380538225,
+              111.73341702669859
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              564400,
+              49200,
+              47200
+            ],
+            "legacy_copies": {
+              "MPS_router_to_host_count_values_logical": 18432,
+              "MPS_to_host_slot_order": 21504,
+              "MPS_to_host_gate_weights": 5376,
+              "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+              "MPS_to_host_predictor_inputs": 688128,
+              "host_to_Metal_shared_buffer": 46396640,
+              "Metal_shared_buffer_to_host": 688128,
+              "host_to_MPS_combined_outputs": 688128
+            },
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3436904448
+          },
+          {
+            "request_ms": 441.01208401843905,
+            "step_ms": [
+              189.41520806401968,
+              144.6357909590006,
+              106.95629101246595
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              564400,
+              49200,
+              47200
+            ],
+            "legacy_copies": {
+              "MPS_router_to_host_count_values_logical": 18432,
+              "MPS_to_host_slot_order": 21504,
+              "MPS_to_host_gate_weights": 5376,
+              "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+              "MPS_to_host_predictor_inputs": 688128,
+              "host_to_Metal_shared_buffer": 46396640,
+              "Metal_shared_buffer_to_host": 688128,
+              "host_to_MPS_combined_outputs": 688128
+            },
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3441360896
+          },
+          {
+            "request_ms": 466.0267911385745,
+            "step_ms": [
+              218.19633315317333,
+              142.01033301651478,
+              105.81529187038541
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              564400,
+              49200,
+              47200
+            ],
+            "legacy_copies": {
+              "MPS_router_to_host_count_values_logical": 18432,
+              "MPS_to_host_slot_order": 21504,
+              "MPS_to_host_gate_weights": 5376,
+              "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+              "MPS_to_host_predictor_inputs": 688128,
+              "host_to_Metal_shared_buffer": 46396640,
+              "Metal_shared_buffer_to_host": 688128,
+              "host_to_MPS_combined_outputs": 688128
+            },
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3445817344
+          },
+          {
+            "request_ms": 486.50837503373623,
+            "step_ms": [
+              216.35008393786848,
+              152.76333317160606,
+              117.3931669909507
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              564400,
+              49200,
+              47200
+            ],
+            "legacy_copies": {
+              "MPS_router_to_host_count_values_logical": 18432,
+              "MPS_to_host_slot_order": 21504,
+              "MPS_to_host_gate_weights": 5376,
+              "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+              "MPS_to_host_predictor_inputs": 688128,
+              "host_to_Metal_shared_buffer": 46396640,
+              "Metal_shared_buffer_to_host": 688128,
+              "host_to_MPS_combined_outputs": 688128
+            },
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3446603776
+          },
+          {
+            "request_ms": 473.23929192498326,
+            "step_ms": [
+              231.4296669792384,
+              139.64099995791912,
+              102.1564588882029
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              564400,
+              49200,
+              47200
+            ],
+            "legacy_copies": {
+              "MPS_router_to_host_count_values_logical": 18432,
+              "MPS_to_host_slot_order": 21504,
+              "MPS_to_host_gate_weights": 5376,
+              "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+              "MPS_to_host_predictor_inputs": 688128,
+              "host_to_Metal_shared_buffer": 46396640,
+              "Metal_shared_buffer_to_host": 688128,
+              "host_to_MPS_combined_outputs": 688128
+            },
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3451977728
+          },
+          {
+            "request_ms": 496.08025001361966,
+            "step_ms": [
+              217.3349999357015,
+              147.2660000436008,
+              131.47304207086563
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              564400,
+              49200,
+              47200
+            ],
+            "legacy_copies": {
+              "MPS_router_to_host_count_values_logical": 18432,
+              "MPS_to_host_slot_order": 21504,
+              "MPS_to_host_gate_weights": 5376,
+              "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+              "MPS_to_host_predictor_inputs": 688128,
+              "host_to_Metal_shared_buffer": 46396640,
+              "Metal_shared_buffer_to_host": 688128,
+              "host_to_MPS_combined_outputs": 688128
+            },
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3456434176
+          },
+          {
+            "request_ms": 521.2194169871509,
+            "step_ms": [
+              213.19820801727474,
+              140.42970910668373,
+              167.58758295327425
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              564400,
+              49200,
+              47200
+            ],
+            "legacy_copies": {
+              "MPS_router_to_host_count_values_logical": 18432,
+              "MPS_to_host_slot_order": 21504,
+              "MPS_to_host_gate_weights": 5376,
+              "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+              "MPS_to_host_predictor_inputs": 688128,
+              "host_to_Metal_shared_buffer": 46396640,
+              "Metal_shared_buffer_to_host": 688128,
+              "host_to_MPS_combined_outputs": 688128
+            },
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3459055616
+          },
+          {
+            "request_ms": 494.1296251490712,
+            "step_ms": [
+              216.61924989894032,
+              145.48570895567536,
+              132.02074985019863
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              564400,
+              49200,
+              47200
+            ],
+            "legacy_copies": {
+              "MPS_router_to_host_count_values_logical": 18432,
+              "MPS_to_host_slot_order": 21504,
+              "MPS_to_host_gate_weights": 5376,
+              "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+              "MPS_to_host_predictor_inputs": 688128,
+              "host_to_Metal_shared_buffer": 46396640,
+              "Metal_shared_buffer_to_host": 688128,
+              "host_to_MPS_combined_outputs": 688128
+            },
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3463512064
+          }
+        ],
+        "shared32_single/weights_only": [
+          {
+            "request_ms": 468.75562495552003,
+            "step_ms": [
+              209.95566714555025,
+              146.07537491247058,
+              112.71970882080495
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              564400,
+              49200,
+              47200
+            ],
+            "legacy_copies": {
+              "MPS_router_to_host_count_values_logical": 18432,
+              "MPS_to_host_slot_order": 21504,
+              "MPS_to_host_gate_weights": 5376,
+              "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+              "MPS_to_host_predictor_inputs": 688128,
+              "host_to_Metal_shared_buffer": 8647904,
+              "Metal_shared_buffer_to_host": 688128,
+              "host_to_MPS_combined_outputs": 688128
+            },
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3435069440
+          },
+          {
+            "request_ms": 469.6237922180444,
+            "step_ms": [
+              212.10429188795388,
+              144.9469169601798,
+              112.56816680543125
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              564400,
+              49200,
+              47200
+            ],
+            "legacy_copies": {
+              "MPS_router_to_host_count_values_logical": 18432,
+              "MPS_to_host_slot_order": 21504,
+              "MPS_to_host_gate_weights": 5376,
+              "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+              "MPS_to_host_predictor_inputs": 688128,
+              "host_to_Metal_shared_buffer": 8647904,
+              "Metal_shared_buffer_to_host": 688128,
+              "host_to_MPS_combined_outputs": 688128
+            },
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3437690880
+          },
+          {
+            "request_ms": 489.0352499205619,
+            "step_ms": [
+              217.9702501744032,
+              140.85279102437198,
+              130.20883407443762
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              564400,
+              49200,
+              47200
+            ],
+            "legacy_copies": {
+              "MPS_router_to_host_count_values_logical": 18432,
+              "MPS_to_host_slot_order": 21504,
+              "MPS_to_host_gate_weights": 5376,
+              "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+              "MPS_to_host_predictor_inputs": 688128,
+              "host_to_Metal_shared_buffer": 8647904,
+              "Metal_shared_buffer_to_host": 688128,
+              "host_to_MPS_combined_outputs": 688128
+            },
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3442147328
+          },
+          {
+            "request_ms": 466.7904160451144,
+            "step_ms": [
+              217.01704198494554,
+              143.67612497881055,
+              106.09233402647078
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              564400,
+              49200,
+              47200
+            ],
+            "legacy_copies": {
+              "MPS_router_to_host_count_values_logical": 18432,
+              "MPS_to_host_slot_order": 21504,
+              "MPS_to_host_gate_weights": 5376,
+              "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+              "MPS_to_host_predictor_inputs": 688128,
+              "host_to_Metal_shared_buffer": 8647904,
+              "Metal_shared_buffer_to_host": 688128,
+              "host_to_MPS_combined_outputs": 688128
+            },
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3444899840
+          },
+          {
+            "request_ms": 482.84749989397824,
+            "step_ms": [
+              217.15304208919406,
+              144.9239591602236,
+              120.76666695065796
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              564400,
+              49200,
+              47200
+            ],
+            "legacy_copies": {
+              "MPS_router_to_host_count_values_logical": 18432,
+              "MPS_to_host_slot_order": 21504,
+              "MPS_to_host_gate_weights": 5376,
+              "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+              "MPS_to_host_predictor_inputs": 688128,
+              "host_to_Metal_shared_buffer": 8647904,
+              "Metal_shared_buffer_to_host": 688128,
+              "host_to_MPS_combined_outputs": 688128
+            },
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3448438784
+          },
+          {
+            "request_ms": 467.04758307896554,
+            "step_ms": [
+              217.57733402773738,
+              144.65116686187685,
+              104.81537505984306
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              564400,
+              49200,
+              47200
+            ],
+            "legacy_copies": {
+              "MPS_router_to_host_count_values_logical": 18432,
+              "MPS_to_host_slot_order": 21504,
+              "MPS_to_host_gate_weights": 5376,
+              "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+              "MPS_to_host_predictor_inputs": 688128,
+              "host_to_Metal_shared_buffer": 8647904,
+              "Metal_shared_buffer_to_host": 688128,
+              "host_to_MPS_combined_outputs": 688128
+            },
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3452895232
+          },
+          {
+            "request_ms": 505.86325000040233,
+            "step_ms": [
+              214.4034169614315,
+              145.49666712991893,
+              145.95841709524393
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              564400,
+              49200,
+              47200
+            ],
+            "legacy_copies": {
+              "MPS_router_to_host_count_values_logical": 18432,
+              "MPS_to_host_slot_order": 21504,
+              "MPS_to_host_gate_weights": 5376,
+              "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+              "MPS_to_host_predictor_inputs": 688128,
+              "host_to_Metal_shared_buffer": 8647904,
+              "Metal_shared_buffer_to_host": 688128,
+              "host_to_MPS_combined_outputs": 688128
+            },
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3455516672
+          },
+          {
+            "request_ms": 484.367375029251,
+            "step_ms": [
+              220.86741705425084,
+              144.6871249936521,
+              118.80941689014435
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              564400,
+              49200,
+              47200
+            ],
+            "legacy_copies": {
+              "MPS_router_to_host_count_values_logical": 18432,
+              "MPS_to_host_slot_order": 21504,
+              "MPS_to_host_gate_weights": 5376,
+              "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+              "MPS_to_host_predictor_inputs": 688128,
+              "host_to_Metal_shared_buffer": 8647904,
+              "Metal_shared_buffer_to_host": 688128,
+              "host_to_MPS_combined_outputs": 688128
+            },
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3459973120
+          },
+          {
+            "request_ms": 466.0352920182049,
+            "step_ms": [
+              216.97170799598098,
+              143.5819580219686,
+              105.47812515869737
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              564400,
+              49200,
+              47200
+            ],
+            "legacy_copies": {
+              "MPS_router_to_host_count_values_logical": 18432,
+              "MPS_to_host_slot_order": 21504,
+              "MPS_to_host_gate_weights": 5376,
+              "MPS_to_host_gate_weighted_expert_vectors": 5505024,
+              "MPS_to_host_predictor_inputs": 688128,
+              "host_to_Metal_shared_buffer": 8647904,
+              "Metal_shared_buffer_to_host": 688128,
+              "host_to_MPS_combined_outputs": 688128
+            },
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3460890624
+          }
+        ],
+        "shared32_single/same": [
+          {
+            "request_ms": 308.5481252055615,
+            "step_ms": [
+              139.5235420204699,
+              82.78908301144838,
+              86.23262494802475
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3431530496
+          },
+          {
+            "request_ms": 315.98612503148615,
+            "step_ms": [
+              144.8193748947233,
+              86.17416699416935,
+              84.99020896852016
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3435069440
+          },
+          {
+            "request_ms": 316.64575007744133,
+            "step_ms": [
+              144.98299988918006,
+              86.22512500733137,
+              85.43504099361598
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3438608384
+          },
+          {
+            "request_ms": 314.3585829529911,
+            "step_ms": [
+              140.67445904947817,
+              88.16004195250571,
+              85.52108379080892
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3444899840
+          },
+          {
+            "request_ms": 318.7559999059886,
+            "step_ms": [
+              144.97945900075138,
+              86.334457853809,
+              87.439542170614
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3447521280
+          },
+          {
+            "request_ms": 328.1594170257449,
+            "step_ms": [
+              146.03900001384318,
+              87.55241590552032,
+              94.56570795737207
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3451060224
+          },
+          {
+            "request_ms": 274.84195795841515,
+            "step_ms": [
+              102.87683294154704,
+              87.17600000090897,
+              84.78691708296537
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3456434176
+          },
+          {
+            "request_ms": 316.01625005714595,
+            "step_ms": [
+              145.67437511868775,
+              84.90241691470146,
+              85.43725009076297
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3456434176
+          },
+          {
+            "request_ms": 314.860749989748,
+            "step_ms": [
+              143.95795785821974,
+              85.44441591948271,
+              85.4564169421792
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3460890624
+          }
+        ],
+        "shared32_single/rank": [
+          {
+            "request_ms": 272.04762515611947,
+            "step_ms": [
+              99.9067910015583,
+              85.10537492111325,
+              87.03304221853614
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3432448000
+          },
+          {
+            "request_ms": 287.60691708885133,
+            "step_ms": [
+              111.88416695222259,
+              88.79466587677598,
+              86.91958314739168
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3437690880
+          },
+          {
+            "request_ms": 315.37562515586615,
+            "step_ms": [
+              142.25970790721476,
+              86.90525009296834,
+              86.20854211039841
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3438608384
+          },
+          {
+            "request_ms": 315.89616695418954,
+            "step_ms": [
+              142.3197090625763,
+              87.36404194496572,
+              86.21054096147418
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3445817344
+          },
+          {
+            "request_ms": 316.70429091900587,
+            "step_ms": [
+              143.13929108902812,
+              87.18533394858241,
+              86.37749985791743
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3447521280
+          },
+          {
+            "request_ms": 318.3863749727607,
+            "step_ms": [
+              142.05979090183973,
+              89.26375000737607,
+              87.05837512388825
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3451060224
+          },
+          {
+            "request_ms": 315.0627079885453,
+            "step_ms": [
+              142.09325006231666,
+              87.02774997800589,
+              85.93929186463356
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3452895232
+          },
+          {
+            "request_ms": 285.07604193873703,
+            "step_ms": [
+              111.45274993032217,
+              87.06449996680021,
+              86.55541599728167
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3458269184
+          },
+          {
+            "request_ms": 264.69724997878075,
+            "step_ms": [
+              97.42362517863512,
+              81.44816593267024,
+              85.82320809364319
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3459973120
+          }
+        ],
+        "shared32_single/gemm_rank": [
+          {
+            "request_ms": 301.8850418739021,
+            "step_ms": [
+              139.9087500758469,
+              81.08787494711578,
+              80.88591694831848
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3431530496
+          },
+          {
+            "request_ms": 259.1026248410344,
+            "step_ms": [
+              97.90670801885426,
+              79.86495806835592,
+              81.32866700179875
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3435069440
+          },
+          {
+            "request_ms": 301.0262078605592,
+            "step_ms": [
+              138.86333303526044,
+              81.07941597700119,
+              81.08079200610518
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3438608384
+          },
+          {
+            "request_ms": 300.9737089741975,
+            "step_ms": [
+              139.42612521350384,
+              81.12641586922109,
+              80.41908382438123
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3443064832
+          },
+          {
+            "request_ms": 301.6005828976631,
+            "step_ms": [
+              139.46266705170274,
+              80.55629208683968,
+              81.57899999059737
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3446603776
+          },
+          {
+            "request_ms": 263.63945892080665,
+            "step_ms": [
+              101.79954185150564,
+              79.96995910070837,
+              81.86762500554323
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3451060224
+          },
+          {
+            "request_ms": 300.2802920527756,
+            "step_ms": [
+              139.52762493863702,
+              81.22704178094864,
+              79.52299993485212
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3456434176
+          },
+          {
+            "request_ms": 300.3171659074724,
+            "step_ms": [
+              139.90933285094798,
+              79.54670791514218,
+              80.85883292369545
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3456434176
+          },
+          {
+            "request_ms": 252.9942919500172,
+            "step_ms": [
+              97.3600831348449,
+              75.36108396016061,
+              80.27112507261336
+            ],
+            "generated": [
+              432,
+              322,
+              225
+            ],
+            "wire": [
+              null,
+              null,
+              null
+            ],
+            "legacy_copies": {},
+            "mps_live_tensor_B": 2704091648,
+            "driver_B": 3460890624
+          }
+        ]
+      }
+    }
+  ],
+  "dev_manifest": "b2631b1759b3844294510bac761b95a4157d8d94e1124c99f92e05270dceab6d",
+  "structure": "All compressed modes retain the publisher segmented expert count readback; direct return tensors use current MPS stream."
+}

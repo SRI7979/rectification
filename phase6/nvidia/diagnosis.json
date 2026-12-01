@@ -1,0 +1,1720 @@
+{
+  "backend": "isolated rank Gloo evidence, CPU diagnostic replay",
+  "torch": "2.7.1",
+  "intervention_order": "group/prediction/history; byte differences [versus gold, versus actual]; actual rank codec batching",
+  "source_sha256": "eefeca9d3ed0dd4c579f13ef859828efd6d46e6e7447bbd43ac7e5c810027a10",
+  "cases": [
+    {
+      "arm": "shared32_wide_single",
+      "world": 2,
+      "fixture_sha256": "f8b07902303ee315892e2ebd366caec3ecd1a8f27705c454e85bc04e60513a38",
+      "verification_report_sha256": "bc896c70951534dbecbe087c855222546f1f887b38e8e0924e399fa59cd2dce3",
+      "capture_sha256": "922bbc7c25be8defb317a0c80b57c843c5e66afe0aa7858b72fde251ae98fbac",
+      "gate": {
+        "passed": false,
+        "tested_packets": 96,
+        "oracle_code_or_bf16_bytes_different": 2,
+        "oracle_parameter_bytes_different": 2,
+        "oracle_body_bytes_tested": 75264,
+        "decoded_signal_relative_rmse": 0.0035819151690775217,
+        "compared_output_elements": 196608,
+        "oracle_bf16_elements_different": 298,
+        "max_abs_combined_error": 0.00030517578125,
+        "sender_home_prediction_max_abs": 0.0,
+        "per_forward_aggregate": {
+          "remote_messages": 48,
+          "remote_per_sender_rank": [
+            24,
+            24
+          ],
+          "return_bytes": 38400,
+          "logical_dispatch_bytes": 197985,
+          "fixed_row_dispatch_bytes": 198528,
+          "dispatch_padding_bytes": 543,
+          "count_exchange_bytes": 64,
+          "ledger_bytes_per_rank": [
+            12672,
+            12672
+          ]
+        }
+      },
+      "repetitions": [
+        {
+          "layers": [
+            {
+              "layer": 0,
+              "remote": 12,
+              "group_changed": 0,
+              "sender_prediction_max": 6.705522537231445e-08,
+              "sender_home_prediction_max": 0.0,
+              "history_before_changed": 0,
+              "history_before_max": 0.0,
+              "history_after_changed": 0,
+              "out_of_tolerance_coordinates": 0,
+              "largest_output_to_tolerance": {
+                "token": 0,
+                "dimension": 690,
+                "error": 1.52587890625e-05,
+                "tolerance": 1.5538575098617002e-05,
+                "gold": -0.00341796875,
+                "rank": -0.0034332275390625
+              },
+              "rank_encode_with_gold_operands_diff": 0,
+              "local_arithmetic_interventions": {
+                "local_count_buckets": {
+                  "bytes_vs_gold": 0,
+                  "out_of_tolerance": 0,
+                  "sender_prediction_max_vs_gold": 1.6298145055770874e-09,
+                  "sender_vs_home": 0.0
+                },
+                "per_message_fp64": {
+                  "bytes_vs_gold": 0,
+                  "out_of_tolerance": 0,
+                  "sender_prediction_max_vs_gold": 6.332993507385254e-08,
+                  "sender_vs_home": 0.0
+                }
+              },
+              "packet_diff": [],
+              "operand_swaps_changed_bytes_vs_gold_and_rank": {
+                "gold/gold/gold": [
+                  0,
+                  0
+                ],
+                "gold/gold/rank": [
+                  0,
+                  0
+                ],
+                "gold/rank/gold": [
+                  0,
+                  0
+                ],
+                "gold/rank/rank": [
+                  0,
+                  0
+                ],
+                "rank/gold/gold": [
+                  0,
+                  0
+                ],
+                "rank/gold/rank": [
+                  0,
+                  0
+                ],
+                "rank/rank/gold": [
+                  0,
+                  0
+                ],
+                "rank/rank/rank": [
+                  0,
+                  0
+                ]
+              }
+            },
+            {
+              "layer": 1,
+              "remote": 12,
+              "group_changed": 0,
+              "sender_prediction_max": 1.4901161193847656e-08,
+              "sender_home_prediction_max": 0.0,
+              "history_before_changed": 0,
+              "history_before_max": 0.0,
+              "history_after_changed": 0,
+              "out_of_tolerance_coordinates": 0,
+              "largest_output_to_tolerance": {
+                "token": 0,
+                "dimension": 0,
+                "error": 0.0,
+                "tolerance": 1.806469663279131e-05,
+                "gold": 0.000804901123046875,
+                "rank": 0.000804901123046875
+              },
+              "rank_encode_with_gold_operands_diff": 0,
+              "local_arithmetic_interventions": {
+                "local_count_buckets": {
+                  "bytes_vs_gold": 0,
+                  "out_of_tolerance": 0,
+                  "sender_prediction_max_vs_gold": 1.57160684466362e-09,
+                  "sender_vs_home": 0.0
+                },
+                "per_message_fp64": {
+                  "bytes_vs_gold": 0,
+                  "out_of_tolerance": 0,
+                  "sender_prediction_max_vs_gold": 5.587935447692871e-08,
+                  "sender_vs_home": 0.0
+                }
+              },
+              "packet_diff": [],
+              "operand_swaps_changed_bytes_vs_gold_and_rank": {
+                "gold/gold/gold": [
+                  0,
+                  0
+                ],
+                "gold/gold/rank": [
+                  0,
+                  0
+                ],
+                "gold/rank/gold": [
+                  0,
+                  0
+                ],
+                "gold/rank/rank": [
+                  0,
+                  0
+                ],
+                "rank/gold/gold": [
+                  0,
+                  0
+                ],
+                "rank/gold/rank": [
+                  0,
+                  0
+                ],
+                "rank/rank/gold": [
+                  0,
+                  0
+                ],
+                "rank/rank/rank": [
+                  0,
+                  0
+                ]
+              }
+            },
+            {
+              "layer": 2,
+              "remote": 12,
+              "group_changed": 0,
+              "sender_prediction_max": 1.862645149230957e-09,
+              "sender_home_prediction_max": 0.0,
+              "history_before_changed": 0,
+              "history_before_max": 0.0,
+              "history_after_changed": 195,
+              "out_of_tolerance_coordinates": 131,
+              "largest_output_to_tolerance": {
+                "token": 11,
+                "dimension": 1739,
+                "error": 0.0002593994140625,
+                "tolerance": 1.0305785735909012e-06,
+                "gold": 0.0001277923583984375,
+                "rank": 0.0003871917724609375
+              },
+              "rank_encode_with_gold_operands_diff": 0,
+              "local_arithmetic_interventions": {
+                "local_count_buckets": {
+                  "bytes_vs_gold": 0,
+                  "out_of_tolerance": 0,
+                  "sender_prediction_max_vs_gold": 1.3969838619232178e-09,
+                  "sender_vs_home": 0.0
+                },
+                "per_message_fp64": {
+                  "bytes_vs_gold": 2,
+                  "out_of_tolerance": 131,
+                  "sender_prediction_max_vs_gold": 1.30385160446167e-08,
+                  "sender_vs_home": 0.0
+                }
+              },
+              "packet_diff": [
+                {
+                  "token": 11,
+                  "sender": 0,
+                  "home": 1,
+                  "codes": [
+                    {
+                      "coordinate": 1708,
+                      "group": 6,
+                      "gold_code": 5,
+                      "rank_code": 4,
+                      "gold_rotated": 0.004374664276838303,
+                      "rank_rotated": 0.004374663811177015,
+                      "gold_assignment": 1.500054955482483,
+                      "rank_assignment": 1.4990743398666382,
+                      "boundary": 1.5
+                    }
+                  ],
+                  "parameters": [
+                    {
+                      "index": 6,
+                      "kind": "scale",
+                      "group": 6,
+                      "gold": 0.0029163360595703125,
+                      "rank": 0.002918243408203125,
+                      "half_midpoint": 0.0029172897338867188,
+                      "gold_before_half": 0.002917289501056075,
+                      "rank_before_half": 0.0029172899667173624
+                    }
+                  ]
+                }
+              ],
+              "operand_swaps_changed_bytes_vs_gold_and_rank": {
+                "gold/gold/gold": [
+                  0,
+                  2
+                ],
+                "gold/gold/rank": [
+                  0,
+                  2
+                ],
+                "gold/rank/gold": [
+                  2,
+                  0
+                ],
+                "gold/rank/rank": [
+                  2,
+                  0
+                ],
+                "rank/gold/gold": [
+                  0,
+                  2
+                ],
+                "rank/gold/rank": [
+                  0,
+                  2
+                ],
+                "rank/rank/gold": [
+                  2,
+                  0
+                ],
+                "rank/rank/rank": [
+                  2,
+                  0
+                ]
+              }
+            },
+            {
+              "layer": 3,
+              "remote": 12,
+              "group_changed": 0,
+              "sender_prediction_max": 1.4901161193847656e-08,
+              "sender_home_prediction_max": 0.0,
+              "history_before_changed": 195,
+              "history_before_max": 0.0001913309097290039,
+              "history_after_changed": 193,
+              "out_of_tolerance_coordinates": 0,
+              "largest_output_to_tolerance": {
+                "token": 0,
+                "dimension": 0,
+                "error": 0.0,
+                "tolerance": 0.0001440078194718808,
+                "gold": 0.0203857421875,
+                "rank": 0.0203857421875
+              },
+              "rank_encode_with_gold_operands_diff": 0,
+              "local_arithmetic_interventions": {
+                "local_count_buckets": {
+                  "bytes_vs_gold": 0,
+                  "out_of_tolerance": 0,
+                  "sender_prediction_max_vs_gold": 3.6135315895080566e-07,
+                  "sender_vs_home": 0.0
+                },
+                "per_message_fp64": {
+                  "bytes_vs_gold": 0,
+                  "out_of_tolerance": 0,
+                  "sender_prediction_max_vs_gold": 2.384185791015625e-06,
+                  "sender_vs_home": 0.0
+                }
+              },
+              "packet_diff": [],
+              "operand_swaps_changed_bytes_vs_gold_and_rank": {
+                "gold/gold/gold": [
+                  0,
+                  0
+                ],
+                "gold/gold/rank": [
+                  0,
+                  0
+                ],
+                "gold/rank/gold": [
+                  0,
+                  0
+                ],
+                "gold/rank/rank": [
+                  0,
+                  0
+                ],
+                "rank/gold/gold": [
+                  0,
+                  0
+                ],
+                "rank/gold/rank": [
+                  0,
+                  0
+                ],
+                "rank/rank/gold": [
+                  0,
+                  0
+                ],
+                "rank/rank/rank": [
+                  0,
+                  0
+                ]
+              }
+            }
+          ],
+          "local_solver_totals": {
+            "local_count_buckets": {
+              "decoded_relative_rms": 0.0,
+              "combined_outside_gate": 0,
+              "within_both_numerical_limits": true
+            },
+            "per_message_fp64": {
+              "decoded_relative_rms": 0.0035819151690775217,
+              "combined_outside_gate": 131,
+              "within_both_numerical_limits": false
+            }
+          }
+        },
+        {
+          "layers": [
+            {
+              "layer": 0,
+              "remote": 12,
+              "group_changed": 0,
+              "sender_prediction_max": 6.705522537231445e-08,
+              "sender_home_prediction_max": 0.0,
+              "history_before_changed": 0,
+              "history_before_max": 0.0,
+              "history_after_changed": 0,
+              "out_of_tolerance_coordinates": 0,
+              "largest_output_to_tolerance": {
+                "token": 0,
+                "dimension": 690,
+                "error": 1.52587890625e-05,
+                "tolerance": 1.5538575098617002e-05,
+                "gold": -0.00341796875,
+                "rank": -0.0034332275390625
+              },
+              "rank_encode_with_gold_operands_diff": 0,
+              "local_arithmetic_interventions": {
+                "local_count_buckets": {
+                  "bytes_vs_gold": 0,
+                  "out_of_tolerance": 0,
+                  "sender_prediction_max_vs_gold": 1.6298145055770874e-09,
+                  "sender_vs_home": 0.0
+                },
+                "per_message_fp64": {
+                  "bytes_vs_gold": 0,
+                  "out_of_tolerance": 0,
+                  "sender_prediction_max_vs_gold": 6.332993507385254e-08,
+                  "sender_vs_home": 0.0
+                }
+              },
+              "packet_diff": [],
+              "operand_swaps_changed_bytes_vs_gold_and_rank": {
+                "gold/gold/gold": [
+                  0,
+                  0
+                ],
+                "gold/gold/rank": [
+                  0,
+                  0
+                ],
+                "gold/rank/gold": [
+                  0,
+                  0
+                ],
+                "gold/rank/rank": [
+                  0,
+                  0
+                ],
+                "rank/gold/gold": [
+                  0,
+                  0
+                ],
+                "rank/gold/rank": [
+                  0,
+                  0
+                ],
+                "rank/rank/gold": [
+                  0,
+                  0
+                ],
+                "rank/rank/rank": [
+                  0,
+                  0
+                ]
+              }
+            },
+            {
+              "layer": 1,
+              "remote": 12,
+              "group_changed": 0,
+              "sender_prediction_max": 1.4901161193847656e-08,
+              "sender_home_prediction_max": 0.0,
+              "history_before_changed": 0,
+              "history_before_max": 0.0,
+              "history_after_changed": 0,
+              "out_of_tolerance_coordinates": 0,
+              "largest_output_to_tolerance": {
+                "token": 0,
+                "dimension": 0,
+                "error": 0.0,
+                "tolerance": 1.806469663279131e-05,
+                "gold": 0.000804901123046875,
+                "rank": 0.000804901123046875
+              },
+              "rank_encode_with_gold_operands_diff": 0,
+              "local_arithmetic_interventions": {
+                "local_count_buckets": {
+                  "bytes_vs_gold": 0,
+                  "out_of_tolerance": 0,
+                  "sender_prediction_max_vs_gold": 1.57160684466362e-09,
+                  "sender_vs_home": 0.0
+                },
+                "per_message_fp64": {
+                  "bytes_vs_gold": 0,
+                  "out_of_tolerance": 0,
+                  "sender_prediction_max_vs_gold": 5.587935447692871e-08,
+                  "sender_vs_home": 0.0
+                }
+              },
+              "packet_diff": [],
+              "operand_swaps_changed_bytes_vs_gold_and_rank": {
+                "gold/gold/gold": [
+                  0,
+                  0
+                ],
+                "gold/gold/rank": [
+                  0,
+                  0
+                ],
+                "gold/rank/gold": [
+                  0,
+                  0
+                ],
+                "gold/rank/rank": [
+                  0,
+                  0
+                ],
+                "rank/gold/gold": [
+                  0,
+                  0
+                ],
+                "rank/gold/rank": [
+                  0,
+                  0
+                ],
+                "rank/rank/gold": [
+                  0,
+                  0
+                ],
+                "rank/rank/rank": [
+                  0,
+                  0
+                ]
+              }
+            },
+            {
+              "layer": 2,
+              "remote": 12,
+              "group_changed": 0,
+              "sender_prediction_max": 1.862645149230957e-09,
+              "sender_home_prediction_max": 0.0,
+              "history_before_changed": 0,
+              "history_before_max": 0.0,
+              "history_after_changed": 195,
+              "out_of_tolerance_coordinates": 131,
+              "largest_output_to_tolerance": {
+                "token": 11,
+                "dimension": 1739,
+                "error": 0.0002593994140625,
+                "tolerance": 1.0305785735909012e-06,
+                "gold": 0.0001277923583984375,
+                "rank": 0.0003871917724609375
+              },
+              "rank_encode_with_gold_operands_diff": 0,
+              "local_arithmetic_interventions": {
+                "local_count_buckets": {
+                  "bytes_vs_gold": 0,
+                  "out_of_tolerance": 0,
+                  "sender_prediction_max_vs_gold": 1.3969838619232178e-09,
+                  "sender_vs_home": 0.0
+                },
+                "per_message_fp64": {
+                  "bytes_vs_gold": 2,
+                  "out_of_tolerance": 131,
+                  "sender_prediction_max_vs_gold": 1.30385160446167e-08,
+                  "sender_vs_home": 0.0
+                }
+              },
+              "packet_diff": [
+                {
+                  "token": 11,
+                  "sender": 0,
+                  "home": 1,
+                  "codes": [
+                    {
+                      "coordinate": 1708,
+                      "group": 6,
+                      "gold_code": 5,
+                      "rank_code": 4,
+                      "gold_rotated": 0.004374664276838303,
+                      "rank_rotated": 0.004374663811177015,
+                      "gold_assignment": 1.500054955482483,
+                      "rank_assignment": 1.4990743398666382,
+                      "boundary": 1.5
+                    }
+                  ],
+                  "parameters": [
+                    {
+                      "index": 6,
+                      "kind": "scale",
+                      "group": 6,
+                      "gold": 0.0029163360595703125,
+                      "rank": 0.002918243408203125,
+                      "half_midpoint": 0.0029172897338867188,
+                      "gold_before_half": 0.002917289501056075,
+                      "rank_before_half": 0.0029172899667173624
+                    }
+                  ]
+                }
+              ],
+              "operand_swaps_changed_bytes_vs_gold_and_rank": {
+                "gold/gold/gold": [
+                  0,
+                  2
+                ],
+                "gold/gold/rank": [
+                  0,
+                  2
+                ],
+                "gold/rank/gold": [
+                  2,
+                  0
+                ],
+                "gold/rank/rank": [
+                  2,
+                  0
+                ],
+                "rank/gold/gold": [
+                  0,
+                  2
+                ],
+                "rank/gold/rank": [
+                  0,
+                  2
+                ],
+                "rank/rank/gold": [
+                  2,
+                  0
+                ],
+                "rank/rank/rank": [
+                  2,
+                  0
+                ]
+              }
+            },
+            {
+              "layer": 3,
+              "remote": 12,
+              "group_changed": 0,
+              "sender_prediction_max": 1.4901161193847656e-08,
+              "sender_home_prediction_max": 0.0,
+              "history_before_changed": 195,
+              "history_before_max": 0.0001913309097290039,
+              "history_after_changed": 193,
+              "out_of_tolerance_coordinates": 0,
+              "largest_output_to_tolerance": {
+                "token": 0,
+                "dimension": 0,
+                "error": 0.0,
+                "tolerance": 0.0001440078194718808,
+                "gold": 0.0203857421875,
+                "rank": 0.0203857421875
+              },
+              "rank_encode_with_gold_operands_diff": 0,
+              "local_arithmetic_interventions": {
+                "local_count_buckets": {
+                  "bytes_vs_gold": 0,
+                  "out_of_tolerance": 0,
+                  "sender_prediction_max_vs_gold": 3.6135315895080566e-07,
+                  "sender_vs_home": 0.0
+                },
+                "per_message_fp64": {
+                  "bytes_vs_gold": 0,
+                  "out_of_tolerance": 0,
+                  "sender_prediction_max_vs_gold": 2.384185791015625e-06,
+                  "sender_vs_home": 0.0
+                }
+              },
+              "packet_diff": [],
+              "operand_swaps_changed_bytes_vs_gold_and_rank": {
+                "gold/gold/gold": [
+                  0,
+                  0
+                ],
+                "gold/gold/rank": [
+                  0,
+                  0
+                ],
+                "gold/rank/gold": [
+                  0,
+                  0
+                ],
+                "gold/rank/rank": [
+                  0,
+                  0
+                ],
+                "rank/gold/gold": [
+                  0,
+                  0
+                ],
+                "rank/gold/rank": [
+                  0,
+                  0
+                ],
+                "rank/rank/gold": [
+                  0,
+                  0
+                ],
+                "rank/rank/rank": [
+                  0,
+                  0
+                ]
+              }
+            }
+          ],
+          "local_solver_totals": {
+            "local_count_buckets": {
+              "decoded_relative_rms": 0.0,
+              "combined_outside_gate": 0,
+              "within_both_numerical_limits": true
+            },
+            "per_message_fp64": {
+              "decoded_relative_rms": 0.0035819151690775217,
+              "combined_outside_gate": 131,
+              "within_both_numerical_limits": false
+            }
+          }
+        }
+      ],
+      "reproduced_rank_artifacts": {
+        "rank0/r0/shared32_wide_single/00.safetensors": "8ad2914c6de91896cb3c873583e449c182c4a73bfc68a63382a3d30baf1501d4",
+        "rank1/r0/shared32_wide_single/00.safetensors": "ba0dacca37a94abfdf7ce19b07610dc34b52a0ad2d7667a28e42fe29847db8af",
+        "rank0/r0/shared32_wide_single/01.safetensors": "72a6a426c390fceb545b783652229a2e2dc9264e812f501a009587d0b0f830dc",
+        "rank1/r0/shared32_wide_single/01.safetensors": "d31569e584eadcf063b55a75569fffb0ff0b3b200cd6e3c3c9dff184b6e6a67b",
+        "rank0/r0/shared32_wide_single/02.safetensors": "e5e273f1d1ce40f95e5697ed51f87f94e0650f62f902852b67ed20c926a68af6",
+        "rank1/r0/shared32_wide_single/02.safetensors": "46af7b57308a1ff3355e26d7579c4f17b0eb37fde3f0c4169ddb007ce81b4897",
+        "rank0/r0/shared32_wide_single/03.safetensors": "f2177665694c5059ffd0cf2c2b6b132455858474463f4e16d9290e225b3a204f",
+        "rank1/r0/shared32_wide_single/03.safetensors": "99bc2870393a936aaa7241cdb94b9d8184290f1424dc78f4b68c26b24e8b8687",
+        "rank0/r1/shared32_wide_single/00.safetensors": "b1deef070de14306b5a264073c44cd648ee13a3ceb37bcc29062e5c5e3e0c703",
+        "rank1/r1/shared32_wide_single/00.safetensors": "fef5ec3f57344c26f3c9db62e018ddebce246efbbb9311aa6d5e11ca49a121fd",
+        "rank0/r1/shared32_wide_single/01.safetensors": "58cce2e5158e35508e032bb70b14ab67d4bd036423dc493ad5621d8721b85ff7",
+        "rank1/r1/shared32_wide_single/01.safetensors": "be3ab9a4d472b8b18022cf684925a872f1d8b91ac546e0c5cd46d307e726cb22",
+        "rank0/r1/shared32_wide_single/02.safetensors": "35e2d0eba1f4faf0ae9bc4315b39556d0e6893d1d465fe91b9205eb32a5ad8ed",
+        "rank1/r1/shared32_wide_single/02.safetensors": "615dfddbe73794ebe3e9abbfb6c3e4649c384860ff63edb0212cdc0c561f18c5",
+        "rank0/r1/shared32_wide_single/03.safetensors": "3d1e4bc513b4a143226c4804e2bfb9990fea1128e991f8d7b5d6239575c35a3b",
+        "rank1/r1/shared32_wide_single/03.safetensors": "b7c67538ee110df672d1f35e678513e04d5889654a5aad74dcc2e1fce259917a"
+      },
+      "independent_gate_replay": {
+        "code_bytes": 2,
+        "parameter_bytes": 2,
+        "output_elements": 298,
+        "outside": 262,
+        "diff2": 1.699030376713812e-05,
+        "ref2": 1.3242517369583295,
+        "relative_rmse": 0.003581915169077521
+      },
+      "isolated_bucket_retest": {
+        "passed": true,
+        "world": 2,
+        "source": {
+          "phase5/dist/dist_runner.py": "d4e2b65f19c73c19733e77255e42e4673bc3313f1ad5c753f3048bd630b83ca0",
+          "phase5/dist/shared.py": "7b354e8d4ac882b7eb7c0c3ab953a270ba677eca37e6e5787749be24dd9c5cd9",
+          "phase5/dist/verify.py": "e02d9f0cd37ab7bbaf0ececcc5115cf04082252a11f753755cc5e2579088569c",
+          "phase3/codec.py": "b82109d9db10d39bf6f3c2f151296551ab1575dea2e7b38c033554fa2d53b4f9",
+          "phase3/offset.py": "c7a8a4ccb71c8a318220e3f13dbbf916ac6771b58d9c3e8c66ef742710d0864f",
+          "phase3/results/calibrated.json": "7c9d2a998618c1d5b1c467164cffb579f6ca0484a90df4f3b8d2ee7a724239a8",
+          "phase4/wire4.py": "c3253986c6b77ac1361da4499cd967bbdcda65a892a1d4fdd0842be54ddc9dae",
+          "phase6/nvidia/device_codec.py": "5d0c1158caa504bca59b968b6ad4c6a344e079b03d009b6578e070e6e3abf27d",
+          "phase6/nvidia/fit.cuh": "e4a0dda7c99166357bcaf77dc1855a4ce73b47cdda4f60a5caf718961127253c",
+          "phase6/nvidia/gate.py": "668d2e501cd69cd1832e3db036352969b8e87b7f35c98dbe1858402abc34947b",
+          "phase5/cuda/returns.cu": "d6c05c15bc8c2005b59fddc0006b98eaed011529d93074ecad9fa7c3613c8720",
+          "phase5/cuda_codec.py": "fe51148672eda11c5d4bb9b89084be7ec49c417b4fc400fec2c93e5e53373d07",
+          "phase6/nvidia/adapter.py": "2b55f8a4107b4182e653bd66f12d545927b95e008c28b46ca7d14a8ba153c286",
+          "phase6/nvidia/owner.py": "e2dfc311dabd1da00d00d69c4f55397fbcf1e859ab7868274aaa31d3628ef46b",
+          "phase6/nvidia/diagnosis.py": "eefeca9d3ed0dd4c579f13ef859828efd6d46e6e7447bbd43ac7e5c810027a10"
+        },
+        "fixture_sha256": "f8b07902303ee315892e2ebd366caec3ecd1a8f27705c454e85bc04e60513a38",
+        "metrics": {
+          "grouped_bf16": {
+            "passed": true,
+            "tested_packets": 96,
+            "oracle_code_or_bf16_bytes_different": 0,
+            "oracle_parameter_bytes_different": 0,
+            "oracle_body_bytes_tested": 393216,
+            "decoded_signal_relative_rmse": 0.0,
+            "compared_output_elements": 196608,
+            "oracle_bf16_elements_different": 0,
+            "max_abs_combined_error": 0.0,
+            "sender_home_prediction_max_abs": 0.0,
+            "per_forward_aggregate": {
+              "remote_messages": 48,
+              "remote_per_sender_rank": [
+                24,
+                24
+              ],
+              "return_bytes": 197376,
+              "logical_dispatch_bytes": 197985,
+              "fixed_row_dispatch_bytes": 198528,
+              "dispatch_padding_bytes": 543,
+              "count_exchange_bytes": 64,
+              "ledger_bytes_per_rank": [
+                0,
+                0
+              ]
+            }
+          },
+          "shared32_plain": {
+            "passed": true,
+            "tested_packets": 96,
+            "oracle_code_or_bf16_bytes_different": 0,
+            "oracle_parameter_bytes_different": 0,
+            "oracle_body_bytes_tested": 73728,
+            "decoded_signal_relative_rmse": 0.0,
+            "compared_output_elements": 196608,
+            "oracle_bf16_elements_different": 4,
+            "max_abs_combined_error": 4.76837158203125e-07,
+            "sender_home_prediction_max_abs": 0.0,
+            "per_forward_aggregate": {
+              "remote_messages": 48,
+              "remote_per_sender_rank": [
+                24,
+                24
+              ],
+              "return_bytes": 37632,
+              "logical_dispatch_bytes": 197985,
+              "fixed_row_dispatch_bytes": 198528,
+              "dispatch_padding_bytes": 543,
+              "count_exchange_bytes": 64,
+              "ledger_bytes_per_rank": [
+                0,
+                0
+              ]
+            }
+          },
+          "shared32_wide_single": {
+            "passed": true,
+            "tested_packets": 96,
+            "oracle_code_or_bf16_bytes_different": 0,
+            "oracle_parameter_bytes_different": 0,
+            "oracle_body_bytes_tested": 75264,
+            "decoded_signal_relative_rmse": 0.0,
+            "compared_output_elements": 196608,
+            "oracle_bf16_elements_different": 4,
+            "max_abs_combined_error": 4.76837158203125e-07,
+            "sender_home_prediction_max_abs": 0.0,
+            "per_forward_aggregate": {
+              "remote_messages": 48,
+              "remote_per_sender_rank": [
+                24,
+                24
+              ],
+              "return_bytes": 38400,
+              "logical_dispatch_bytes": 197985,
+              "fixed_row_dispatch_bytes": 198528,
+              "dispatch_padding_bytes": 543,
+              "count_exchange_bytes": 64,
+              "ledger_bytes_per_rank": [
+                12672,
+                12672
+              ]
+            }
+          },
+          "fp32_predict": {
+            "passed": true,
+            "tested_packets": 96,
+            "oracle_code_or_bf16_bytes_different": 0,
+            "oracle_parameter_bytes_different": 0,
+            "oracle_body_bytes_tested": 0,
+            "decoded_signal_relative_rmse": 0.0,
+            "compared_output_elements": 196608,
+            "oracle_bf16_elements_different": 244,
+            "max_abs_combined_error": 3.0517578125e-05,
+            "sender_home_prediction_max_abs": 0.0,
+            "per_forward_aggregate": {
+              "remote_messages": 48,
+              "remote_per_sender_rank": [
+                24,
+                24
+              ],
+              "return_bytes": 393984,
+              "logical_dispatch_bytes": 197985,
+              "fixed_row_dispatch_bytes": 198528,
+              "dispatch_padding_bytes": 543,
+              "count_exchange_bytes": 64,
+              "ledger_bytes_per_rank": [
+                0,
+                0
+              ]
+            }
+          },
+          "zero_gain": {
+            "passed": true,
+            "tested_packets": 96,
+            "oracle_code_or_bf16_bytes_different": 0,
+            "oracle_parameter_bytes_different": 0,
+            "oracle_body_bytes_tested": 73728,
+            "decoded_signal_relative_rmse": 0.0,
+            "compared_output_elements": 196608,
+            "oracle_bf16_elements_different": 4,
+            "max_abs_combined_error": 4.76837158203125e-07,
+            "sender_home_prediction_max_abs": 0.0,
+            "per_forward_aggregate": {
+              "remote_messages": 48,
+              "remote_per_sender_rank": [
+                24,
+                24
+              ],
+              "return_bytes": 37632,
+              "logical_dispatch_bytes": 197985,
+              "fixed_row_dispatch_bytes": 198528,
+              "dispatch_padding_bytes": 543,
+              "count_exchange_bytes": 64,
+              "ledger_bytes_per_rank": [
+                12672,
+                12672
+              ]
+            }
+          },
+          "fp32_residual": {
+            "passed": true,
+            "tested_packets": 96,
+            "oracle_code_or_bf16_bytes_different": 0,
+            "oracle_parameter_bytes_different": 0,
+            "oracle_body_bytes_tested": 0,
+            "decoded_signal_relative_rmse": 0.0,
+            "compared_output_elements": 196608,
+            "oracle_bf16_elements_different": 0,
+            "max_abs_combined_error": 0.0,
+            "sender_home_prediction_max_abs": 0.0,
+            "per_forward_aggregate": {
+              "remote_messages": 48,
+              "remote_per_sender_rank": [
+                24,
+                24
+              ],
+              "return_bytes": 393984,
+              "logical_dispatch_bytes": 197985,
+              "fixed_row_dispatch_bytes": 198528,
+              "dispatch_padding_bytes": 543,
+              "count_exchange_bytes": 64,
+              "ledger_bytes_per_rank": [
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "rank_result_sha256": [
+          "e7aac23f4754fa6fbcb1ef202291a716ba33599803de26bbe2fa917d5c8bebdd",
+          "78b099bd2c4567f2280dcf9f2c939d7fe770f6d6a9e40c8912d5815839623760"
+        ]
+      }
+    },
+    {
+      "arm": "shared32_p3_single",
+      "world": 8,
+      "fixture_sha256": "b0cf6aed7b6418b050ff266a927206153326c7abe87e324487ab8ea6ef212182",
+      "verification_report_sha256": "61b55de52e6eeda75b77b2fd0fbcda6d37e3a83109fbcc1aa1b064995d3b5e2d",
+      "capture_sha256": "922bbc7c25be8defb317a0c80b57c843c5e66afe0aa7858b72fde251ae98fbac",
+      "gate": {
+        "passed": false,
+        "tested_packets": 62,
+        "oracle_code_or_bf16_bytes_different": 2,
+        "oracle_parameter_bytes_different": 8,
+        "oracle_body_bytes_tested": 55552,
+        "decoded_signal_relative_rmse": 0.0006176557365570384,
+        "compared_output_elements": 24576,
+        "oracle_bf16_elements_different": 264,
+        "max_abs_combined_error": 6.103515625e-05,
+        "sender_home_prediction_max_abs": 7.152557373046875e-07,
+        "per_forward_aggregate": {
+          "remote_messages": 31,
+          "remote_per_sender_rank": [
+            3,
+            2,
+            4,
+            4,
+            5,
+            6,
+            2,
+            5
+          ],
+          "return_bytes": 28272,
+          "logical_dispatch_bytes": 127610,
+          "fixed_row_dispatch_bytes": 128216,
+          "dispatch_padding_bytes": 606,
+          "count_exchange_bytes": 896,
+          "ledger_bytes_per_rank": [
+            4224,
+            4224,
+            4224,
+            6336,
+            6336,
+            6336,
+            6336,
+            6336
+          ]
+        }
+      },
+      "repetitions": [
+        {
+          "layers": [
+            {
+              "layer": 0,
+              "remote": 14,
+              "group_changed": 0,
+              "sender_prediction_max": 6.705522537231445e-08,
+              "sender_home_prediction_max": 6.705522537231445e-08,
+              "history_before_changed": 0,
+              "history_before_max": 0.0,
+              "history_after_changed": 6,
+              "out_of_tolerance_coordinates": 0,
+              "largest_output_to_tolerance": {
+                "token": 2,
+                "dimension": 1743,
+                "error": 3.814697265625e-06,
+                "tolerance": 4.0563963921158575e-06,
+                "gold": 0.000614166259765625,
+                "rank": 0.00061798095703125
+              },
+              "rank_encode_with_gold_operands_diff": 0,
+              "local_arithmetic_interventions": {
+                "local_count_buckets": {
+                  "bytes_vs_gold": 0,
+                  "out_of_tolerance": 0,
+                  "sender_prediction_max_vs_gold": 2.9802322387695312e-08,
+                  "sender_vs_home": 2.9802322387695312e-08
+                },
+                "per_message_fp64": {
+                  "bytes_vs_gold": 0,
+                  "out_of_tolerance": 0,
+                  "sender_prediction_max_vs_gold": 1.862645149230957e-08,
+                  "sender_vs_home": 0.0
+                }
+              },
+              "packet_diff": [
+                {
+                  "token": 2,
+                  "sender": 5,
+                  "home": 2,
+                  "codes": [],
+                  "parameters": [
+                    {
+                      "index": 27,
+                      "kind": "scale",
+                      "group": 27,
+                      "gold": 0.00047278404235839844,
+                      "rank": 0.0004730224609375,
+                      "half_midpoint": 0.0004729032516479492,
+                      "gold_before_half": 0.0004729031934402883,
+                      "rank_before_half": 0.0004729032516479492
+                    },
+                    {
+                      "index": 59,
+                      "kind": "intercept",
+                      "group": 27,
+                      "gold": -0.0012006759643554688,
+                      "rank": -0.001201629638671875,
+                      "half_midpoint": -0.0012011528015136719
+                    }
+                  ]
+                }
+              ],
+              "operand_swaps_changed_bytes_vs_gold_and_rank": {
+                "gold/gold/gold": [
+                  0,
+                  2
+                ],
+                "gold/gold/rank": [
+                  0,
+                  2
+                ],
+                "gold/rank/gold": [
+                  2,
+                  0
+                ],
+                "gold/rank/rank": [
+                  2,
+                  0
+                ],
+                "rank/gold/gold": [
+                  0,
+                  2
+                ],
+                "rank/gold/rank": [
+                  0,
+                  2
+                ],
+                "rank/rank/gold": [
+                  2,
+                  0
+                ],
+                "rank/rank/rank": [
+                  2,
+                  0
+                ]
+              }
+            },
+            {
+              "layer": 1,
+              "remote": 17,
+              "group_changed": 0,
+              "sender_prediction_max": 7.450580596923828e-09,
+              "sender_home_prediction_max": 7.152557373046875e-07,
+              "history_before_changed": 6,
+              "history_before_max": 2.86102294921875e-06,
+              "history_after_changed": 128,
+              "out_of_tolerance_coordinates": 98,
+              "largest_output_to_tolerance": {
+                "token": 2,
+                "dimension": 1776,
+                "error": 3.921985626220703e-05,
+                "tolerance": 3.4504395785006636e-07,
+                "gold": 6.008148193359375e-05,
+                "rank": 2.086162567138672e-05
+              },
+              "rank_encode_with_gold_operands_diff": 0,
+              "local_arithmetic_interventions": {
+                "local_count_buckets": {
+                  "bytes_vs_gold": 0,
+                  "out_of_tolerance": 0,
+                  "sender_prediction_max_vs_gold": 1.4901161193847656e-08,
+                  "sender_vs_home": 3.725290298461914e-09
+                },
+                "per_message_fp64": {
+                  "bytes_vs_gold": 0,
+                  "out_of_tolerance": 0,
+                  "sender_prediction_max_vs_gold": 1.1920928955078125e-06,
+                  "sender_vs_home": 0.0
+                }
+              },
+              "packet_diff": [
+                {
+                  "token": 2,
+                  "sender": 5,
+                  "home": 2,
+                  "codes": [
+                    {
+                      "coordinate": 1712,
+                      "group": 26,
+                      "gold_code": 3,
+                      "rank_code": 2,
+                      "gold_rotated": -0.00020021824457217008,
+                      "rank_rotated": -0.00020091368060093373,
+                      "gold_assignment": 2.5001204013824463,
+                      "rank_assignment": 2.498548984527588,
+                      "boundary": 2.5
+                    }
+                  ],
+                  "parameters": [
+                    {
+                      "index": 27,
+                      "kind": "scale",
+                      "group": 27,
+                      "gold": 0.00042438507080078125,
+                      "rank": 0.0004241466522216797,
+                      "half_midpoint": 0.00042426586151123047,
+                      "gold_before_half": 0.000424273224780336,
+                      "rank_before_half": 0.00042422747355885804
+                    },
+                    {
+                      "index": 59,
+                      "kind": "intercept",
+                      "group": 27,
+                      "gold": -0.0013093948364257812,
+                      "rank": -0.001308441162109375,
+                      "half_midpoint": -0.0013089179992675781
+                    }
+                  ]
+                }
+              ],
+              "operand_swaps_changed_bytes_vs_gold_and_rank": {
+                "gold/gold/gold": [
+                  0,
+                  3
+                ],
+                "gold/gold/rank": [
+                  3,
+                  0
+                ],
+                "gold/rank/gold": [
+                  0,
+                  3
+                ],
+                "gold/rank/rank": [
+                  3,
+                  0
+                ],
+                "rank/gold/gold": [
+                  0,
+                  3
+                ],
+                "rank/gold/rank": [
+                  3,
+                  0
+                ],
+                "rank/rank/gold": [
+                  0,
+                  3
+                ],
+                "rank/rank/rank": [
+                  3,
+                  0
+                ]
+              }
+            }
+          ],
+          "local_solver_totals": {
+            "local_count_buckets": {
+              "decoded_relative_rms": 0.0,
+              "combined_outside_gate": 0,
+              "within_both_numerical_limits": true
+            },
+            "per_message_fp64": {
+              "decoded_relative_rms": 0.0,
+              "combined_outside_gate": 0,
+              "within_both_numerical_limits": true
+            }
+          }
+        },
+        {
+          "layers": [
+            {
+              "layer": 0,
+              "remote": 14,
+              "group_changed": 0,
+              "sender_prediction_max": 6.705522537231445e-08,
+              "sender_home_prediction_max": 6.705522537231445e-08,
+              "history_before_changed": 0,
+              "history_before_max": 0.0,
+              "history_after_changed": 6,
+              "out_of_tolerance_coordinates": 0,
+              "largest_output_to_tolerance": {
+                "token": 2,
+                "dimension": 1743,
+                "error": 3.814697265625e-06,
+                "tolerance": 4.0563963921158575e-06,
+                "gold": 0.000614166259765625,
+                "rank": 0.00061798095703125
+              },
+              "rank_encode_with_gold_operands_diff": 0,
+              "local_arithmetic_interventions": {
+                "local_count_buckets": {
+                  "bytes_vs_gold": 0,
+                  "out_of_tolerance": 0,
+                  "sender_prediction_max_vs_gold": 2.9802322387695312e-08,
+                  "sender_vs_home": 2.9802322387695312e-08
+                },
+                "per_message_fp64": {
+                  "bytes_vs_gold": 0,
+                  "out_of_tolerance": 0,
+                  "sender_prediction_max_vs_gold": 1.862645149230957e-08,
+                  "sender_vs_home": 0.0
+                }
+              },
+              "packet_diff": [
+                {
+                  "token": 2,
+                  "sender": 5,
+                  "home": 2,
+                  "codes": [],
+                  "parameters": [
+                    {
+                      "index": 27,
+                      "kind": "scale",
+                      "group": 27,
+                      "gold": 0.00047278404235839844,
+                      "rank": 0.0004730224609375,
+                      "half_midpoint": 0.0004729032516479492,
+                      "gold_before_half": 0.0004729031934402883,
+                      "rank_before_half": 0.0004729032516479492
+                    },
+                    {
+                      "index": 59,
+                      "kind": "intercept",
+                      "group": 27,
+                      "gold": -0.0012006759643554688,
+                      "rank": -0.001201629638671875,
+                      "half_midpoint": -0.0012011528015136719
+                    }
+                  ]
+                }
+              ],
+              "operand_swaps_changed_bytes_vs_gold_and_rank": {
+                "gold/gold/gold": [
+                  0,
+                  2
+                ],
+                "gold/gold/rank": [
+                  0,
+                  2
+                ],
+                "gold/rank/gold": [
+                  2,
+                  0
+                ],
+                "gold/rank/rank": [
+                  2,
+                  0
+                ],
+                "rank/gold/gold": [
+                  0,
+                  2
+                ],
+                "rank/gold/rank": [
+                  0,
+                  2
+                ],
+                "rank/rank/gold": [
+                  2,
+                  0
+                ],
+                "rank/rank/rank": [
+                  2,
+                  0
+                ]
+              }
+            },
+            {
+              "layer": 1,
+              "remote": 17,
+              "group_changed": 0,
+              "sender_prediction_max": 7.450580596923828e-09,
+              "sender_home_prediction_max": 7.152557373046875e-07,
+              "history_before_changed": 6,
+              "history_before_max": 2.86102294921875e-06,
+              "history_after_changed": 128,
+              "out_of_tolerance_coordinates": 98,
+              "largest_output_to_tolerance": {
+                "token": 2,
+                "dimension": 1776,
+                "error": 3.921985626220703e-05,
+                "tolerance": 3.4504395785006636e-07,
+                "gold": 6.008148193359375e-05,
+                "rank": 2.086162567138672e-05
+              },
+              "rank_encode_with_gold_operands_diff": 0,
+              "local_arithmetic_interventions": {
+                "local_count_buckets": {
+                  "bytes_vs_gold": 0,
+                  "out_of_tolerance": 0,
+                  "sender_prediction_max_vs_gold": 1.4901161193847656e-08,
+                  "sender_vs_home": 3.725290298461914e-09
+                },
+                "per_message_fp64": {
+                  "bytes_vs_gold": 0,
+                  "out_of_tolerance": 0,
+                  "sender_prediction_max_vs_gold": 1.1920928955078125e-06,
+                  "sender_vs_home": 0.0
+                }
+              },
+              "packet_diff": [
+                {
+                  "token": 2,
+                  "sender": 5,
+                  "home": 2,
+                  "codes": [
+                    {
+                      "coordinate": 1712,
+                      "group": 26,
+                      "gold_code": 3,
+                      "rank_code": 2,
+                      "gold_rotated": -0.00020021824457217008,
+                      "rank_rotated": -0.00020091368060093373,
+                      "gold_assignment": 2.5001204013824463,
+                      "rank_assignment": 2.498548984527588,
+                      "boundary": 2.5
+                    }
+                  ],
+                  "parameters": [
+                    {
+                      "index": 27,
+                      "kind": "scale",
+                      "group": 27,
+                      "gold": 0.00042438507080078125,
+                      "rank": 0.0004241466522216797,
+                      "half_midpoint": 0.00042426586151123047,
+                      "gold_before_half": 0.000424273224780336,
+                      "rank_before_half": 0.00042422747355885804
+                    },
+                    {
+                      "index": 59,
+                      "kind": "intercept",
+                      "group": 27,
+                      "gold": -0.0013093948364257812,
+                      "rank": -0.001308441162109375,
+                      "half_midpoint": -0.0013089179992675781
+                    }
+                  ]
+                }
+              ],
+              "operand_swaps_changed_bytes_vs_gold_and_rank": {
+                "gold/gold/gold": [
+                  0,
+                  3
+                ],
+                "gold/gold/rank": [
+                  3,
+                  0
+                ],
+                "gold/rank/gold": [
+                  0,
+                  3
+                ],
+                "gold/rank/rank": [
+                  3,
+                  0
+                ],
+                "rank/gold/gold": [
+                  0,
+                  3
+                ],
+                "rank/gold/rank": [
+                  3,
+                  0
+                ],
+                "rank/rank/gold": [
+                  0,
+                  3
+                ],
+                "rank/rank/rank": [
+                  3,
+                  0
+                ]
+              }
+            }
+          ],
+          "local_solver_totals": {
+            "local_count_buckets": {
+              "decoded_relative_rms": 0.0,
+              "combined_outside_gate": 0,
+              "within_both_numerical_limits": true
+            },
+            "per_message_fp64": {
+              "decoded_relative_rms": 0.0,
+              "combined_outside_gate": 0,
+              "within_both_numerical_limits": true
+            }
+          }
+        }
+      ],
+      "reproduced_rank_artifacts": {
+        "rank0/r0/shared32_p3_single/00.safetensors": "4c2f0d4862946f8ca007253d8e9bf0f2d0decc78167c4c368c380808efea3f64",
+        "rank1/r0/shared32_p3_single/00.safetensors": "92666df684ab4201b4a0aae481773ae0793c803716ea8be86b7f428d1a23793c",
+        "rank2/r0/shared32_p3_single/00.safetensors": "08cc038b775f4afa93a4958d4771991bc2156186ef9873dfc2e269e31b732252",
+        "rank3/r0/shared32_p3_single/00.safetensors": "a404f89c87216c360452b435c1a5da64d7bac22e33810cffd17183489dd160d3",
+        "rank4/r0/shared32_p3_single/00.safetensors": "a404f89c87216c360452b435c1a5da64d7bac22e33810cffd17183489dd160d3",
+        "rank5/r0/shared32_p3_single/00.safetensors": "a404f89c87216c360452b435c1a5da64d7bac22e33810cffd17183489dd160d3",
+        "rank6/r0/shared32_p3_single/00.safetensors": "a404f89c87216c360452b435c1a5da64d7bac22e33810cffd17183489dd160d3",
+        "rank7/r0/shared32_p3_single/00.safetensors": "a404f89c87216c360452b435c1a5da64d7bac22e33810cffd17183489dd160d3",
+        "rank0/r0/shared32_p3_single/01.safetensors": "6db38a11bf91527e926b7d422d416aa550b7588dafa6f027b878927a83a3e84c",
+        "rank1/r0/shared32_p3_single/01.safetensors": "a2498067eed289c116235b4e72c2a5895d6f4335175fd9479ff1786b9fc98a4c",
+        "rank2/r0/shared32_p3_single/01.safetensors": "210907d6ce682d1fddce3175c9c32d41c52660d7bc2545bae8950fef3b0a24cd",
+        "rank3/r0/shared32_p3_single/01.safetensors": "a404f89c87216c360452b435c1a5da64d7bac22e33810cffd17183489dd160d3",
+        "rank4/r0/shared32_p3_single/01.safetensors": "a404f89c87216c360452b435c1a5da64d7bac22e33810cffd17183489dd160d3",
+        "rank5/r0/shared32_p3_single/01.safetensors": "a404f89c87216c360452b435c1a5da64d7bac22e33810cffd17183489dd160d3",
+        "rank6/r0/shared32_p3_single/01.safetensors": "a404f89c87216c360452b435c1a5da64d7bac22e33810cffd17183489dd160d3",
+        "rank7/r0/shared32_p3_single/01.safetensors": "a404f89c87216c360452b435c1a5da64d7bac22e33810cffd17183489dd160d3",
+        "rank0/r1/shared32_p3_single/00.safetensors": "4c2f0d4862946f8ca007253d8e9bf0f2d0decc78167c4c368c380808efea3f64",
+        "rank1/r1/shared32_p3_single/00.safetensors": "92666df684ab4201b4a0aae481773ae0793c803716ea8be86b7f428d1a23793c",
+        "rank2/r1/shared32_p3_single/00.safetensors": "08cc038b775f4afa93a4958d4771991bc2156186ef9873dfc2e269e31b732252",
+        "rank3/r1/shared32_p3_single/00.safetensors": "a404f89c87216c360452b435c1a5da64d7bac22e33810cffd17183489dd160d3",
+        "rank4/r1/shared32_p3_single/00.safetensors": "a404f89c87216c360452b435c1a5da64d7bac22e33810cffd17183489dd160d3",
+        "rank5/r1/shared32_p3_single/00.safetensors": "a404f89c87216c360452b435c1a5da64d7bac22e33810cffd17183489dd160d3",
+        "rank6/r1/shared32_p3_single/00.safetensors": "a404f89c87216c360452b435c1a5da64d7bac22e33810cffd17183489dd160d3",
+        "rank7/r1/shared32_p3_single/00.safetensors": "a404f89c87216c360452b435c1a5da64d7bac22e33810cffd17183489dd160d3",
+        "rank0/r1/shared32_p3_single/01.safetensors": "6db38a11bf91527e926b7d422d416aa550b7588dafa6f027b878927a83a3e84c",
+        "rank1/r1/shared32_p3_single/01.safetensors": "a2498067eed289c116235b4e72c2a5895d6f4335175fd9479ff1786b9fc98a4c",
+        "rank2/r1/shared32_p3_single/01.safetensors": "210907d6ce682d1fddce3175c9c32d41c52660d7bc2545bae8950fef3b0a24cd",
+        "rank3/r1/shared32_p3_single/01.safetensors": "a404f89c87216c360452b435c1a5da64d7bac22e33810cffd17183489dd160d3",
+        "rank4/r1/shared32_p3_single/01.safetensors": "a404f89c87216c360452b435c1a5da64d7bac22e33810cffd17183489dd160d3",
+        "rank5/r1/shared32_p3_single/01.safetensors": "a404f89c87216c360452b435c1a5da64d7bac22e33810cffd17183489dd160d3",
+        "rank6/r1/shared32_p3_single/01.safetensors": "a404f89c87216c360452b435c1a5da64d7bac22e33810cffd17183489dd160d3",
+        "rank7/r1/shared32_p3_single/01.safetensors": "a404f89c87216c360452b435c1a5da64d7bac22e33810cffd17183489dd160d3"
+      },
+      "independent_gate_replay": {
+        "code_bytes": 2,
+        "parameter_bytes": 8,
+        "output_elements": 264,
+        "outside": 196,
+        "diff2": 3.9167130577455936e-07,
+        "ref2": 1.0266650955871763,
+        "relative_rmse": 0.0006176557365570384
+      },
+      "isolated_bucket_retest": {
+        "passed": true,
+        "world": 8,
+        "source": {
+          "phase5/dist/dist_runner.py": "d4e2b65f19c73c19733e77255e42e4673bc3313f1ad5c753f3048bd630b83ca0",
+          "phase5/dist/shared.py": "7b354e8d4ac882b7eb7c0c3ab953a270ba677eca37e6e5787749be24dd9c5cd9",
+          "phase5/dist/verify.py": "e02d9f0cd37ab7bbaf0ececcc5115cf04082252a11f753755cc5e2579088569c",
+          "phase3/codec.py": "b82109d9db10d39bf6f3c2f151296551ab1575dea2e7b38c033554fa2d53b4f9",
+          "phase3/offset.py": "c7a8a4ccb71c8a318220e3f13dbbf916ac6771b58d9c3e8c66ef742710d0864f",
+          "phase3/results/calibrated.json": "7c9d2a998618c1d5b1c467164cffb579f6ca0484a90df4f3b8d2ee7a724239a8",
+          "phase4/wire4.py": "c3253986c6b77ac1361da4499cd967bbdcda65a892a1d4fdd0842be54ddc9dae",
+          "phase6/nvidia/device_codec.py": "5d0c1158caa504bca59b968b6ad4c6a344e079b03d009b6578e070e6e3abf27d",
+          "phase6/nvidia/fit.cuh": "e4a0dda7c99166357bcaf77dc1855a4ce73b47cdda4f60a5caf718961127253c",
+          "phase6/nvidia/gate.py": "668d2e501cd69cd1832e3db036352969b8e87b7f35c98dbe1858402abc34947b",
+          "phase5/cuda/returns.cu": "d6c05c15bc8c2005b59fddc0006b98eaed011529d93074ecad9fa7c3613c8720",
+          "phase5/cuda_codec.py": "fe51148672eda11c5d4bb9b89084be7ec49c417b4fc400fec2c93e5e53373d07",
+          "phase6/nvidia/adapter.py": "2b55f8a4107b4182e653bd66f12d545927b95e008c28b46ca7d14a8ba153c286",
+          "phase6/nvidia/owner.py": "e2dfc311dabd1da00d00d69c4f55397fbcf1e859ab7868274aaa31d3628ef46b",
+          "phase6/nvidia/diagnosis.py": "eefeca9d3ed0dd4c579f13ef859828efd6d46e6e7447bbd43ac7e5c810027a10"
+        },
+        "fixture_sha256": "b0cf6aed7b6418b050ff266a927206153326c7abe87e324487ab8ea6ef212182",
+        "metrics": {
+          "grouped_bf16": {
+            "passed": true,
+            "tested_packets": 62,
+            "oracle_code_or_bf16_bytes_different": 0,
+            "oracle_parameter_bytes_different": 0,
+            "oracle_body_bytes_tested": 253952,
+            "decoded_signal_relative_rmse": 0.0,
+            "compared_output_elements": 24576,
+            "oracle_bf16_elements_different": 0,
+            "max_abs_combined_error": 0.0,
+            "sender_home_prediction_max_abs": 0.0,
+            "per_forward_aggregate": {
+              "remote_messages": 31,
+              "remote_per_sender_rank": [
+                3,
+                2,
+                4,
+                4,
+                5,
+                6,
+                2,
+                5
+              ],
+              "return_bytes": 127472,
+              "logical_dispatch_bytes": 127610,
+              "fixed_row_dispatch_bytes": 128216,
+              "dispatch_padding_bytes": 606,
+              "count_exchange_bytes": 896,
+              "ledger_bytes_per_rank": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "shared32_plain": {
+            "passed": true,
+            "tested_packets": 62,
+            "oracle_code_or_bf16_bytes_different": 0,
+            "oracle_parameter_bytes_different": 0,
+            "oracle_body_bytes_tested": 47616,
+            "decoded_signal_relative_rmse": 0.0,
+            "compared_output_elements": 24576,
+            "oracle_bf16_elements_different": 4,
+            "max_abs_combined_error": 4.76837158203125e-07,
+            "sender_home_prediction_max_abs": 2.9802322387695312e-08,
+            "per_forward_aggregate": {
+              "remote_messages": 31,
+              "remote_per_sender_rank": [
+                3,
+                2,
+                4,
+                4,
+                5,
+                6,
+                2,
+                5
+              ],
+              "return_bytes": 24304,
+              "logical_dispatch_bytes": 127610,
+              "fixed_row_dispatch_bytes": 128216,
+              "dispatch_padding_bytes": 606,
+              "count_exchange_bytes": 896,
+              "ledger_bytes_per_rank": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "shared32_p3_single": {
+            "passed": true,
+            "tested_packets": 62,
+            "oracle_code_or_bf16_bytes_different": 0,
+            "oracle_parameter_bytes_different": 0,
+            "oracle_body_bytes_tested": 55552,
+            "decoded_signal_relative_rmse": 0.0,
+            "compared_output_elements": 24576,
+            "oracle_bf16_elements_different": 0,
+            "max_abs_combined_error": 0.0,
+            "sender_home_prediction_max_abs": 2.9802322387695312e-08,
+            "per_forward_aggregate": {
+              "remote_messages": 31,
+              "remote_per_sender_rank": [
+                3,
+                2,
+                4,
+                4,
+                5,
+                6,
+                2,
+                5
+              ],
+              "return_bytes": 28272,
+              "logical_dispatch_bytes": 127610,
+              "fixed_row_dispatch_bytes": 128216,
+              "dispatch_padding_bytes": 606,
+              "count_exchange_bytes": 896,
+              "ledger_bytes_per_rank": [
+                4224,
+                4224,
+                4224,
+                6336,
+                6336,
+                6336,
+                6336,
+                6336
+              ]
+            }
+          },
+          "fp32_predict": {
+            "passed": true,
+            "tested_packets": 62,
+            "oracle_code_or_bf16_bytes_different": 0,
+            "oracle_parameter_bytes_different": 0,
+            "oracle_body_bytes_tested": 0,
+            "decoded_signal_relative_rmse": 0.0,
+            "compared_output_elements": 24576,
+            "oracle_bf16_elements_different": 382,
+            "max_abs_combined_error": 6.103515625e-05,
+            "sender_home_prediction_max_abs": 2.9802322387695312e-08,
+            "per_forward_aggregate": {
+              "remote_messages": 31,
+              "remote_per_sender_rank": [
+                3,
+                2,
+                4,
+                4,
+                5,
+                6,
+                2,
+                5
+              ],
+              "return_bytes": 254448,
+              "logical_dispatch_bytes": 127610,
+              "fixed_row_dispatch_bytes": 128216,
+              "dispatch_padding_bytes": 606,
+              "count_exchange_bytes": 896,
+              "ledger_bytes_per_rank": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "zero_gain": {
+            "passed": true,
+            "tested_packets": 62,
+            "oracle_code_or_bf16_bytes_different": 0,
+            "oracle_parameter_bytes_different": 0,
+            "oracle_body_bytes_tested": 47616,
+            "decoded_signal_relative_rmse": 0.0,
+            "compared_output_elements": 24576,
+            "oracle_bf16_elements_different": 4,
+            "max_abs_combined_error": 4.76837158203125e-07,
+            "sender_home_prediction_max_abs": 2.9802322387695312e-08,
+            "per_forward_aggregate": {
+              "remote_messages": 31,
+              "remote_per_sender_rank": [
+                3,
+                2,
+                4,
+                4,
+                5,
+                6,
+                2,
+                5
+              ],
+              "return_bytes": 24304,
+              "logical_dispatch_bytes": 127610,
+              "fixed_row_dispatch_bytes": 128216,
+              "dispatch_padding_bytes": 606,
+              "count_exchange_bytes": 896,
+              "ledger_bytes_per_rank": [
+                4224,
+                4224,
+                4224,
+                6336,
+                6336,
+                6336,
+                6336,
+                6336
+              ]
+            }
+          },
+          "fp32_residual": {
+            "passed": true,
+            "tested_packets": 62,
+            "oracle_code_or_bf16_bytes_different": 0,
+            "oracle_parameter_bytes_different": 0,
+            "oracle_body_bytes_tested": 0,
+            "decoded_signal_relative_rmse": 0.0,
+            "compared_output_elements": 24576,
+            "oracle_bf16_elements_different": 0,
+            "max_abs_combined_error": 0.0,
+            "sender_home_prediction_max_abs": 0.0,
+            "per_forward_aggregate": {
+              "remote_messages": 31,
+              "remote_per_sender_rank": [
+                3,
+                2,
+                4,
+                4,
+                5,
+                6,
+                2,
+                5
+              ],
+              "return_bytes": 254448,
+              "logical_dispatch_bytes": 127610,
+              "fixed_row_dispatch_bytes": 128216,
+              "dispatch_padding_bytes": 606,
+              "count_exchange_bytes": 896,
+              "ledger_bytes_per_rank": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "rank_result_sha256": [
+          "a29af4cede53b2e71e336d3626ad7521eb1aaa2f352c668743394fa4ceb8fd76",
+          "5c898e015704bd13b357f5a2d0c7016512bf5ea0eb7af52d641179027a1f270d",
+          "1c74ea5a84d0407902941cd14209ff96815dd4e3c509c6b515142150234ca90b",
+          "4fa93d65e1dc66a52c483d25f06a15b23d37353fe49c54d230a8120cd7ffb0a6",
+          "75fa01ab490192d96767d33ac932faa9f0edbf875dbf7e3fa88101ca7e8fcd10",
+          "b8f8c198870b3145b58bfcec4e2cb437715235144f357ced55e1801ef7c4c4a4",
+          "c05c07a14b4178a4f29e84fd211ad17e1d294c120fe1039f0900676965ed6378",
+          "830fa30fcd284c06fdb2ffdfe92451b9b1f0f566469b881efdbc65be163271f1"
+        ]
+      }
+    }
+  ]
+}

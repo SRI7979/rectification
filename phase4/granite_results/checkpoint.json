@@ -1,0 +1,49 @@
+{
+  "cast": "nearest-even FP32 to BF16",
+  "files": {
+    "config.json": {
+      "bytes": 861,
+      "git_blob": "5bb06d20ea15bb67a16a67e5e8f94cfaf7fd031f",
+      "sha256": "d281b6413c613a618863dc613f50a17fc4460a2a9882cf9c8e77c8329280c062"
+    },
+    "generation_config.json": {
+      "bytes": 137,
+      "git_blob": "2ba69c37bbd345246f10e28f971197cde10389cd",
+      "sha256": "334741599c0d52b5034cf8aeab660ee1be9657bf9c1c9fc2e6a499b292920274"
+    },
+    "model-00001-of-00002.safetensors": {
+      "bf16_bytes": 2448933904,
+      "bf16_sha256": "b2b421dfe6c99309c83eb1d1de6f449e9caf58ffb195f50576198fd7f66f8596",
+      "fp32_bytes": 4897844128,
+      "publisher_fp32_sha256": "acc1df483e5094838cf127a8e8f301b058a1f5d6ec51adbb0702c2dd92bb6980"
+    },
+    "model-00002-of-00002.safetensors": {
+      "bf16_bytes": 321006440,
+      "bf16_sha256": "09518ecc124df50aedc75e5fcb2ae67603cecb6c47083c9170dda0033e66748d",
+      "fp32_bytes": 642009944,
+      "publisher_fp32_sha256": "0e59bf9c47f471d140f740f824ed361407cffca07b2affc8d8f759d3451b932d"
+    },
+    "model.safetensors.index.json": {
+      "bytes": 19228,
+      "git_blob": "1dd5958e057f433366817bf45174db16ccbb5873",
+      "sha256": "4175df20c70ccd95367fb57390012d21ebc8d90d3cadc09d78ad8943698984cc"
+    },
+    "special_tokens_map.json": {
+      "bytes": 1020,
+      "git_blob": "7dec8d5885c2e56764c4416d6fa4e1baa024b139",
+      "sha256": "2f2bba45146f073a7b8a097cb6133a6b4b66d5751e73f2a2aca81083288813e9"
+    },
+    "tokenizer.json": {
+      "bytes": 2057451,
+      "git_blob": "4aa94164a898c41c89c347f753c08a82b52e620f",
+      "sha256": "d3b4df07a0ce3940b15c77e2ea17ab5627ca0c4bf982d2eb37966aea0a81c918"
+    },
+    "tokenizer_config.json": {
+      "bytes": 4126,
+      "git_blob": "e72c686d55d39777040cda554da071a1df3c3f38",
+      "sha256": "0764d3ae3830187f63cfe568c754d99900fed85fc9d071e6cfe2add9f555b6bb"
+    }
+  },
+  "publisher": "ibm-granite/granite-3.0-1b-a400m-base",
+  "revision": "d91cbed802d85eb1b32374623331f6ab2b37403a"
+}

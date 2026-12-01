@@ -1,0 +1,68 @@
+{
+  "source": {
+    "phase6/nvidia/device_codec.py": "5d0c1158caa504bca59b968b6ad4c6a344e079b03d009b6578e070e6e3abf27d",
+    "phase6/nvidia/fit.cuh": "e4a0dda7c99166357bcaf77dc1855a4ce73b47cdda4f60a5caf718961127253c",
+    "phase6/nvidia/gate.py": "668d2e501cd69cd1832e3db036352969b8e87b7f35c98dbe1858402abc34947b",
+    "phase5/cuda/returns.cu": "d6c05c15bc8c2005b59fddc0006b98eaed011529d93074ecad9fa7c3613c8720",
+    "phase5/cuda_codec.py": "fe51148672eda11c5d4bb9b89084be7ec49c417b4fc400fec2c93e5e53373d07",
+    "phase6/nvidia/fit_boundary.py": "f395fcedadc2512dee8d6ad5b654df6448a6394e3063e74e5bacde8565fe14b3",
+    "phase6/nvidia/fit_boundary.cuh": "f173ccdef9e73b310c03167e44d1b3e29be2e26909cfae8b82db316ebba9a308",
+    "phase6/nvidia/rate_bench.py": "ec904ffd30a9aa826e71da63791608dba5c70ccf4b43f315d9764297ff646f2f",
+    "phase7/cuda/repair.py": "14f7dd844245719b4d25da166e49aeb0d073163e02f914f810ca2139897b2302",
+    "phase7/cuda/reduce4.cuh": "9903d9d431a5736b582bb5023a086a6ec2d5b2f33975019f5eb86788ef8d00cd",
+    "phase7/cuda/TESTS.md": "837ae11299116e34be6f7a440860ee6b0c229e85b1ed1da29531f2f710fbd975",
+    "phase6/nvidia/recurrent_gate.py": "150a87b41ab7db1e45db9d3ca2f87accc033c7e2dca69cdf3b7225ba5daaf637",
+    "phase3/offset.py": "c7a8a4ccb71c8a318220e3f13dbbf916ac6771b58d9c3e8c66ef742710d0864f",
+    "phase3/codec.py": "b82109d9db10d39bf6f3c2f151296551ab1575dea2e7b38c033554fa2d53b4f9"
+  },
+  "challenge_sha256": "3afabf816de3505b36cc4f2892de408495d9de6784caf777de526d64edca99e3",
+  "golden_manifest_sha256": "106e202890e814d0e844694d03d821e662f6090018edbf68e4bcb385388bac62",
+  "wp1_decision_sha256": "c64bfca7fbb106eebfa8e4dce01cade151898856b1adbcd7018dd5537bb26c9d",
+  "torch": "2.7.1",
+  "device": "cpu",
+  "device_uuid": null,
+  "device_gate_sha256": null,
+  "results": {
+    "olmoe": [
+      {
+        "layer": 2,
+        "wire_differences": 0,
+        "output_outside_model_tolerance": 0,
+        "decoded_relative_rms": 6.354585831661083e-07,
+        "bank_relative_rms": 0.0,
+        "same_golden_packet_decode": true,
+        "passed": true
+      },
+      {
+        "layer": 3,
+        "wire_differences": 0,
+        "output_outside_model_tolerance": 0,
+        "decoded_relative_rms": 2.0900953128941666e-07,
+        "bank_relative_rms": 0.0,
+        "same_golden_packet_decode": true,
+        "passed": true
+      }
+    ],
+    "granite": [
+      {
+        "layer": 2,
+        "wire_differences": 0,
+        "output_outside_model_tolerance": 0,
+        "decoded_relative_rms": 0.0,
+        "bank_relative_rms": 0.0,
+        "same_golden_packet_decode": true,
+        "passed": true
+      },
+      {
+        "layer": 3,
+        "wire_differences": 0,
+        "output_outside_model_tolerance": 0,
+        "decoded_relative_rms": 0.0,
+        "bank_relative_rms": 0.0,
+        "same_golden_packet_decode": true,
+        "passed": true
+      }
+    ]
+  },
+  "passed": true
+}

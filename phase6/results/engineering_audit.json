@@ -1,0 +1,99 @@
+{
+  "engineering": {
+    "historical_files": 2444,
+    "hardware": "Apple M4",
+    "compiled_modules": 24,
+    "host_gate_modes": 20,
+    "gloo": {
+      "2": {
+        "world": 2,
+        "packets": 2016,
+        "eligible": 20,
+        "rejected": [
+          "shared32_wide_single"
+        ]
+      },
+      "4": {
+        "world": 4,
+        "packets": 1470,
+        "eligible": 21,
+        "rejected": []
+      },
+      "8": {
+        "world": 8,
+        "packets": 1302,
+        "eligible": 20,
+        "rejected": [
+          "shared32_p3_single"
+        ]
+      },
+      "granite": {
+        "world": 2,
+        "packets": 1344,
+        "eligible": 21,
+        "rejected": []
+      }
+    },
+    "fp8_joint_gates": 84,
+    "fp8_joint_timed_samples": 360,
+    "rate_host_rejected": {
+      "granite": [
+        "shared32_fit4_single"
+      ],
+      "olmoe": [
+        "p3_ordinary",
+        "shared32_p3_stateless"
+      ]
+    },
+    "recurrent_host_rejected": {
+      "granite": [
+        "shared32_fit4_single"
+      ],
+      "olmoe": [
+        "p3_ordinary",
+        "shared32_p3_stateless"
+      ]
+    },
+    "live_oracle_injections": 2,
+    "smoke_joint": {
+      "granite": {
+        "model": "granite",
+        "scope": "random small operator smoke",
+        "backend": "gloo",
+        "targets": 16,
+        "rank_max_timing_repeats_per_arm": 3,
+        "gate_cells": 84,
+        "application_bytes": {
+          "bf16_bf16": 149536,
+          "fp8_fp8": 76960
+        },
+        "report_sha256": "f77d2571ed916908ecfbaa5f657a8d3e66b488ea413a81d754299d793fa8d9b8",
+        "gate_sha256": "172e0be7a31338585a1d613476a0d94831edd7828c08997fdbf4c2f7bb1114f0"
+      },
+      "olmoe": {
+        "model": "olmoe",
+        "scope": "random small operator smoke",
+        "backend": "gloo",
+        "targets": 16,
+        "rank_max_timing_repeats_per_arm": 3,
+        "gate_cells": 84,
+        "application_bytes": {
+          "bf16_bf16": 149536,
+          "fp8_fp8": 76960
+        },
+        "report_sha256": "d0645ab1eb9bbc0cbc2a617c9e0a3e5de417ef01e714248e6d90296e475a2ea4",
+        "gate_sha256": "172e0be7a31338585a1d613476a0d94831edd7828c08997fdbf4c2f7bb1114f0"
+      }
+    },
+    "m4_requests": 180,
+    "resident_trace_returns": 1376,
+    "m4_large_batch_ratios": {
+      "granite-1024": 3.4323416348276807,
+      "granite-4096": 4.181242755112111,
+      "olmoe-1024": 3.36654470041484,
+      "olmoe-4096": 4.161651241913055
+    },
+    "random_deepseek_conditions": 14
+  },
+  "passed": true
+}

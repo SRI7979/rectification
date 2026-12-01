@@ -1,0 +1,429 @@
+{
+  "passed": true,
+  "cases": [
+    "grouped_bf16",
+    "fitted2",
+    "rotated2",
+    "phase3_cr",
+    "rotated_dual",
+    "shared32_plain",
+    "shared32_single",
+    "shared32_cr",
+    "wide3_cr",
+    "wide3_plain",
+    "fp32_predict",
+    "zero_gain",
+    "fp32_residual"
+  ],
+  "fixture_sha256": "9a4faedb309ecc56a0ff22926b15de0d295056702487f45e93f4d94a2b004a5e",
+  "source_sha256": {
+    "phase5/dist/dist_runner.py": "d4e2b65f19c73c19733e77255e42e4673bc3313f1ad5c753f3048bd630b83ca0",
+    "phase5/dist/shared.py": "7b354e8d4ac882b7eb7c0c3ab953a270ba677eca37e6e5787749be24dd9c5cd9",
+    "phase5/dist/verify.py": "e02d9f0cd37ab7bbaf0ececcc5115cf04082252a11f753755cc5e2579088569c",
+    "phase3/codec.py": "b82109d9db10d39bf6f3c2f151296551ab1575dea2e7b38c033554fa2d53b4f9",
+    "phase3/offset.py": "c7a8a4ccb71c8a318220e3f13dbbf916ac6771b58d9c3e8c66ef742710d0864f",
+    "phase3/results/calibrated.json": "7c9d2a998618c1d5b1c467164cffb579f6ca0484a90df4f3b8d2ee7a724239a8",
+    "phase4/wire4.py": "c3253986c6b77ac1361da4499cd967bbdcda65a892a1d4fdd0842be54ddc9dae"
+  },
+  "rank_devices": [
+    {
+      "device": "cpu",
+      "backend": "gloo",
+      "cuda": null,
+      "torch": "2.7.1",
+      "world": 2,
+      "capability": null
+    },
+    {
+      "device": "cpu",
+      "backend": "gloo",
+      "cuda": null,
+      "torch": "2.7.1",
+      "world": 2,
+      "capability": null
+    }
+  ],
+  "model": "olmoe",
+  "T": 12,
+  "H": 2048,
+  "world": 2,
+  "layers": 4,
+  "predictor_loaded_bytes_per_rank": [
+    2621440,
+    2621440
+  ],
+  "backend": "gloo",
+  "metrics": {
+    "grouped_bf16": {
+      "passed": true,
+      "tested_packets": 96,
+      "oracle_code_or_bf16_bytes_different": 0,
+      "oracle_parameter_bytes_different": 0,
+      "oracle_body_bytes_tested": 393216,
+      "decoded_signal_relative_rmse": 0.0,
+      "compared_output_elements": 196608,
+      "oracle_bf16_elements_different": 0,
+      "max_abs_combined_error": 0.0,
+      "sender_home_prediction_max_abs": 0.0,
+      "per_forward_aggregate": {
+        "remote_messages": 48,
+        "remote_per_sender_rank": [
+          24,
+          24
+        ],
+        "return_bytes": 197376,
+        "logical_dispatch_bytes": 197985,
+        "fixed_row_dispatch_bytes": 198528,
+        "dispatch_padding_bytes": 543,
+        "count_exchange_bytes": 64,
+        "ledger_bytes_per_rank": [
+          0,
+          0
+        ]
+      }
+    },
+    "fitted2": {
+      "passed": true,
+      "tested_packets": 96,
+      "oracle_code_or_bf16_bytes_different": 0,
+      "oracle_parameter_bytes_different": 0,
+      "oracle_body_bytes_tested": 73728,
+      "decoded_signal_relative_rmse": 0.0,
+      "compared_output_elements": 196608,
+      "oracle_bf16_elements_different": 0,
+      "max_abs_combined_error": 0.0,
+      "sender_home_prediction_max_abs": 0.0,
+      "per_forward_aggregate": {
+        "remote_messages": 48,
+        "remote_per_sender_rank": [
+          24,
+          24
+        ],
+        "return_bytes": 37632,
+        "logical_dispatch_bytes": 197985,
+        "fixed_row_dispatch_bytes": 198528,
+        "dispatch_padding_bytes": 543,
+        "count_exchange_bytes": 64,
+        "ledger_bytes_per_rank": [
+          0,
+          0
+        ]
+      }
+    },
+    "rotated2": {
+      "passed": true,
+      "tested_packets": 96,
+      "oracle_code_or_bf16_bytes_different": 0,
+      "oracle_parameter_bytes_different": 0,
+      "oracle_body_bytes_tested": 73728,
+      "decoded_signal_relative_rmse": 0.0,
+      "compared_output_elements": 196608,
+      "oracle_bf16_elements_different": 0,
+      "max_abs_combined_error": 0.0,
+      "sender_home_prediction_max_abs": 0.0,
+      "per_forward_aggregate": {
+        "remote_messages": 48,
+        "remote_per_sender_rank": [
+          24,
+          24
+        ],
+        "return_bytes": 37632,
+        "logical_dispatch_bytes": 197985,
+        "fixed_row_dispatch_bytes": 198528,
+        "dispatch_padding_bytes": 543,
+        "count_exchange_bytes": 64,
+        "ledger_bytes_per_rank": [
+          0,
+          0
+        ]
+      }
+    },
+    "phase3_cr": {
+      "passed": true,
+      "tested_packets": 96,
+      "oracle_code_or_bf16_bytes_different": 0,
+      "oracle_parameter_bytes_different": 0,
+      "oracle_body_bytes_tested": 73728,
+      "decoded_signal_relative_rmse": 0.0,
+      "compared_output_elements": 196608,
+      "oracle_bf16_elements_different": 0,
+      "max_abs_combined_error": 0.0,
+      "sender_home_prediction_max_abs": 0.0,
+      "per_forward_aggregate": {
+        "remote_messages": 48,
+        "remote_per_sender_rank": [
+          24,
+          24
+        ],
+        "return_bytes": 37632,
+        "logical_dispatch_bytes": 197985,
+        "fixed_row_dispatch_bytes": 198528,
+        "dispatch_padding_bytes": 543,
+        "count_exchange_bytes": 64,
+        "ledger_bytes_per_rank": [
+          12672,
+          12672
+        ]
+      }
+    },
+    "rotated_dual": {
+      "passed": true,
+      "tested_packets": 96,
+      "oracle_code_or_bf16_bytes_different": 0,
+      "oracle_parameter_bytes_different": 0,
+      "oracle_body_bytes_tested": 73728,
+      "decoded_signal_relative_rmse": 0.0,
+      "compared_output_elements": 196608,
+      "oracle_bf16_elements_different": 0,
+      "max_abs_combined_error": 0.0,
+      "sender_home_prediction_max_abs": 0.0,
+      "per_forward_aggregate": {
+        "remote_messages": 48,
+        "remote_per_sender_rank": [
+          24,
+          24
+        ],
+        "return_bytes": 37632,
+        "logical_dispatch_bytes": 197985,
+        "fixed_row_dispatch_bytes": 198528,
+        "dispatch_padding_bytes": 543,
+        "count_exchange_bytes": 64,
+        "ledger_bytes_per_rank": [
+          25344,
+          25344
+        ]
+      }
+    },
+    "shared32_plain": {
+      "passed": true,
+      "tested_packets": 96,
+      "oracle_code_or_bf16_bytes_different": 0,
+      "oracle_parameter_bytes_different": 0,
+      "oracle_body_bytes_tested": 73728,
+      "decoded_signal_relative_rmse": 0.0,
+      "compared_output_elements": 196608,
+      "oracle_bf16_elements_different": 2,
+      "max_abs_combined_error": 1.52587890625e-05,
+      "sender_home_prediction_max_abs": 0.0,
+      "per_forward_aggregate": {
+        "remote_messages": 48,
+        "remote_per_sender_rank": [
+          24,
+          24
+        ],
+        "return_bytes": 37632,
+        "logical_dispatch_bytes": 197985,
+        "fixed_row_dispatch_bytes": 198528,
+        "dispatch_padding_bytes": 543,
+        "count_exchange_bytes": 64,
+        "ledger_bytes_per_rank": [
+          0,
+          0
+        ]
+      }
+    },
+    "shared32_single": {
+      "passed": true,
+      "tested_packets": 96,
+      "oracle_code_or_bf16_bytes_different": 0,
+      "oracle_parameter_bytes_different": 0,
+      "oracle_body_bytes_tested": 73728,
+      "decoded_signal_relative_rmse": 0.0,
+      "compared_output_elements": 196608,
+      "oracle_bf16_elements_different": 4,
+      "max_abs_combined_error": 1.52587890625e-05,
+      "sender_home_prediction_max_abs": 0.0,
+      "per_forward_aggregate": {
+        "remote_messages": 48,
+        "remote_per_sender_rank": [
+          24,
+          24
+        ],
+        "return_bytes": 37632,
+        "logical_dispatch_bytes": 197985,
+        "fixed_row_dispatch_bytes": 198528,
+        "dispatch_padding_bytes": 543,
+        "count_exchange_bytes": 64,
+        "ledger_bytes_per_rank": [
+          12672,
+          12672
+        ]
+      }
+    },
+    "shared32_cr": {
+      "passed": true,
+      "tested_packets": 96,
+      "oracle_code_or_bf16_bytes_different": 0,
+      "oracle_parameter_bytes_different": 0,
+      "oracle_body_bytes_tested": 73728,
+      "decoded_signal_relative_rmse": 0.0,
+      "compared_output_elements": 196608,
+      "oracle_bf16_elements_different": 2,
+      "max_abs_combined_error": 1.52587890625e-05,
+      "sender_home_prediction_max_abs": 0.0,
+      "per_forward_aggregate": {
+        "remote_messages": 48,
+        "remote_per_sender_rank": [
+          24,
+          24
+        ],
+        "return_bytes": 37632,
+        "logical_dispatch_bytes": 197985,
+        "fixed_row_dispatch_bytes": 198528,
+        "dispatch_padding_bytes": 543,
+        "count_exchange_bytes": 64,
+        "ledger_bytes_per_rank": [
+          12672,
+          12672
+        ]
+      }
+    },
+    "wide3_cr": {
+      "passed": true,
+      "tested_packets": 96,
+      "oracle_code_or_bf16_bytes_different": 0,
+      "oracle_parameter_bytes_different": 0,
+      "oracle_body_bytes_tested": 75264,
+      "decoded_signal_relative_rmse": 0.0,
+      "compared_output_elements": 196608,
+      "oracle_bf16_elements_different": 0,
+      "max_abs_combined_error": 0.0,
+      "sender_home_prediction_max_abs": 0.0,
+      "per_forward_aggregate": {
+        "remote_messages": 48,
+        "remote_per_sender_rank": [
+          24,
+          24
+        ],
+        "return_bytes": 38400,
+        "logical_dispatch_bytes": 197985,
+        "fixed_row_dispatch_bytes": 198528,
+        "dispatch_padding_bytes": 543,
+        "count_exchange_bytes": 64,
+        "ledger_bytes_per_rank": [
+          12672,
+          12672
+        ]
+      }
+    },
+    "wide3_plain": {
+      "passed": true,
+      "tested_packets": 96,
+      "oracle_code_or_bf16_bytes_different": 0,
+      "oracle_parameter_bytes_different": 0,
+      "oracle_body_bytes_tested": 75264,
+      "decoded_signal_relative_rmse": 0.0,
+      "compared_output_elements": 196608,
+      "oracle_bf16_elements_different": 0,
+      "max_abs_combined_error": 0.0,
+      "sender_home_prediction_max_abs": 0.0,
+      "per_forward_aggregate": {
+        "remote_messages": 48,
+        "remote_per_sender_rank": [
+          24,
+          24
+        ],
+        "return_bytes": 38400,
+        "logical_dispatch_bytes": 197985,
+        "fixed_row_dispatch_bytes": 198528,
+        "dispatch_padding_bytes": 543,
+        "count_exchange_bytes": 64,
+        "ledger_bytes_per_rank": [
+          0,
+          0
+        ]
+      }
+    },
+    "fp32_predict": {
+      "passed": true,
+      "tested_packets": 96,
+      "oracle_code_or_bf16_bytes_different": 0,
+      "oracle_parameter_bytes_different": 0,
+      "oracle_body_bytes_tested": 0,
+      "decoded_signal_relative_rmse": 0.0,
+      "compared_output_elements": 196608,
+      "oracle_bf16_elements_different": 230,
+      "max_abs_combined_error": 3.0517578125e-05,
+      "sender_home_prediction_max_abs": 0.0,
+      "per_forward_aggregate": {
+        "remote_messages": 48,
+        "remote_per_sender_rank": [
+          24,
+          24
+        ],
+        "return_bytes": 393984,
+        "logical_dispatch_bytes": 197985,
+        "fixed_row_dispatch_bytes": 198528,
+        "dispatch_padding_bytes": 543,
+        "count_exchange_bytes": 64,
+        "ledger_bytes_per_rank": [
+          0,
+          0
+        ]
+      }
+    },
+    "zero_gain": {
+      "passed": true,
+      "tested_packets": 96,
+      "oracle_code_or_bf16_bytes_different": 0,
+      "oracle_parameter_bytes_different": 0,
+      "oracle_body_bytes_tested": 73728,
+      "decoded_signal_relative_rmse": 0.0,
+      "compared_output_elements": 196608,
+      "oracle_bf16_elements_different": 2,
+      "max_abs_combined_error": 1.52587890625e-05,
+      "sender_home_prediction_max_abs": 0.0,
+      "per_forward_aggregate": {
+        "remote_messages": 48,
+        "remote_per_sender_rank": [
+          24,
+          24
+        ],
+        "return_bytes": 37632,
+        "logical_dispatch_bytes": 197985,
+        "fixed_row_dispatch_bytes": 198528,
+        "dispatch_padding_bytes": 543,
+        "count_exchange_bytes": 64,
+        "ledger_bytes_per_rank": [
+          12672,
+          12672
+        ]
+      }
+    },
+    "fp32_residual": {
+      "passed": true,
+      "tested_packets": 96,
+      "oracle_code_or_bf16_bytes_different": 0,
+      "oracle_parameter_bytes_different": 0,
+      "oracle_body_bytes_tested": 0,
+      "decoded_signal_relative_rmse": 0.0,
+      "compared_output_elements": 196608,
+      "oracle_bf16_elements_different": 0,
+      "max_abs_combined_error": 0.0,
+      "sender_home_prediction_max_abs": 0.0,
+      "per_forward_aggregate": {
+        "remote_messages": 48,
+        "remote_per_sender_rank": [
+          24,
+          24
+        ],
+        "return_bytes": 393984,
+        "logical_dispatch_bytes": 197985,
+        "fixed_row_dispatch_bytes": 198528,
+        "dispatch_padding_bytes": 543,
+        "count_exchange_bytes": 64,
+        "ledger_bytes_per_rank": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "scope": "Real isolated ranks, fixed development trajectory, two independently reset and reordered passes",
+  "tolerances": {
+    "output": "1 local BF16 ULP + 3e-6 times per-token peak (absolute floor 3e-7); exact grouped and FP32 raw",
+    "decoded_signal_relative_rmse": 0.001,
+    "predictor_endpoint": "3e-5 times (1+peak abs prediction)",
+    "headers": "exact, full control/zero-feedback and reordered/reset buffers must match"
+  }
+}

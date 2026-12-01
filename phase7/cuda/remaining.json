@@ -1,0 +1,267 @@
+{
+  "source": "aedf4275f3ad6ee2e5bcd19a590d43c2a14179158ba5b883e0cf97caea2027ed",
+  "screen": "5083f79b3241f418069857af64e40b8f24190ee559f16f137a86b7c8c10a3428",
+  "remaining": {
+    "olmoe": [],
+    "granite": [
+      {
+        "arm": "p7_cr3",
+        "panel": 1,
+        "detail": {
+          "fixture": {
+            "layers": [
+              0,
+              1
+            ],
+            "tested_pairs": 39,
+            "capture": "e91cee00be24b37b95623c2d703fba66492dd283463a34cd0ca88d3bf43a064f",
+            "weights": [
+              "2c36e23e6f3bb215460ba1ce34938c22eb67d64bde15d295056a4f4eb22ab89c",
+              "a1d1be38a75242fe419dbfe937a58f74e2333ba7ca0dfc54eefd31affc2e879b"
+            ]
+          },
+          "rows": [
+            {
+              "layer": 0,
+              "wire_differences": 0,
+              "outside_model_tolerance": 0,
+              "first_wire_differences": [],
+              "first_bad_outputs": [],
+              "nonidentical_prestate_rows": 0,
+              "cpu_replay_same_wire_different_combined_coordinates": 0
+            },
+            {
+              "layer": 1,
+              "wire_differences": 1,
+              "outside_model_tolerance": 0,
+              "first_wire_differences": [
+                {
+                  "token": 3,
+                  "sender": 0,
+                  "row": 13,
+                  "byte": 458,
+                  "field": "intercept",
+                  "group": 13,
+                  "emitted": 55,
+                  "reference": 56,
+                  "distinct_input_history_coordinates": 1
+                }
+              ],
+              "first_bad_outputs": [],
+              "nonidentical_prestate_rows": 2,
+              "cpu_replay_same_wire_different_combined_coordinates": 3
+            }
+          ]
+        }
+      },
+      {
+        "arm": "p7_pred_cr3",
+        "panel": 1,
+        "detail": {
+          "fixture": {
+            "layers": [
+              0,
+              1
+            ],
+            "tested_pairs": 39,
+            "capture": "e91cee00be24b37b95623c2d703fba66492dd283463a34cd0ca88d3bf43a064f",
+            "weights": [
+              "2c36e23e6f3bb215460ba1ce34938c22eb67d64bde15d295056a4f4eb22ab89c",
+              "a1d1be38a75242fe419dbfe937a58f74e2333ba7ca0dfc54eefd31affc2e879b"
+            ]
+          },
+          "rows": [
+            {
+              "layer": 0,
+              "wire_differences": 0,
+              "outside_model_tolerance": 0,
+              "first_wire_differences": [],
+              "first_bad_outputs": [],
+              "nonidentical_prestate_rows": 0,
+              "cpu_replay_same_wire_different_combined_coordinates": 1
+            },
+            {
+              "layer": 1,
+              "wire_differences": 2,
+              "outside_model_tolerance": 8,
+              "first_wire_differences": [
+                {
+                  "token": 7,
+                  "sender": 4,
+                  "row": 31,
+                  "byte": 424,
+                  "field": "slope",
+                  "group": 12,
+                  "emitted": 17,
+                  "reference": 16,
+                  "distinct_input_history_coordinates": 1
+                },
+                {
+                  "token": 7,
+                  "sender": 4,
+                  "row": 31,
+                  "byte": 456,
+                  "field": "intercept",
+                  "group": 12,
+                  "emitted": 79,
+                  "reference": 77,
+                  "distinct_input_history_coordinates": 1
+                }
+              ],
+              "first_bad_outputs": [
+                {
+                  "home_row": 7,
+                  "channel": 811,
+                  "emitted": -0.002899169921875,
+                  "reference": -0.0029296875,
+                  "cpu_replay_on_emitted_packet": -0.002899169921875,
+                  "coordinate_tolerance": 1.638964931771625e-05
+                },
+                {
+                  "home_row": 7,
+                  "channel": 814,
+                  "emitted": -0.00032806396484375,
+                  "reference": -0.0002880096435546875,
+                  "cpu_replay_on_emitted_packet": -0.00032806396484375,
+                  "coordinate_tolerance": 3.0382079785340466e-06
+                },
+                {
+                  "home_row": 7,
+                  "channel": 832,
+                  "emitted": -0.05078125,
+                  "reference": -0.050048828125,
+                  "cpu_replay_on_emitted_packet": -0.05078125,
+                  "coordinate_tolerance": 0.00024527148343622684
+                },
+                {
+                  "home_row": 7,
+                  "channel": 850,
+                  "emitted": -0.004486083984375,
+                  "reference": -0.004425048828125,
+                  "cpu_replay_on_emitted_packet": -0.004486083984375,
+                  "coordinate_tolerance": 3.1648436561226845e-05
+                },
+                {
+                  "home_row": 7,
+                  "channel": 857,
+                  "emitted": 0.0034332275390625,
+                  "reference": 0.003387451171875,
+                  "cpu_replay_on_emitted_packet": 0.0034332275390625,
+                  "coordinate_tolerance": 1.638964931771625e-05
+                },
+                {
+                  "home_row": 7,
+                  "channel": 859,
+                  "emitted": -0.0024871826171875,
+                  "reference": -0.0025177001953125,
+                  "cpu_replay_on_emitted_packet": -0.0024871826171875,
+                  "coordinate_tolerance": 1.638964931771625e-05
+                },
+                {
+                  "home_row": 7,
+                  "channel": 869,
+                  "emitted": 0.000392913818359375,
+                  "reference": 0.0003528594970703125,
+                  "cpu_replay_on_emitted_packet": 0.000392913818359375,
+                  "coordinate_tolerance": 3.0382079785340466e-06
+                },
+                {
+                  "home_row": 7,
+                  "channel": 888,
+                  "emitted": -0.0016632080078125,
+                  "reference": -0.001678466796875,
+                  "cpu_replay_on_emitted_packet": -0.0016632080078125,
+                  "coordinate_tolerance": 8.760253876971547e-06
+                }
+              ],
+              "nonidentical_prestate_rows": 1,
+              "cpu_replay_same_wire_different_combined_coordinates": 2
+            }
+          ]
+        }
+      },
+      {
+        "arm": "p7_pred_cr3",
+        "panel": 3,
+        "detail": {
+          "fixture": {
+            "layers": [
+              20,
+              21
+            ],
+            "tested_pairs": 56,
+            "capture": {
+              "20.safetensors": "fbb812897853a372e310a03191e8bf2f49ed144ea76e8fa31c0d575c1b168754",
+              "21.safetensors": "a24ca3bb82e64823764078e422ed4d619dc23b2d5c481ffaeec5710bf589c109"
+            },
+            "rows": [
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47
+            ],
+            "weights": [
+              "6bbf5ffc0852b56fafb95a4ab9ea964e5b17cc2c42f93e903d5cb7a8ce53618d",
+              "252a02ae99a579b42506a1a49499376e915ca1c496131b5f1020d4cc520e3cbc"
+            ]
+          },
+          "rows": [
+            {
+              "layer": 20,
+              "wire_differences": 0,
+              "outside_model_tolerance": 0,
+              "first_wire_differences": [],
+              "first_bad_outputs": [],
+              "nonidentical_prestate_rows": 0,
+              "cpu_replay_same_wire_different_combined_coordinates": 3
+            },
+            {
+              "layer": 21,
+              "wire_differences": 2,
+              "outside_model_tolerance": 0,
+              "first_wire_differences": [
+                {
+                  "token": 1,
+                  "sender": 3,
+                  "row": 5,
+                  "byte": 400,
+                  "field": "slope",
+                  "group": 0,
+                  "emitted": 238,
+                  "reference": 237,
+                  "distinct_input_history_coordinates": 1
+                },
+                {
+                  "token": 1,
+                  "sender": 3,
+                  "row": 5,
+                  "byte": 432,
+                  "field": "intercept",
+                  "group": 0,
+                  "emitted": 169,
+                  "reference": 168,
+                  "distinct_input_history_coordinates": 1
+                }
+              ],
+              "first_bad_outputs": [],
+              "nonidentical_prestate_rows": 3,
+              "cpu_replay_same_wire_different_combined_coordinates": 2
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

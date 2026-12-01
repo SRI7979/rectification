@@ -1,0 +1,13 @@
+{
+  "native_off_logits_bitwise_equal": true,
+  "native_off_routes_equal": true,
+  "same_input_grouped_layer_checks": 48,
+  "fresh_ledger_repeat": {
+    "mode": "ledger",
+    "ranks": 32,
+    "bits": 2,
+    "logits_bitwise_equal": true,
+    "routes_equal": true,
+    "gates_equal": true
+  }
+}

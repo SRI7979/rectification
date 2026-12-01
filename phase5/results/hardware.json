@@ -1,0 +1,43 @@
+{
+  "os": "macOS-26.3-arm64-arm-64bit",
+  "python": "3.12.14",
+  "torch": "2.7.1",
+  "machine": "MacBook Air",
+  "chip": "Apple M4",
+  "cpu_cores": 10,
+  "memory_bytes": 17179869184,
+  "gpu": "Apple M4",
+  "gpu_cores": 10,
+  "gpu_count": 1,
+  "metal_family": "spdisplays_metal4",
+  "mps": true,
+  "torch_cuda": null,
+  "cuda_devices": 0,
+  "triton": false,
+  "nccl": false,
+  "gloo": true,
+  "tools": {
+    "nvcc": null,
+    "nvidia-smi": null,
+    "nsys": null,
+    "ncu": null,
+    "mpirun": null,
+    "sinfo": null,
+    "squeue": null,
+    "kubectl": null,
+    "kaggle": null,
+    "modal": null,
+    "gcloud": null,
+    "aws": null,
+    "docker": null,
+    "clang++": "/usr/bin/clang++",
+    "metal": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/metal",
+    "xctrace": "/Applications/Xcode.app/Contents/Developer/usr/bin/xctrace"
+  },
+  "configured_ssh_hosts_file": false,
+  "scheduler_markers_present": [],
+  "metal_counter_sets": [
+    "timestamp"
+  ],
+  "metal_counter_source": "Enumerated through MTLDevice.counterSets in metal/runtime.mm"
+}

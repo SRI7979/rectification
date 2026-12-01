@@ -1,0 +1,317 @@
+{
+  "passed": true,
+  "model": "olmoe",
+  "scope": "pretrained BF16 model with two rank-private expert shards and live routing",
+  "backend": "gloo",
+  "prompt": 8,
+  "batch_per_rank": 1,
+  "generate": 2,
+  "world": 2,
+  "quality_only": true,
+  "architecture": {
+    "width": 2048,
+    "layers": 16,
+    "experts": 64,
+    "vocabulary": 50304
+  },
+  "warmups": 3,
+  "repeats": 0,
+  "checkpoint_index_sha256": "0c1713a6cd423db918a95ec64e2145444d86b19b979075f8326129401ed1cb80",
+  "workload_sha256": "9793e4e27d2dead2063c5bc4ed6f0769e1991e13b80fc68f47ee65f033883b10",
+  "source_sha256": {
+    "phase6/nvidia/live_joint.py": "8e929c00f79b0e44c904ee3376fafd089e68ca1bd288dda0eae72a030bfab1d8",
+    "phase6/nvidia/fp8_joint.py": "c3cebd3f41190b756cb3105436554515a1d94d832d39abe4f1048466ce48b829",
+    "phase5/dist/inference.py": "92b93a068d6a4b26c57edd2b83a1c84c13ec4dfee6d4370a649da7bd082176e2",
+    "phase5/dist/shared.py": "7b354e8d4ac882b7eb7c0c3ab953a270ba677eca37e6e5787749be24dd9c5cd9",
+    "phase5/dist/dist_runner.py": "d4e2b65f19c73c19733e77255e42e4673bc3313f1ad5c753f3048bd630b83ca0",
+    "phase5/dist/checkpoint.py": "11ce2421a8c558d98e507e2b5b760db2d8bd571f21a2cf243df391b4f225deda"
+  },
+  "joint_gate_sha256": "172e0be7a31338585a1d613476a0d94831edd7828c08997fdbf4c2f7bb1114f0",
+  "timed_orders": [],
+  "summary": {
+    "native": {
+      "targets": 16,
+      "ppl": 201.41861210922804,
+      "accuracy": 0.375,
+      "logit_rmse": 0.0,
+      "routing_changed": 0.0
+    },
+    "bf16_bf16": {
+      "targets": 16,
+      "ppl": 199.52173764750955,
+      "accuracy": 0.375,
+      "logit_rmse": 0.08842848902008212,
+      "routing_changed": 0.0390625,
+      "all_rank_application_bytes": {
+        "dispatch_B": 1187032,
+        "return_B": 1180144,
+        "count_B": 512,
+        "dispatch_padding_B": 3375,
+        "dispatch_records": 287,
+        "return_records": 287
+      },
+      "total_application_B_including_counts": 2367688
+    },
+    "fp8_fp8": {
+      "targets": 16,
+      "ppl": 200.30693431176346,
+      "accuracy": 0.375,
+      "logit_rmse": 0.15879494195304072,
+      "routing_changed": 0.09375,
+      "all_rank_application_bytes": {
+        "dispatch_B": 608440,
+        "return_B": 601552,
+        "count_B": 512,
+        "dispatch_padding_B": 3378,
+        "dispatch_records": 287,
+        "return_records": 287
+      },
+      "total_application_B_including_counts": 1210504
+    }
+  },
+  "paired_request_fp8_minus_bf16": null,
+  "ranks": [
+    {
+      "environment": {
+        "rank": 0,
+        "device": "cpu",
+        "torch": "2.7.1",
+        "system": "macOS-26.3-arm64-arm-64bit"
+      },
+      "documents": [
+        "wt-train-0-616-prefix"
+      ],
+      "split_checks": [
+        {
+          "arm": "bf16_bf16",
+          "one_remote": false,
+          "exact": true,
+          "dispatch_records": 0,
+          "return_records": 0
+        },
+        {
+          "arm": "fp8_fp8",
+          "one_remote": false,
+          "exact": true,
+          "dispatch_records": 0,
+          "return_records": 0
+        },
+        {
+          "arm": "bf16_bf16",
+          "one_remote": true,
+          "exact": true,
+          "dispatch_records": 3,
+          "return_records": 0
+        },
+        {
+          "arm": "fp8_fp8",
+          "one_remote": true,
+          "exact": true,
+          "dispatch_records": 3,
+          "return_records": 0
+        }
+      ],
+      "expert_range": [
+        0,
+        32
+      ],
+      "quality": {
+        "native": {
+          "nll_sum": 49.784217250468544,
+          "targets": 8,
+          "correct": 3,
+          "logit_sse": 0.0,
+          "logit_elements": 402432,
+          "logit_max_abs": 0.0,
+          "routing_sets_changed": 0,
+          "routing_sets": 128,
+          "greedy_ids": [
+            [
+              9901,
+              2387
+            ]
+          ],
+          "greedy_matches": 2,
+          "bytes": null
+        },
+        "bf16_bf16": {
+          "nll_sum": 49.72258331900892,
+          "targets": 8,
+          "correct": 3,
+          "logit_sse": 3637.719363731333,
+          "logit_elements": 402432,
+          "logit_max_abs": 0.6875,
+          "routing_sets_changed": 5,
+          "routing_sets": 128,
+          "greedy_ids": [
+            [
+              9901,
+              2387
+            ]
+          ],
+          "greedy_matches": 2,
+          "bytes": {
+            "dispatch_B": 591448,
+            "return_B": 592128,
+            "count_B": 256,
+            "dispatch_padding_B": 1659,
+            "dispatch_records": 143,
+            "return_records": 144
+          },
+          "exact_replica_logits_routes_greedy": true
+        },
+        "fp8_fp8": {
+          "nll_sum": 49.56066555052636,
+          "targets": 8,
+          "correct": 3,
+          "logit_sse": 10936.229139873882,
+          "logit_elements": 402432,
+          "logit_max_abs": 1.1484375,
+          "routing_sets_changed": 15,
+          "routing_sets": 128,
+          "greedy_ids": [
+            [
+              9901,
+              2387
+            ]
+          ],
+          "greedy_matches": 2,
+          "bytes": {
+            "dispatch_B": 303160,
+            "return_B": 301824,
+            "count_B": 256,
+            "dispatch_padding_B": 1668,
+            "dispatch_records": 143,
+            "return_records": 144
+          },
+          "exact_replica_logits_routes_greedy": true
+        }
+      },
+      "timing": {
+        "bf16_bf16": [],
+        "fp8_fp8": []
+      }
+    },
+    {
+      "environment": {
+        "rank": 1,
+        "device": "cpu",
+        "torch": "2.7.1",
+        "system": "macOS-26.3-arm64-arm-64bit"
+      },
+      "documents": [
+        "wt-train-1-36-prefix"
+      ],
+      "split_checks": [
+        {
+          "arm": "bf16_bf16",
+          "one_remote": false,
+          "exact": true,
+          "dispatch_records": 0,
+          "return_records": 0
+        },
+        {
+          "arm": "fp8_fp8",
+          "one_remote": false,
+          "exact": true,
+          "dispatch_records": 0,
+          "return_records": 0
+        },
+        {
+          "arm": "bf16_bf16",
+          "one_remote": true,
+          "exact": true,
+          "dispatch_records": 0,
+          "return_records": 3
+        },
+        {
+          "arm": "fp8_fp8",
+          "one_remote": true,
+          "exact": true,
+          "dispatch_records": 0,
+          "return_records": 3
+        }
+      ],
+      "expert_range": [
+        32,
+        64
+      ],
+      "quality": {
+        "native": {
+          "nll_sum": 35.10194898417417,
+          "targets": 8,
+          "correct": 3,
+          "logit_sse": 0.0,
+          "logit_elements": 402432,
+          "logit_max_abs": 0.0,
+          "routing_sets_changed": 0,
+          "routing_sets": 128,
+          "greedy_ids": [
+            [
+              2387,
+              187
+            ]
+          ],
+          "greedy_matches": 2,
+          "bytes": null
+        },
+        "bf16_bf16": {
+          "nll_sum": 35.01218773752363,
+          "targets": 8,
+          "correct": 3,
+          "logit_sse": 2655.993295637196,
+          "logit_elements": 402432,
+          "logit_max_abs": 0.875,
+          "routing_sets_changed": 5,
+          "routing_sets": 128,
+          "greedy_ids": [
+            [
+              2387,
+              187
+            ]
+          ],
+          "greedy_matches": 2,
+          "bytes": {
+            "dispatch_B": 595584,
+            "return_B": 588016,
+            "count_B": 256,
+            "dispatch_padding_B": 1716,
+            "dispatch_records": 144,
+            "return_records": 143
+          },
+          "exact_replica_logits_routes_greedy": true
+        },
+        "fp8_fp8": {
+          "nll_sum": 35.236948236704045,
+          "targets": 8,
+          "correct": 3,
+          "logit_sse": 9359.0875466029,
+          "logit_elements": 402432,
+          "logit_max_abs": 1.34375,
+          "routing_sets_changed": 9,
+          "routing_sets": 128,
+          "greedy_ids": [
+            [
+              2387,
+              187
+            ]
+          ],
+          "greedy_matches": 2,
+          "bytes": {
+            "dispatch_B": 305280,
+            "return_B": 299728,
+            "count_B": 256,
+            "dispatch_padding_B": 1710,
+            "dispatch_records": 144,
+            "return_records": 143
+          },
+          "exact_replica_logits_routes_greedy": true
+        }
+      },
+      "timing": {
+        "bf16_bf16": [],
+        "fp8_fp8": []
+      }
+    }
+  ]
+}

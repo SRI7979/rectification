@@ -1,0 +1,19 @@
+# Independent audit of the ErrorLedger pilot
+
+The audit found no evidence that cross-token leakage, replayed routing, a precision mismatch between arms, or incorrect loss aggregation explains the pilot result. It found a small scorer precision difference and an omitted message-header cost. The original evidence is preserved byte-for-byte.
+
+| Check | Independent procedure | Outcome |
+|---|---|---|
+| Preservation | SHA-256 of all 50 pre-existing files. Verify every member of a separate read-only ZIP against those hashes. | Exact match. |
+| Weights | Rehash every cached BF16 shard against the pilot manifest. Independently read 1,024 original FP32 values at each of seven pinned tensor locations and cast with PyTorch. | All 7,168 sampled BF16 values bit-identical. The sample covers embeddings, attention, router, expert projections and the language-model head. |
+| Indexing and reset | Construct token–sender residuals with a scalar dictionary, run four layers, compare to vectorized dispatch with zero, fractional and full gain. Check local bypass, multiple experts per sender and both EMA histories. | Independent reference and implementation agree. Zero and full feedback agree with the legacy implementation on the fixture. |
+| Quantization | Independent NumPy encoder computes signed or affine levels and scales. Pack group parameters, value bits and a header into an actual byte array for widths 16, 32, 64 and 128. | Reconstructed values and specified packet sizes agree, including zero groups, ternary two-bit symmetric codes and one-bit signs. |
+| Native parity | Fresh full OLMoE pass on all 16 pilot windows and a separate instrumented upstream-order pass. | Bitwise-equal logits. Every saved gate weight and expert ID matched both reruns. |
+| Feedback and routing | Also rerun ordinary and ledger at 4 bits/8 ranks and ledger at 2 bits/32 ranks. Compare every gate and expert ID. Independently recount grouped local/remote sends and revisits on all saved traces. | All five full reruns reproduced their traces exactly. All 29 trace records passed. |
+| Loss and logit error | Recompute the 29 aggregates from 464 window rows and rerun all 12 published bootstrap intervals. Independently score fresh logits using FP64 log-sum-exp and target gather. | Published scorer reproduced all five fresh NLLs exactly. FP64 mean NLL exceeded the pilot scorer by 0.0000383–0.0000408 nats/token on these reruns. Maximum RMSE discrepancy was below 1.2 × 10⁻⁸. |
+| Reduction order | Inspect the grouped control and its 48 recorded same-input layer checks. | All lie within the local BF16 summation tolerance. Regrouping alone has a measurable end-to-end effect, so grouped BF16 remains a separate control. |
+| Communication and memory | Recount actual remote groups using the saved IDs, derive packed values and FP32 scale bytes per group, verify dense state tensor sizes. | All original counts reproduce under the pilot's stated payload-only assumptions. The new study charges a 16-byte per-message header and reports its fields separately. |
+
+The artifacts support reconstruction of every reported aggregate from stored data. Five of the 29 original scored model configurations received independent full-forward reruns. The original traces contain routed IDs and probabilities. Fresh logits were used for the numerical audit because raw vocabulary logits for every pilot arm were never archived. The precision difference is small relative to the 4-bit/8-rank pilot effect: the FP64 ledger-minus-plain contrast differs from the published contrast by about 0.0000001 nat/token.
+
+[Audit code](audit.py) · [Full-model audit record](pilot_audit.json) · [Independent weight-cast check](weight_cast_audit.json) · [Scalar and bit-packing tests](test_method.py) · [Original fingerprints](pilot.sha256.json)

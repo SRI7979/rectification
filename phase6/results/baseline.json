@@ -1,0 +1,7 @@
+{
+  "historical_files": 2444,
+  "pre_phase5": 1467,
+  "phase5_including_manifest": 977,
+  "phase5_manifest_sha256": "767983a86bf785cacd1c1ddc408c63c80e3c0dda42433c13677a54b5884c064e",
+  "ancestor_table_sha256": "ad407889955bb92bbd859aa3c52655ec893229b54dec6c1f715f6305a3231d76"
+}

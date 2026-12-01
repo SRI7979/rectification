@@ -1,0 +1,7 @@
+{
+  "base_freeze_sha256": "9793de556ef8f88f6c6b60ca7c98e6827e16d7f3d38fd779b3223051602b29d6",
+  "supplement_sha256": "de193f9df028d421d1c48de3dfbab48773d1657128650648c5c97a121e638e05",
+  "published_utc": "2026-11-30T23:01:00.403173+00:00",
+  "available_joint_looks": [],
+  "purpose": "Fixed-sequence secondary offline per-layer WP4 schedule"
+}

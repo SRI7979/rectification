@@ -1,0 +1,64 @@
+{
+  "olmoe": {
+    "batches": [
+      {
+        "articles": 4,
+        "tables": 32256,
+        "framed_return_bytes": 9983608,
+        "dispatch_bytes": 31072640
+      },
+      {
+        "articles": 4,
+        "tables": 32256,
+        "framed_return_bytes": 10102920,
+        "dispatch_bytes": 31385238
+      },
+      {
+        "articles": 4,
+        "tables": 32256,
+        "framed_return_bytes": 10046316,
+        "dispatch_bytes": 31204511
+      }
+    ],
+    "totals": {
+      "wire": 30132844,
+      "tables": 96768,
+      "dispatch": 93662389
+    },
+    "fixed64_reference_bytes": 145405488,
+    "total_bytes": 123892001,
+    "fraction_saved_vs_fixed64": 0.1479551239496545,
+    "fraction_saved_vs_fixed64_preinstalled_ideal": 0.14862062840434198
+  },
+  "granite": {
+    "batches": [
+      {
+        "articles": 4,
+        "tables": 48384,
+        "framed_return_bytes": 9855956,
+        "dispatch_bytes": 31326225
+      },
+      {
+        "articles": 4,
+        "tables": 48384,
+        "framed_return_bytes": 10036440,
+        "dispatch_bytes": 31478541
+      },
+      {
+        "articles": 4,
+        "tables": 48384,
+        "framed_return_bytes": 8831176,
+        "dispatch_bytes": 28517994
+      }
+    ],
+    "totals": {
+      "wire": 28723572,
+      "tables": 145152,
+      "dispatch": 91322760
+    },
+    "fixed64_reference_bytes": 142374639,
+    "total_bytes": 120191484,
+    "fraction_saved_vs_fixed64": 0.1558083318476403,
+    "fraction_saved_vs_fixed64_preinstalled_ideal": 0.15682783926145727
+  }
+}

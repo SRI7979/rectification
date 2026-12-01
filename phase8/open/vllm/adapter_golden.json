@@ -1,0 +1,73 @@
+{
+  "olmoe": {
+    "model": "olmoe",
+    "all_remote_dispatch_rows_checked": true,
+    "independent_owner_prediction_checked": true,
+    "registered_layer_actions": [
+      [
+        "bf16",
+        "bf16",
+        "False"
+      ],
+      [
+        "fp8",
+        "fit4",
+        "False"
+      ],
+      [
+        "fp8",
+        "fp8",
+        "False"
+      ],
+      [
+        "nv4",
+        "fit4",
+        "False"
+      ],
+      [
+        "nv4",
+        "fit4",
+        "route"
+      ]
+    ],
+    "dispatch_active_rows": 5972,
+    "return_local_active": 736,
+    "return_remote_active": 5236,
+    "return_inactive": 2732,
+    "distinct_layer_role_calls": 64,
+    "max_abs_error": 0.0
+  },
+  "granite": {
+    "model": "granite",
+    "all_remote_dispatch_rows_checked": true,
+    "independent_owner_prediction_checked": true,
+    "registered_layer_actions": [
+      [
+        "bf16",
+        "bf16",
+        "False"
+      ],
+      [
+        "fp8",
+        "fit4",
+        "False"
+      ],
+      [
+        "fp8",
+        "fp8",
+        "False"
+      ]
+    ],
+    "dispatch_active_rows": 9336,
+    "return_local_active": 1240,
+    "return_remote_active": 8096,
+    "return_inactive": 3720,
+    "distinct_layer_role_calls": 96,
+    "max_abs_error": 0.0
+  },
+  "source_sha256": {
+    "phase8/open/vllm/grouped.py": "1b8b5853a89085bf7f324b9e54df9f2bfa2152b25c52f44b6de8adf625121f13",
+    "phase8/open/vllm/adapter_test.py": "c056a3ab9bc10f3c94a4c63bcbc4ba5184436f34c5a987a46e0821ce8a83b24d",
+    "phase8/codec/packets.py": "11d0ec0861f3ed42bd50942baee41aabd38c0a15df89a80487e2afe42633f74f"
+  }
+}

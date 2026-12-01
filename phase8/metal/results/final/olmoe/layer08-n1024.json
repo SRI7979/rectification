@@ -1,0 +1,340 @@
+{
+  "identity": {
+    "model": "olmoe",
+    "n": 1024,
+    "layer": 8,
+    "specs": {
+      "primary": {
+        "dispatch": "fp8",
+        "return": "fp8",
+        "pred": false,
+        "feedback": false
+      },
+      "finalist": {
+        "dispatch": "fp8",
+        "return": "fp8",
+        "pred": false,
+        "feedback": false
+      },
+      "ordinary": {
+        "dispatch": "fp8",
+        "return": "fp8",
+        "pred": false,
+        "feedback": false
+      }
+    },
+    "aliases": {
+      "primary": "primary",
+      "finalist": "primary",
+      "ordinary": "primary"
+    },
+    "source": {
+      "phase5/metal/codec.metal": "29d7a4548bd4ef9dacad54f499557ac2bd4316f646286187f761185f4dfcb6b8",
+      "phase6/resident/device.metal": "39289d106332dbd47ddc9f4b50298293851b9936bce692ba70c996f2d8517a24",
+      "phase7/integer/mix_fp.metal": "8129b067c671b0be522a5c2022243fc1968bd44557740274623b3bb92353680f",
+      "phase8/metal/wire.metal": "77f7a5d9184f87343f6e2e8ea4c7d8ae2d384d2e4cf80fa3a22e35c75fdf75b3",
+      "phase8/metal/runtime.py": "b57d650f9128d715ff4be50f93bfc25e25ef7662b15b6c6b0288e3063826714e",
+      "phase8/metal/audit.py": "0a5be6a72ed6e15f537770449ac8e64ee5ce2d757a734b8a4be56f80003af553",
+      "phase8/metal/bench.py": "84760200baa2289bb925d4f6393c77ac6ce02ed9d9107375081b72ce3895531a",
+      "phase8/metal/PROTOCOL.md": "ae502ebacdee2719538c5971a2e121b1e02e2fbed5c1df1d4edc6f7d880c0703",
+      "phase6/resident/timer.py": "a4aa4c19ffc5ca03cd5480cb93e516a0985f02d0fa6654c329f0cb42ae699fe9",
+      "phase6/resident/timer.mm": "ecf735a5eefb8a05ba2999045c8b56de2f8bad39792c192c19426fe4e808f0a9",
+      "phase8/codec/packets.py": "11d0ec0861f3ed42bd50942baee41aabd38c0a15df89a80487e2afe42633f74f",
+      "phase8/codec/live.py": "26d8bee63a41353e213973d199611eac16ebdfa93fd4cba5c525d4e3b3e4fcb9",
+      "phase4/wire4.py": "c3253986c6b77ac1361da4499cd967bbdcda65a892a1d4fdd0842be54ddc9dae",
+      "phase3/codec.py": "b82109d9db10d39bf6f3c2f151296551ab1575dea2e7b38c033554fa2d53b4f9",
+      "phase3/offset.py": "c7a8a4ccb71c8a318220e3f13dbbf916ac6771b58d9c3e8c66ef742710d0864f",
+      "phase4/prediction.py": "29fff0f2b474b889875ccfe83a9ca51102a8db0c98a7d1a4c61afe50c326872e",
+      "phase7/integer/fixtures.py": "4c8b9390032a666fde3f33dc73f28598f23117e9595e855ae685402b6fa52c41"
+    },
+    "reps": 31,
+    "registered": "eed1e9bcc90d688f8187ad18db05549a3b884b276b46bf82c2a1fefd9ef19148",
+    "final_lock": "2f4f0ff90db59d018cfdce48adb0e3fdd1ccb278ea8ada0b377833d380fbe9b5"
+  },
+  "device": "macOS-26.3-arm64-arm-64bit",
+  "torch": "2.7.1",
+  "hardware": "Apple M4",
+  "load": [
+    3.15283203125,
+    3.36962890625,
+    2.86669921875
+  ],
+  "seed": 82977,
+  "order": [
+    [
+      "primary"
+    ],
+    [
+      "primary"
+    ],
+    [
+      "primary"
+    ],
+    [
+      "primary"
+    ],
+    [
+      "primary"
+    ],
+    [
+      "primary"
+    ],
+    [
+      "primary"
+    ],
+    [
+      "primary"
+    ],
+    [
+      "primary"
+    ],
+    [
+      "primary"
+    ],
+    [
+      "primary"
+    ],
+    [
+      "primary"
+    ],
+    [
+      "primary"
+    ],
+    [
+      "primary"
+    ],
+    [
+      "primary"
+    ],
+    [
+      "primary"
+    ],
+    [
+      "primary"
+    ],
+    [
+      "primary"
+    ],
+    [
+      "primary"
+    ],
+    [
+      "primary"
+    ],
+    [
+      "primary"
+    ],
+    [
+      "primary"
+    ],
+    [
+      "primary"
+    ],
+    [
+      "primary"
+    ],
+    [
+      "primary"
+    ],
+    [
+      "primary"
+    ],
+    [
+      "primary"
+    ],
+    [
+      "primary"
+    ],
+    [
+      "primary"
+    ],
+    [
+      "primary"
+    ],
+    [
+      "primary"
+    ]
+  ],
+  "bindings": {
+    "trace": "36c02d395b07219f7aaaa279fcb628c1e80bebebf3bba319b466376e77b979eb",
+    "weight_shared": "29e98f9ae1f779f843ed91bc85df606babb29623f36f054f6a7a107a892c1601"
+  },
+  "warmups": 3,
+  "archived_source": "08.safetensors",
+  "parity": {
+    "primary": [
+      {
+        "visit": 1,
+        "dispatch": {
+          "bytes": 2150714,
+          "different_bytes": 0,
+          "gpu_sha256": "c5371625518e0b4c17777b7d30c9494e7e44b1b747993a98a6cef2cc848d3ffb",
+          "cpu_sha256": "c5371625518e0b4c17777b7d30c9494e7e44b1b747993a98a6cef2cc848d3ffb"
+        },
+        "return": {
+          "bytes": 2146304,
+          "different_bytes": 0,
+          "gpu_sha256": "c0c9075ba070efb459c439fb7c8787fa20b10e2c2b88bdf87d30743dfaa1d4a3",
+          "cpu_sha256": "c0c9075ba070efb459c439fb7c8787fa20b10e2c2b88bdf87d30743dfaa1d4a3"
+        },
+        "return_same_operand": {
+          "bytes": 2146304,
+          "different_bytes": 0,
+          "gpu_sha256": "c0c9075ba070efb459c439fb7c8787fa20b10e2c2b88bdf87d30743dfaa1d4a3",
+          "cpu_sha256": "c0c9075ba070efb459c439fb7c8787fa20b10e2c2b88bdf87d30743dfaa1d4a3"
+        },
+        "dispatch_decoded_rel_rms": 0.0,
+        "return_decoded_rel_rms": 0.0,
+        "same_operand_rel_rms": 0.0,
+        "final_max_abs": 0.0,
+        "coordinates_over_tolerance": 0,
+        "route_fields_equal": true,
+        "qualified": true
+      }
+    ]
+  },
+  "bytes": {
+    "primary": [
+      2150714,
+      2146304
+    ]
+  },
+  "columns": [
+    "device_command_buffer_microseconds",
+    "synchronized_wall_microseconds"
+  ],
+  "samples": {
+    "primary": [
+      [
+        3383.6248330771923,
+        3616.5830679237843
+      ],
+      [
+        1949.3750296533108,
+        2178.4589625895023
+      ],
+      [
+        1959.541579708457,
+        2191.74986705184
+      ],
+      [
+        1983.4998529404402,
+        2222.50004298985
+      ],
+      [
+        1952.6248797774315,
+        2189.916791394353
+      ],
+      [
+        3266.1249861121178,
+        3485.749941319227
+      ],
+      [
+        2674.083225429058,
+        2907.667076215148
+      ],
+      [
+        1944.1249314695597,
+        2176.0829258710146
+      ],
+      [
+        1940.875081345439,
+        2166.332909837365
+      ],
+      [
+        1944.6250516921282,
+        2164.584118872881
+      ],
+      [
+        1942.291622981429,
+        2168.1662183254957
+      ],
+      [
+        2042.5417460501194,
+        2262.6658901572227
+      ],
+      [
+        2915.124874562025,
+        3149.7920863330364
+      ],
+      [
+        1966.7500164359808,
+        2226.750133559108
+      ],
+      [
+        1955.2083685994148,
+        2195.6670098006725
+      ],
+      [
+        1943.6250440776348,
+        2179.2498882859945
+      ],
+      [
+        1987.250056117773,
+        2230.54108209908
+      ],
+      [
+        1973.0834756046534,
+        2350.7080040872097
+      ],
+      [
+        1953.666564077139,
+        2225.8751560002565
+      ],
+      [
+        1407.8333042562008,
+        1647.2500283271074
+      ],
+      [
+        1408.7085146456957,
+        1634.333049878478
+      ],
+      [
+        1416.125101968646,
+        1627.6249662041664
+      ],
+      [
+        1419.625012204051,
+        1648.1669154018164
+      ],
+      [
+        1420.1248995959759,
+        1639.166846871376
+      ],
+      [
+        1415.7916884869337,
+        1634.8750796169043
+      ],
+      [
+        1419.625012204051,
+        1633.875072002411
+      ],
+      [
+        1421.0417866706848,
+        1672.7498732507229
+      ],
+      [
+        1322.1250846982002,
+        1562.2079372406006
+      ],
+      [
+        1284.7499456256628,
+        1512.6250218600035
+      ],
+      [
+        1923.7082451581955,
+        2267.2920022159815
+      ],
+      [
+        1588.7499321252108,
+        1804.291969165206
+      ]
+    ]
+  },
+  "p50": {
+    "primary": [
+      1944.1249314695597,
+      2178.4589625895023
+    ]
+  }
+}

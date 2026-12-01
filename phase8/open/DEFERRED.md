@@ -1,0 +1,6 @@
+# Follow-up hardware runbooks
+
+[F] Physical NVIDIA EP and DeepSeek-V2-Lite remain deferred. Phase 8 uses the existing Mac, CPU BF16 quality runs and Apple Metal timing. The earlier runbooks and numerical gates remain sealed.
+
+- **DeepSeek-V2-Lite.** The existing pinned model, shape/owner checks, caps and independent model-specific freeze are the starting point. A Phase 8 OLMoE or Granite layer schedule, factors or fit table cannot be copied to DeepSeek as a validated policy. Start a separately authorized study on suitable hardware, use the frozen public evaluator as a reference, repeat per-leg parity and fit-only calibration, and allocate independent data. [DeepSeek handoff](../../phase7/deepseek/REPORT.md)
+- **NVIDIA hardware.** First execute the sealed byte-layout golden fixtures and numerical acceptance tests on the target CUDA build. Establish endpoint equality, routed contributions, packet length, data movement, all-to-all and end-to-end timing on a real fabric. Compare against actual deployed joint FP8 at the same batch, topology and routing. Keep physical timing distinct from the separate vLLM Model Optimizer fake-quant quality workflow. [CUDA handoff](../../phase7/cuda/REPORT.md) · [vLLM simulation](vllm/README.md)

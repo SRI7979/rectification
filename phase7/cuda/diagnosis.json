@@ -1,0 +1,114 @@
+{
+  "source": "2007623defdb38c93aa780996297e29584768b9797938d18b6a3ee225df5fa77",
+  "ordered": {
+    "phase6/nvidia/fit_boundary.py": "f395fcedadc2512dee8d6ad5b654df6448a6394e3063e74e5bacde8565fe14b3",
+    "phase6/nvidia/fit_boundary.cuh": "f173ccdef9e73b310c03167e44d1b3e29be2e26909cfae8b82db316ebba9a308",
+    "phase6/nvidia/rate_bench.py": "ec904ffd30a9aa826e71da63791608dba5c70ccf4b43f315d9764297ff646f2f"
+  },
+  "results": [
+    {
+      "architecture": "olmoe",
+      "arm": "shared32_p3_stateless",
+      "panel": {
+        "layers": [
+          2,
+          3
+        ],
+        "tested_pairs": 41,
+        "capture": "922bbc7c25be8defb317a0c80b57c843c5e66afe0aa7858b72fde251ae98fbac",
+        "weights": [
+          "b9570065caca5d2f41cb3c476fc37e5d8b90962d5187560ff3c8500ae91acb26",
+          "68b006076aaeb77173055cc196336f3f7518df023fb9131184c46e97298f9e2e"
+        ]
+      },
+      "differences": [
+        {
+          "row": 25,
+          "byte": 906,
+          "field": "offset",
+          "group": 29,
+          "actual": 211,
+          "expected": 212,
+          "layer": 3,
+          "token": 6,
+          "sender": 5,
+          "wrong_code_indices": [],
+          "dense_vs_emulated_order": {
+            "initial": 0,
+            "s16": 0,
+            "b16": 1,
+            "code": 0
+          },
+          "fit_oracle": {
+            "s": 0.0002677837328519672,
+            "s16": 0.0002677440643310547,
+            "b": -0.0009553432464599609,
+            "b16": -0.0009555816650390625
+          },
+          "installed_params": {
+            "device_source": [
+              0.0002677440643310547,
+              -0.0009551048278808594
+            ],
+            "reference": [
+              0.0002677440643310547,
+              -0.0009555816650390625
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "architecture": "granite",
+      "arm": "shared32_fit4_single",
+      "panel": {
+        "layers": [
+          2,
+          3
+        ],
+        "tested_pairs": 35,
+        "capture": "e91cee00be24b37b95623c2d703fba66492dd283463a34cd0ca88d3bf43a064f",
+        "weights": [
+          "af08b97d2f1e67d29c82b3668a58bb3b96726c195745256d8e64a0475887333f",
+          "f5812f24850eaff017de58c5a1cb5826d1ff3df79382ae25933ce6ac906be72c"
+        ]
+      },
+      "differences": [
+        {
+          "row": 24,
+          "byte": 532,
+          "field": "slope",
+          "group": 2,
+          "actual": 36,
+          "expected": 37,
+          "layer": 3,
+          "token": 6,
+          "sender": 5,
+          "wrong_code_indices": [],
+          "dense_vs_emulated_order": {
+            "initial": 0,
+            "s16": 1,
+            "b16": 0,
+            "code": 0
+          },
+          "fit_oracle": {
+            "s": 0.0034875872079283,
+            "s16": 0.0034885406494140625,
+            "b": -0.03205810487270355,
+            "b16": -0.03204345703125
+          },
+          "installed_params": {
+            "device_source": [
+              0.00348663330078125,
+              -0.03204345703125
+            ],
+            "reference": [
+              0.0034885406494140625,
+              -0.03204345703125
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

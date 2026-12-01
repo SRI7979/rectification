@@ -1,0 +1,298 @@
+{
+  "passed": true,
+  "sources": {
+    "phase5/metal/codec.metal": "29d7a4548bd4ef9dacad54f499557ac2bd4316f646286187f761185f4dfcb6b8",
+    "phase6/resident/device.metal": "39289d106332dbd47ddc9f4b50298293851b9936bce692ba70c996f2d8517a24",
+    "phase6/resident/device.py": "f142a574caa24ffad40874408ee67cc3e6363936911118f554e4fb4caf1c8dd1",
+    "live.py": "8f8f6ae7137623f3ee9215b65f5d28e9569ee66770232c61911596d402732c61",
+    "packet_check.py": "828faaa331ad6471ae09a6d51010752030a496a4823b881cc6e3edc47f6d6431",
+    "prior_resident": "5fe100138586fd691de7f66efcbc0754f58f4e0d1bf9ae198c1e90484e41520b"
+  },
+  "layers": 1,
+  "model": "",
+  "arms": [
+    "native/native",
+    "grouped_bf16/staged",
+    "grouped_bf16/same",
+    "rotated2/staged",
+    "rotated2/same",
+    "shared32_single/staged",
+    "shared32_single/weights_only",
+    "shared32_single/same",
+    "shared32_single/rank",
+    "shared32_single/gemm_rank"
+  ],
+  "install_B": 524288,
+  "gemm_extra_B": 524288,
+  "quality": [
+    {
+      "document": "synthetic-operator-probe",
+      "inputs": [
+        5,
+        9,
+        3,
+        21,
+        18
+      ],
+      "scores": {
+        "native/native": {
+          "n": 4,
+          "nll_sum": 18.05158107026286,
+          "correct": 0,
+          "logit_sse": 0.0,
+          "logits": 256,
+          "maxlogit": 0.0,
+          "route_n": 4,
+          "changes": 0,
+          "argmax_disagree": 0,
+          "greedy": [
+            21,
+            21,
+            21
+          ],
+          "matched_greedy": 3,
+          "comparator": "native/native",
+          "prefill_return_B": 0,
+          "copies": {}
+        },
+        "instrumented/native": {
+          "n": 4,
+          "nll_sum": 18.05158107026286,
+          "correct": 0,
+          "logit_sse": 0.0,
+          "logits": 256,
+          "maxlogit": 0.0,
+          "route_n": 4,
+          "changes": 0,
+          "argmax_disagree": 0,
+          "greedy": [
+            21,
+            21,
+            21
+          ],
+          "matched_greedy": 3,
+          "comparator": "native/native",
+          "prefill_return_B": 0,
+          "copies": {}
+        },
+        "grouped_bf16/staged": {
+          "n": 4,
+          "nll_sum": 18.051614203917737,
+          "correct": 0,
+          "logit_sse": 0.0,
+          "logits": 256,
+          "maxlogit": 0.0,
+          "route_n": 4,
+          "changes": 0,
+          "argmax_disagree": 0,
+          "greedy": [
+            21,
+            21,
+            21
+          ],
+          "matched_greedy": 3,
+          "comparator": "grouped_bf16/staged",
+          "prefill_return_B": 43344,
+          "copies": {
+            "MPS_router_to_host_count_values_logical": 768,
+            "MPS_to_host_slot_order": 384,
+            "MPS_to_host_gate_weights": 96,
+            "MPS_to_host_gate_weighted_expert_vectors": 98304,
+            "host_to_Metal_shared_buffer": 84672,
+            "Metal_shared_buffer_to_host": 12288,
+            "host_to_MPS_combined_outputs": 12288
+          }
+        },
+        "grouped_bf16/same": {
+          "n": 4,
+          "nll_sum": 18.051614203917737,
+          "correct": 0,
+          "logit_sse": 0.0,
+          "logits": 256,
+          "maxlogit": 0.0,
+          "route_n": 4,
+          "changes": 0,
+          "argmax_disagree": 0,
+          "greedy": [
+            21,
+            21,
+            21
+          ],
+          "matched_greedy": 3,
+          "comparator": "grouped_bf16/staged",
+          "prefill_return_B": 43344,
+          "copies": {}
+        },
+        "rotated2/staged": {
+          "n": 4,
+          "nll_sum": 18.05142352292391,
+          "correct": 0,
+          "logit_sse": 0.0,
+          "logits": 256,
+          "maxlogit": 0.0,
+          "route_n": 4,
+          "changes": 0,
+          "argmax_disagree": 0,
+          "greedy": [
+            21,
+            21,
+            21
+          ],
+          "matched_greedy": 3,
+          "comparator": "rotated2/staged",
+          "prefill_return_B": 8400,
+          "copies": {
+            "MPS_router_to_host_count_values_logical": 768,
+            "MPS_to_host_slot_order": 384,
+            "MPS_to_host_gate_weights": 96,
+            "MPS_to_host_gate_weighted_expert_vectors": 98304,
+            "host_to_Metal_shared_buffer": 84672,
+            "Metal_shared_buffer_to_host": 12288,
+            "host_to_MPS_combined_outputs": 12288
+          }
+        },
+        "rotated2/same": {
+          "n": 4,
+          "nll_sum": 18.05142352292391,
+          "correct": 0,
+          "logit_sse": 0.0,
+          "logits": 256,
+          "maxlogit": 0.0,
+          "route_n": 4,
+          "changes": 0,
+          "argmax_disagree": 0,
+          "greedy": [
+            21,
+            21,
+            21
+          ],
+          "matched_greedy": 3,
+          "comparator": "rotated2/staged",
+          "prefill_return_B": 8400,
+          "copies": {}
+        },
+        "shared32_single/staged": {
+          "n": 4,
+          "nll_sum": 18.051020226468523,
+          "correct": 0,
+          "logit_sse": 0.0,
+          "logits": 256,
+          "maxlogit": 0.0,
+          "route_n": 4,
+          "changes": 0,
+          "argmax_disagree": 0,
+          "greedy": [
+            21,
+            21,
+            21
+          ],
+          "matched_greedy": 3,
+          "comparator": "shared32_single/staged",
+          "prefill_return_B": 8400,
+          "copies": {
+            "MPS_router_to_host_count_values_logical": 768,
+            "MPS_to_host_slot_order": 384,
+            "MPS_to_host_gate_weights": 96,
+            "MPS_to_host_gate_weighted_expert_vectors": 98304,
+            "MPS_to_host_predictor_inputs": 12288,
+            "host_to_Metal_shared_buffer": 1732232,
+            "Metal_shared_buffer_to_host": 12288,
+            "host_to_MPS_combined_outputs": 12288
+          }
+        },
+        "shared32_single/weights_only": {
+          "n": 4,
+          "nll_sum": 18.051020226468523,
+          "correct": 0,
+          "logit_sse": 0.0,
+          "logits": 256,
+          "maxlogit": 0.0,
+          "route_n": 4,
+          "changes": 0,
+          "argmax_disagree": 0,
+          "greedy": [
+            21,
+            21,
+            21
+          ],
+          "matched_greedy": 3,
+          "comparator": "shared32_single/staged",
+          "prefill_return_B": 8400,
+          "copies": {
+            "MPS_router_to_host_count_values_logical": 768,
+            "MPS_to_host_slot_order": 384,
+            "MPS_to_host_gate_weights": 96,
+            "MPS_to_host_gate_weighted_expert_vectors": 98304,
+            "MPS_to_host_predictor_inputs": 12288,
+            "host_to_Metal_shared_buffer": 159368,
+            "Metal_shared_buffer_to_host": 12288,
+            "host_to_MPS_combined_outputs": 12288
+          }
+        },
+        "shared32_single/same": {
+          "n": 4,
+          "nll_sum": 18.051020226468523,
+          "correct": 0,
+          "logit_sse": 0.0,
+          "logits": 256,
+          "maxlogit": 0.0,
+          "route_n": 4,
+          "changes": 0,
+          "argmax_disagree": 0,
+          "greedy": [
+            21,
+            21,
+            21
+          ],
+          "matched_greedy": 3,
+          "comparator": "shared32_single/staged",
+          "prefill_return_B": 8400,
+          "copies": {}
+        },
+        "shared32_single/rank": {
+          "n": 4,
+          "nll_sum": 18.051020226468523,
+          "correct": 0,
+          "logit_sse": 0.0,
+          "logits": 256,
+          "maxlogit": 0.0,
+          "route_n": 4,
+          "changes": 0,
+          "argmax_disagree": 0,
+          "greedy": [
+            21,
+            21,
+            21
+          ],
+          "matched_greedy": 3,
+          "comparator": "shared32_single/staged",
+          "prefill_return_B": 8400,
+          "copies": {}
+        },
+        "shared32_single/gemm_rank": {
+          "n": 4,
+          "nll_sum": 18.051020226468523,
+          "correct": 0,
+          "logit_sse": 0.0,
+          "logits": 256,
+          "maxlogit": 0.0,
+          "route_n": 4,
+          "changes": 0,
+          "argmax_disagree": 0,
+          "greedy": [
+            21,
+            21,
+            21
+          ],
+          "matched_greedy": 3,
+          "comparator": "shared32_single/staged",
+          "prefill_return_B": 8400,
+          "copies": {}
+        }
+      }
+    }
+  ],
+  "timing": [],
+  "dev_manifest": "b2631b1759b3844294510bac761b95a4157d8d94e1124c99f92e05270dceab6d",
+  "structure": "All compressed modes retain the publisher segmented expert count readback; direct return tensors use current MPS stream."
+}

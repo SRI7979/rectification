@@ -1,0 +1,491 @@
+{
+  "scope": "descriptive five-arm common 488-title cohort, no new ranking or gate",
+  "source": "c0d630e3029d73e84db1173c526a3582ee51a4e167cd390d0b3765f01c2d520e",
+  "freeze": "9793de556ef8f88f6c6b60ca7c98e6827e16d7f3d38fd779b3223051602b29d6",
+  "decision": "c64bfca7fbb106eebfa8e4dce01cade151898856b1adbcd7018dd5537bb26c9d",
+  "batches": {
+    "phase7/frontier/results/olmoe/batch00000.json": "cec9dff47bafea84b650fa60ca714419511077f6d0583d8b28ea3fb3b2f2f6d3",
+    "phase7/frontier/results/olmoe/batch00001.json": "0e1325c1a28386ecb65ae563c30f123e540b4f4331fc7414a9d483a012634fc4",
+    "phase7/frontier/results/olmoe/batch00002.json": "bd677b0606f10396642c43a0c205ba6eb97aeb2fcdace6de3234450de2d0df12",
+    "phase7/frontier/results/olmoe/batch00003.json": "697c01918794f13e0e7160ccdcf6285319dc243df35464d41bed0f09f1adb0e5",
+    "phase7/frontier/results/olmoe/batch00004.json": "b111b66950b02abb760cdb6091071a6ef7ad3c2c3fd5986f7db625980ecc6b3f",
+    "phase7/frontier/results/olmoe/batch00005.json": "96e5023ff3d5f9d54107a18deb572a2a9e373766268642afee9bba6cd893fe0c",
+    "phase7/frontier/results/olmoe/batch00006.json": "cf41c7eb856a6c587399d8f9c90ddf6fd1e3e79e88658ac4cea12bf70b21ae7e",
+    "phase7/frontier/results/olmoe/batch00007.json": "1c0a23a60f3ab21d76f07d59e740d511c5fb49a22e22d35a5bac3711cc656d05",
+    "phase7/frontier/results/olmoe/batch00008.json": "ddab8036f0c217f44ee8642a93e082125f2a0d913009bc8494da9c2b79da3f95",
+    "phase7/frontier/results/olmoe/batch00009.json": "ce349e49ccbcfda6ec9768821dff3b2bd638c9f235c499857c4668c1fb831be9",
+    "phase7/frontier/results/olmoe/batch00010.json": "6b0af8ade9ee2f4512f8b6065712ba4994d79bab46a362e442bab970f9e2878c",
+    "phase7/frontier/results/olmoe/batch00011.json": "2080229078bc3db22ac073f834abe12c5e017e6dc4d241383407300bf15a6ad9",
+    "phase7/frontier/results/olmoe/batch00012.json": "c6674f7886a63207ad273266d72034326e366f43a7609ca99ba6dd0753457c21",
+    "phase7/frontier/results/olmoe/batch00013.json": "dca3e860ec60ebaa9445ca6781d18706bc61dcf0a7ebcbbf6b8783a72b3cb6d3",
+    "phase7/frontier/results/olmoe/batch00014.json": "e9dcff2634b39434c67ceac2691b014ac7b957bed588ebe41f4fab0de57c37e3",
+    "phase7/frontier/results/olmoe/batch00015.json": "a5a393e1d021e8b282b3624acd783521fc562f3303031e08cd7f42c43aa06e33",
+    "phase7/frontier/results/olmoe/batch00016.json": "e697d01b82803d6a1411e62c17380b35188a4cf958228f80d69dd1184697a51e",
+    "phase7/frontier/results/olmoe/batch00017.json": "3aaf03f889b61ed5b3397164bd251f143bd7cdfee4f70b44bfa5d59b463318aa",
+    "phase7/frontier/results/olmoe/batch00018.json": "65345ca5d1f43495e24616fa72196d27a9221fbe944f4c9386925c9cfc1a8146",
+    "phase7/frontier/results/olmoe/batch00019.json": "5f783d860baf5a11c4666ca4972c7974c7eb84c394ee2a9dd032b26e955e83b3",
+    "phase7/frontier/results/olmoe/batch00020.json": "e0191919b4395e58c6c65412c1f020645a79f42d1269e6ed9f1a6b679da4ece0",
+    "phase7/frontier/results/olmoe/batch00021.json": "61704d5d05db47c4f3d9610eb7b232d3643e9a42850564d73e5c35cb7e215767",
+    "phase7/frontier/results/olmoe/batch00022.json": "9964397a2283c9b87370cbb4b3599debf0313a987ad56a6acc4460b206993f1f",
+    "phase7/frontier/results/olmoe/batch00023.json": "dabeddb8d62a12cb0ee461e3a2a2c22cb9696bc6ddb492be7dc4691a46f6d828",
+    "phase7/frontier/results/olmoe/batch00024.json": "e012b2239a5daf34f807088f24a75b0fa4504030049eccf2dca8f458ce3d4e5d",
+    "phase7/frontier/results/olmoe/batch00025.json": "5478f7f46d8a6dcbc644245118bf592d914bae49acad994ccf5f447610c549e3",
+    "phase7/frontier/results/olmoe/batch00026.json": "810dee29cd9bd134e6ce76104c9062a4657f17feaa9ab6049dd251dfd59212e6",
+    "phase7/frontier/results/olmoe/batch00027.json": "14e662e8e467b1f2858fc5b427cbf4aee48a245cda3fa74ec41b2421ea611d99",
+    "phase7/frontier/results/olmoe/batch00028.json": "a4806c9aed2226fd4b8486b14f7aa3566661290dcdbf6c43066a89e16e2476f3",
+    "phase7/frontier/results/olmoe/batch00029.json": "5b6fcf053c5ca16a6e4b81666e965f5b03d7f699c2d992c5b49812e4d221d7fe",
+    "phase7/frontier/results/olmoe/batch00030.json": "c38d819d7b6435be2413e07a39f37c04065a1d5f8c91043618ec3d87ebf266af",
+    "phase7/frontier/results/olmoe/batch00031.json": "d617a21cb6f037f95cfeb96fd7d6ba4d7625b12b0fc543ec1ee2b9fb681eb909",
+    "phase7/frontier/results/olmoe/batch00032.json": "dbba49b2458ba7f28d5f06e1e5e38ee02570da2d5156d193ad99b4642af966e9",
+    "phase7/frontier/results/olmoe/batch00033.json": "dec16052a0e860c087d78b4e69407064ab95c6411edb915d32c394913fb8ed81",
+    "phase7/frontier/results/olmoe/batch00034.json": "ebaff8b8cc06acd391c1dd4d61a883a8c741a81794cea090488c0b3bc070919d",
+    "phase7/frontier/results/olmoe/batch00035.json": "bc90c987b969b2d26becf80c44fb590c40a3ca0fb0132cf9d515a074b10e7f47",
+    "phase7/frontier/results/olmoe/batch00036.json": "90ea93bc9f706882d78a1fe774c8d01a1bc00d8383d1c732725f03deb2958791",
+    "phase7/frontier/results/olmoe/batch00037.json": "f9475e776126b4cc6f6597081c2e9aaf6cb4c873b7da49449f7450374555494b",
+    "phase7/frontier/results/olmoe/batch00038.json": "e46aae573833f30443b0cfee4e6470e2f58dafd38ce2b5642b21d70f71332723",
+    "phase7/frontier/results/olmoe/batch00039.json": "7f29e27088abb741cdcce26cea3e9f94d3c63460c4e025af61c0405bec4f6f6c",
+    "phase7/frontier/results/olmoe/batch00040.json": "9113c93651f98ffbeb81d8af89a5c02f0e663bb0a0d6b8af93e14c943a7aec03",
+    "phase7/frontier/results/olmoe/batch00041.json": "742a8cb7a0c47f02489cba1aab3209bdf54435df2274a3a712583ed05566cb16",
+    "phase7/frontier/results/olmoe/batch00042.json": "983e4ee2ddf1483db2bee05db2d1b38423560bf3f889da42cb8cc2bc516bbb17",
+    "phase7/frontier/results/olmoe/batch00043.json": "7c054309f0bd4cc56b3cf5f8cac530589cc599f6213816733408c3b78a4bf129",
+    "phase7/frontier/results/olmoe/batch00044.json": "36bee6d9097dfde60c283fbe3c7d3fe983d3e63c71748bb2ff610e62a5b6cfef",
+    "phase7/frontier/results/olmoe/batch00045.json": "34f09dfe1cc781ceb3ff51e1b9fb8bee1241c2573454a01e8be36157dda4ad86",
+    "phase7/frontier/results/olmoe/batch00046.json": "ba3d317607e5af906c3d8eb44febbae793c5e2dce2b4ddefba3b6a507b2fc65e",
+    "phase7/frontier/results/olmoe/batch00047.json": "79a3e30156622ac354a1cb315595afaf1fbb5148868b799f7dd289f5dc98f6e4",
+    "phase7/frontier/results/olmoe/batch00048.json": "0df149baf40521c92015d30f3bc5986ff189724c071569b0321966c419261929",
+    "phase7/frontier/results/olmoe/batch00049.json": "6323a465507e3c77b8f176c3dc14cb307d2fdf67d1b33c1899bfc6ff1b7ca9ab",
+    "phase7/frontier/results/olmoe/batch00050.json": "434574d372f986ecfaaabe5a0e9bc13e9b64dd7245286e80cec12905aa79a905",
+    "phase7/frontier/results/olmoe/batch00051.json": "6f34056d6f2dbd78668d92c2e86481aa8737d59fff57a204b5638ac0d985f1a4",
+    "phase7/frontier/results/olmoe/batch00052.json": "291941bf2a4d14799ba09910de6e2f0081ca08bc976648b96cf2b2d5dbc93709",
+    "phase7/frontier/results/olmoe/batch00053.json": "9bf47601fe6a4717201bddfc25dddffbeaa03d52cc403d1a8f934baefe38685d",
+    "phase7/frontier/results/olmoe/batch00054.json": "cfba7ce558035386bfe3a11d1bb4dcb661f670e9ac8da2c5cfe13ed429a1bfac",
+    "phase7/frontier/results/olmoe/batch00055.json": "3024fc9f070f1a447293c4ba118a089764ced3f71f1a8c3cf2eabbb5e5f63a00",
+    "phase7/frontier/results/olmoe/batch00056.json": "3738f4c5218572ce14740d34078ed0bb46ea64fa2ec520e63556837865d2dc14",
+    "phase7/frontier/results/olmoe/batch00057.json": "107cdae5f04161f437b8d243733c84ce38e4bcd2f507eb08cdc5c591e3c8d660",
+    "phase7/frontier/results/olmoe/batch00058.json": "ace113b54178adacdc5d151d146d7dac7703223996158af830380b76cb3ac686",
+    "phase7/frontier/results/olmoe/batch00059.json": "0ad76d5e74aa1a73fd6060466ac9747af138c6f224b54ad82fd7a6dbe99b605a",
+    "phase7/frontier/results/olmoe/batch00060.json": "b7445e30217084dfd2f91b3eca5c35dd6fa74accf9461370bde93ad3bef123dc",
+    "phase7/frontier/results/granite/batch00000.json": "88a13c7743e8f05c61f77352b0844dc49e326309470d4d1f654f16974aea788a",
+    "phase7/frontier/results/granite/batch00001.json": "d896ecbcc18ccd86c00e21a537f763d79ff6b5506ca5b766543be24fbeb59d35",
+    "phase7/frontier/results/granite/batch00002.json": "e564195d617a6f672d3e9d8a3a261e9b13fd4189ef818fab3444e5869f4610cf",
+    "phase7/frontier/results/granite/batch00003.json": "b5680f35e51311a6b40ac6f2cce522e88b5e940936f48ad826d42d33f1d0ad48",
+    "phase7/frontier/results/granite/batch00004.json": "daaf9bf9c24216aceac948909365332a8813e0deb4c9d1de6b9af455d9aefb32",
+    "phase7/frontier/results/granite/batch00005.json": "073f27fefe62c8686ba892df8bc8fee98e276094333674f3ab3d3d25578f8d91",
+    "phase7/frontier/results/granite/batch00006.json": "e9f84035b7bb52b3d1c15874e29aa8693e9abafec9c3b25494d3ced4a422ac79",
+    "phase7/frontier/results/granite/batch00007.json": "e6de837b890dbdad1bd4950a68229ddc8f80bd54eb658f456f4bc71541a648b7",
+    "phase7/frontier/results/granite/batch00008.json": "ce718ad592a4844c52d72ff2c00d1b5dc1ad9fc7718ea19147a729482b927e14",
+    "phase7/frontier/results/granite/batch00009.json": "dbb0f73a319d2576027cb52ffcd074c72ac825f2daef7e962df08d19a81eb87c",
+    "phase7/frontier/results/granite/batch00010.json": "a4125edee0f160f1e75e0dd83f97400be2d7e803e5edb96d1c7ff70c008defc3",
+    "phase7/frontier/results/granite/batch00011.json": "b653eedcc15325a568e36b40fd7a6267d6bb8c66c005f313759740a66f1fa9ce",
+    "phase7/frontier/results/granite/batch00012.json": "1f16117cc27be04f76c14ec0fa2dfe3e7dfd00fc6d118aea894d357e8e2ce698",
+    "phase7/frontier/results/granite/batch00013.json": "f857f777bbc4667b0068ca4e01650e4191b6bd1e48ab78a2dd0a2820b728107d",
+    "phase7/frontier/results/granite/batch00014.json": "8e73530aaab3ecef2839cbca82d9b0407d55fc74846347babab8d25c41374ba5",
+    "phase7/frontier/results/granite/batch00015.json": "30902f98e92dde6cd78bb2f5f433e33f8026d8b2399d338939894de5388d0706",
+    "phase7/frontier/results/granite/batch00016.json": "fc759850e7e3dcdc8a943d9b8edd08cd18a1dd021f886047261b9a341ea62335",
+    "phase7/frontier/results/granite/batch00017.json": "3d96c3fdde299c7b5b50577f0279f1b449395c603d3af848a161fc29f63b2fba",
+    "phase7/frontier/results/granite/batch00018.json": "c12dcecbfb0b188a1552901fb4548addcb027e53cd7fe06c59de7d1a63da8056",
+    "phase7/frontier/results/granite/batch00019.json": "d181045a30a3d315ab1a9778c7073c9fdfd1a6e28af5b72204129c099b9f60ab",
+    "phase7/frontier/results/granite/batch00020.json": "74caaf04b05f25886da30ff9fb03dd168cff7b4c279706a60982907bbc2aefeb",
+    "phase7/frontier/results/granite/batch00021.json": "00b3c18cba8588c31b900eb6b8a2e37e57268fc8e7da85bd9d0580c4e7b61335",
+    "phase7/frontier/results/granite/batch00022.json": "1d8274884184c1635664910c35173b0538c98444d5db8c342bcd920be4f8ef7e",
+    "phase7/frontier/results/granite/batch00023.json": "55fd18cb53fa8fe00dc87b8f20cad683422f64f16dd7d97e08bd4e4e4cba8c39",
+    "phase7/frontier/results/granite/batch00024.json": "735127b71f169bc4f7ba91b52bf5ae91fe6626626ca69fd902ba9459747a62e0",
+    "phase7/frontier/results/granite/batch00025.json": "0878bbdcb9d12c801825baa8919c09de4c75d53bd47b13af3ddcc559fcf2ea55",
+    "phase7/frontier/results/granite/batch00026.json": "be197b72f7cfdcc8c890c8ab1160edfa4973f7b1adcd70d2fd2cdfd251258af0",
+    "phase7/frontier/results/granite/batch00027.json": "5f12b8f7ddff758cdc4d7427c283fb62797cef0c012e98e5ea06f742edfb1671",
+    "phase7/frontier/results/granite/batch00028.json": "967bc187365569c4f4f0f54d0145cf10299bf6c6e2c60e539a0e965d754545e4",
+    "phase7/frontier/results/granite/batch00029.json": "946fdd4bd72f771b89dc8718d2c8550416bec549f8b9469299a2e2b471306c7b",
+    "phase7/frontier/results/granite/batch00030.json": "0cc12b302c41cf8b9a9ceb454c28c8f4ae6e73776153d4c0fde538b3c46f6bf1",
+    "phase7/frontier/results/granite/batch00031.json": "924397df2b7a36f97c7b1ca58263f236817bc90c6daef764df82b4a6ec395008",
+    "phase7/frontier/results/granite/batch00032.json": "f42079b2d2b28d8779f3415f128b79425b7ca88ab04e39d7257a5c4bc0e08698",
+    "phase7/frontier/results/granite/batch00033.json": "aaeaacc20b2c8fe88344bcebd82e826c4fbfa774a6747c6c2a705288504f548b",
+    "phase7/frontier/results/granite/batch00034.json": "c9cac6c9c81dda307d7ad7309f98775c5d7563e861cc098a1262f7c766701c1d",
+    "phase7/frontier/results/granite/batch00035.json": "6fb561ce5dc6fcf1a4d0873992187dbc57f3297602c9504054379358c3a755e6",
+    "phase7/frontier/results/granite/batch00036.json": "b052e65c10536bec6af414a0ed11816c0d701a92c5b89cc86ee2d77630c81361",
+    "phase7/frontier/results/granite/batch00037.json": "584acf948af68aeb80cc5230882dfee2f06352060020aaf819dfff26b49a4b20",
+    "phase7/frontier/results/granite/batch00038.json": "365ace26fda7095c6c8496a3ec6c3a5b6f3ee1bcd5170044a19850ef3ce8c1da",
+    "phase7/frontier/results/granite/batch00039.json": "8638262fe34ebb25d2fbf0f341857123b8a4ce944c24ea3f9d53b8fbb3cbabbe",
+    "phase7/frontier/results/granite/batch00040.json": "d70c302fcd99eaed035f5db5344370cf6dc05e34b9a7b61dbfdb14bf342ea364",
+    "phase7/frontier/results/granite/batch00041.json": "e6c620f0aea3b763b608b4540f2035e07692af2eb1df9bd06947702f2ec3949a",
+    "phase7/frontier/results/granite/batch00042.json": "d3c04104e14fb414c693e6678616f7294aec1573e53e79dcdb51b8804872f0b8",
+    "phase7/frontier/results/granite/batch00043.json": "fcee5436f6248b3a932f7edef4a2a624a354b32da823055b2a4e784a4fe6b0d1",
+    "phase7/frontier/results/granite/batch00044.json": "b19079f4670417a6e09032a08db27a8c98561b19d9fc7edeec7065c11b4aa616",
+    "phase7/frontier/results/granite/batch00045.json": "40b9e0b7075194863a869a10ca8ec25f31028608ee603e68ce022a87f75e98fa",
+    "phase7/frontier/results/granite/batch00046.json": "417b406832f58d896c218a234566cde91485d526eda349a03f8a963741cfaad8",
+    "phase7/frontier/results/granite/batch00047.json": "02f6be6ca4f83075ec048317c73a1de1db5197ca80b539fcea8f9d52696a4601",
+    "phase7/frontier/results/granite/batch00048.json": "fcdb03100b434e3f0936845a78517f786cd8399d75be1c68448bca222715cdf2",
+    "phase7/frontier/results/granite/batch00049.json": "54333c61c8328a99bd18430ddc8cb0e53bbebab6aa22321c64ead6cf8039c97d",
+    "phase7/frontier/results/granite/batch00050.json": "a2848758d30e85dd24eccf0673e434337c63e220d8aa256692a4ee29ce3400be",
+    "phase7/frontier/results/granite/batch00051.json": "efa270190edd817a7e6f87dc9ae6813a8c7034e7d4f9226ea3e73bd3ceaf2479",
+    "phase7/frontier/results/granite/batch00052.json": "e5fd48370d4d275d9615d1608013a3ba5fb1ef8652ec6bc2dd2368101960aed7",
+    "phase7/frontier/results/granite/batch00053.json": "475b2896c0078e4eb198e1490cf9cb1ceaddcc37d05573b14d6c58e791482fc2",
+    "phase7/frontier/results/granite/batch00054.json": "0ff93c32d65590f526de6da60524e23de37311bb3652cc41ab7c41f8c7ae9892",
+    "phase7/frontier/results/granite/batch00055.json": "206f1c339812e22b01b4c29a59e8d6da77b19f860e605647e48e0688147c8771",
+    "phase7/frontier/results/granite/batch00056.json": "a7a1ca36b667ff6888daa51955d768333dedba0e26851fe4532f2ecb3278d089",
+    "phase7/frontier/results/granite/batch00057.json": "2581254dac193a243f13d6d4240cf611341cd7e9593e51bd2ee4204c47d6d54b",
+    "phase7/frontier/results/granite/batch00058.json": "7672c47bbebdb00d1ed5a005eccb4352f08887395650b46dc2a0cab1fd4cdc96",
+    "phase7/frontier/results/granite/batch00059.json": "ac811c64a026de5e9f7e1eae82a9d5fc279189dfcd81e5b55d0bb7092e23b35a",
+    "phase7/frontier/results/granite/batch00060.json": "40c7c8d7b208e9832f8da239074806b853b6c5bcfe5d286bbd2deaf945e91c9c"
+  },
+  "seed": 71511,
+  "paired_draws": 20000,
+  "confidence": "nominal pointwise two-sided article bootstrap percentile intervals",
+  "studies": {
+    "olmoe": {
+      "articles": 488,
+      "targets": 30744,
+      "metrics": {
+        "bf16_grouped": {
+          "tokens": 30744,
+          "nll_sum": 93847.33045298407,
+          "correct": 13365,
+          "nlogits": 1546546176,
+          "logit_sse": 0.0,
+          "routes": 499712,
+          "route_changed": 0,
+          "dispatch_bytes": 9895518209,
+          "return_bytes": 9885025952,
+          "messages": 2403946,
+          "nll": 3.05254132360734,
+          "ppl": 21.169073588480938,
+          "accuracy": 0.43471896955503514,
+          "logit_rmse": 0.0,
+          "route_change_fraction": 0.0,
+          "dispatch_B_per_target": 321868.2737769971,
+          "return_B_per_target": 321526.9955763726,
+          "total_B_per_target": 643395.2693533697
+        },
+        "fp8_fp8": {
+          "tokens": 30744,
+          "nll_sum": 93828.45701492028,
+          "correct": 13371,
+          "nlogits": 1546546176,
+          "logit_sse": 36661600.66907578,
+          "routes": 499712,
+          "route_changed": 48720,
+          "dispatch_bytes": 5048414714,
+          "return_bytes": 5037922544,
+          "messages": 2403589,
+          "nll": 3.0519274334803628,
+          "ppl": 21.156082091291637,
+          "accuracy": 0.43491412958626074,
+          "logit_rmse": 0.15396580094273063,
+          "route_change_fraction": 0.09749615778688525,
+          "dispatch_B_per_target": 164208.12887067394,
+          "return_B_per_target": 163866.8534998699,
+          "total_B_per_target": 328074.9823705438
+        },
+        "fp8_ordinary4": {
+          "tokens": 30744,
+          "nll_sum": 94566.41976536401,
+          "correct": 13316,
+          "nlogits": 1546546176,
+          "logit_sse": 195006918.78666273,
+          "routes": 499712,
+          "route_changed": 101708,
+          "dispatch_bytes": 5048431194,
+          "return_bytes": 2807401296,
+          "messages": 2403597,
+          "nll": 3.0759309057170183,
+          "ppl": 21.67004529400416,
+          "accuracy": 0.4331251626333594,
+          "logit_rmse": 0.3550941882836056,
+          "route_change_fraction": 0.20353323514344263,
+          "dispatch_B_per_target": 164208.6649102264,
+          "return_B_per_target": 91315.42076502732,
+          "total_B_per_target": 255524.0856752537
+        },
+        "fp8_pred4": {
+          "tokens": 30744,
+          "nll_sum": 94028.76834008023,
+          "correct": 13361,
+          "nlogits": 1546546176,
+          "logit_sse": 109319622.65521371,
+          "routes": 499712,
+          "route_changed": 89588,
+          "dispatch_bytes": 5048559752,
+          "return_bytes": 2807472544,
+          "messages": 2403658,
+          "nll": 3.058442894225873,
+          "ppl": 21.294373741374482,
+          "accuracy": 0.4345888628675514,
+          "logit_rmse": 0.2658689474461721,
+          "route_change_fraction": 0.17927926485655737,
+          "dispatch_B_per_target": 164212.84647410878,
+          "return_B_per_target": 91317.73822534479,
+          "total_B_per_target": 255530.58469945355
+        },
+        "fp8_pred_cr4": {
+          "tokens": 30744,
+          "nll_sum": 93970.29871859962,
+          "correct": 13315,
+          "nlogits": 1546546176,
+          "logit_sse": 81759503.37129375,
+          "routes": 499712,
+          "route_changed": 80581,
+          "dispatch_bytes": 5048551422,
+          "return_bytes": 2807467872,
+          "messages": 2403654,
+          "nll": 3.056541072033555,
+          "ppl": 21.253914114524704,
+          "accuracy": 0.43309263596148845,
+          "logit_rmse": 0.2299257843362767,
+          "route_change_fraction": 0.1612548828125,
+          "dispatch_B_per_target": 164212.57552693208,
+          "return_B_per_target": 91317.5862607338,
+          "total_B_per_target": 255530.1617876659
+        }
+      },
+      "contrasts": [
+        {
+          "left": "fp8_pred_cr4",
+          "right": "fp8_pred4",
+          "nll_delta": -0.0019018221923180422,
+          "nll_CI95": [
+            -0.0046665523596433976,
+            0.0008054523622363603
+          ],
+          "total_B_delta_per_target": -0.42291178766588605,
+          "total_B_delta_CI95": [
+            -43.627544398907105,
+            42.57765173692426
+          ]
+        },
+        {
+          "left": "fp8_pred4",
+          "right": "fp8_ordinary4",
+          "nll_delta": -0.01748801149114534,
+          "nll_CI95": [
+            -0.02146193632230847,
+            -0.013473481348093763
+          ],
+          "total_B_delta_per_target": 6.499024199843872,
+          "total_B_delta_CI95": [
+            -46.194362314597974,
+            59.06948672911787
+          ]
+        },
+        {
+          "left": "fp8_pred_cr4",
+          "right": "fp8_ordinary4",
+          "nll_delta": -0.019389833683463358,
+          "nll_CI95": [
+            -0.023223540496472652,
+            -0.015561279535866657
+          ],
+          "total_B_delta_per_target": 6.076112412177986,
+          "total_B_delta_CI95": [
+            -44.704681401249026,
+            56.093525565964086
+          ]
+        },
+        {
+          "left": "fp8_pred4",
+          "right": "fp8_fp8",
+          "nll_delta": 0.006515460745510079,
+          "nll_CI95": [
+            0.003890206207253051,
+            0.009118102042394268
+          ],
+          "total_B_delta_per_target": -72544.3976710903,
+          "total_B_delta_CI95": [
+            -72614.669764019,
+            -72474.09485915951
+          ]
+        },
+        {
+          "left": "fp8_pred_cr4",
+          "right": "fp8_fp8",
+          "nll_delta": 0.004613638553192037,
+          "nll_CI95": [
+            0.002055605936373488,
+            0.007078181207413611
+          ],
+          "total_B_delta_per_target": -72544.82058287796,
+          "total_B_delta_CI95": [
+            -72614.53118738615,
+            -72474.80466188524
+          ]
+        }
+      ]
+    },
+    "granite": {
+      "articles": 488,
+      "targets": 38004,
+      "metrics": {
+        "bf16_grouped": {
+          "tokens": 38004,
+          "nll_sum": 108352.66770998655,
+          "correct": 17227,
+          "nlogits": 1867972608,
+          "logit_sse": 0.0,
+          "routes": 923808,
+          "route_changed": 0,
+          "dispatch_bytes": 9521277906,
+          "return_bytes": 9501877872,
+          "messages": 4603623,
+          "nll": 2.851085878065113,
+          "ppl": 17.306564459634195,
+          "accuracy": 0.45329439006420374,
+          "logit_rmse": 0.0,
+          "route_change_fraction": 0.0,
+          "dispatch_B_per_target": 250533.57293969055,
+          "return_B_per_target": 250023.0994632144,
+          "total_B_per_target": 500556.67240290495
+        },
+        "fp8_fp8": {
+          "tokens": 38004,
+          "nll_sum": 108446.29148500685,
+          "correct": 17218,
+          "nlogits": 1867972608,
+          "logit_sse": 74760741.5005965,
+          "routes": 923808,
+          "route_changed": 85233,
+          "dispatch_bytes": 4880784903,
+          "return_bytes": 4861384704,
+          "messages": 4603584,
+          "nll": 2.853549402299938,
+          "ppl": 17.349252160105255,
+          "accuracy": 0.4530575728870645,
+          "logit_rmse": 0.2000559849293397,
+          "route_change_fraction": 0.09226267795905643,
+          "dispatch_B_per_target": 128428.18921692454,
+          "return_B_per_target": 127917.71139880012,
+          "total_B_per_target": 256345.90061572465
+        },
+        "fp8_ordinary4": {
+          "tokens": 38004,
+          "nll_sum": 109727.25136644085,
+          "correct": 17101,
+          "nlogits": 1867972608,
+          "logit_sse": 483692670.0622006,
+          "routes": 923808,
+          "route_changed": 184328,
+          "dispatch_bytes": 4881823203,
+          "return_bytes": 2725904848,
+          "messages": 4604569,
+          "nll": 2.887255324872141,
+          "ppl": 17.94399152422957,
+          "accuracy": 0.4499789495842543,
+          "logit_rmse": 0.5088613916609457,
+          "route_change_fraction": 0.19953063840105303,
+          "dispatch_B_per_target": 128455.5100252605,
+          "return_B_per_target": 71726.78791706136,
+          "total_B_per_target": 200182.29794232186
+        },
+        "fp8_pred4": {
+          "tokens": 38004,
+          "nll_sum": 108586.23773148324,
+          "correct": 17143,
+          "nlogits": 1867972608,
+          "logit_sse": 251589077.91002956,
+          "routes": 923808,
+          "route_changed": 167051,
+          "dispatch_bytes": 4880811468,
+          "return_bytes": 2725336528,
+          "messages": 4603609,
+          "nll": 2.857231810637913,
+          "ppl": 17.413256964503837,
+          "accuracy": 0.45108409641090413,
+          "logit_rmse": 0.36699541626045923,
+          "route_change_fraction": 0.18082870033600054,
+          "dispatch_B_per_target": 128428.88822229239,
+          "return_B_per_target": 71711.83370171562,
+          "total_B_per_target": 200140.721924008
+        },
+        "fp8_pred_cr4": {
+          "tokens": 38004,
+          "nll_sum": 108699.49813184491,
+          "correct": 17203,
+          "nlogits": 1867972608,
+          "logit_sse": 221940029.80300388,
+          "routes": 923808,
+          "route_changed": 178410,
+          "dispatch_bytes": 4880814132,
+          "return_bytes": 2725338304,
+          "messages": 4603612,
+          "nll": 2.8602120337818366,
+          "ppl": 17.46522976272124,
+          "accuracy": 0.45266287759183244,
+          "logit_rmse": 0.3446930828720235,
+          "route_change_fraction": 0.1931245453600748,
+          "dispatch_B_per_target": 128428.95832017683,
+          "return_B_per_target": 71711.88043363857,
+          "total_B_per_target": 200140.8387538154
+        }
+      },
+      "contrasts": [
+        {
+          "left": "fp8_pred_cr4",
+          "right": "fp8_pred4",
+          "nll_delta": 0.0029802231439237416,
+          "nll_CI95": [
+            -0.0006725186460917096,
+            0.006631276383775427
+          ],
+          "total_B_delta_per_target": 0.11682980738869593,
+          "total_B_delta_CI95": [
+            -27.73305505151788,
+            27.62896900971804
+          ]
+        },
+        {
+          "left": "fp8_pred4",
+          "right": "fp8_ordinary4",
+          "nll_delta": -0.030023514234228048,
+          "nll_CI95": [
+            -0.03453883987100871,
+            -0.02555834391065306
+          ],
+          "total_B_delta_per_target": -41.576018313861695,
+          "total_B_delta_CI95": [
+            -69.51049803614576,
+            -14.179179455680272
+          ]
+        },
+        {
+          "left": "fp8_pred_cr4",
+          "right": "fp8_ordinary4",
+          "nll_delta": -0.0270432910903043,
+          "nll_CI95": [
+            -0.03184017675707651,
+            -0.022339794222162812
+          ],
+          "total_B_delta_per_target": -41.459188506473005,
+          "total_B_delta_CI95": [
+            -69.67841379254811,
+            -13.105575150880515
+          ]
+        },
+        {
+          "left": "fp8_pred4",
+          "right": "fp8_fp8",
+          "nll_delta": 0.0036824083379745835,
+          "nll_CI95": [
+            -0.00012913381192993648,
+            0.007247414884853322
+          ],
+          "total_B_delta_per_target": -56205.17869171666,
+          "total_B_delta_CI95": [
+            -56244.12195987377,
+            -56166.00602820147
+          ]
+        },
+        {
+          "left": "fp8_pred_cr4",
+          "right": "fp8_fp8",
+          "nll_delta": 0.006662631481898325,
+          "nll_CI95": [
+            0.0031933920939090314,
+            0.010109636440020917
+          ],
+          "total_B_delta_per_target": -56205.06186190927,
+          "total_B_delta_CI95": [
+            -56246.20752489877,
+            -56163.968381643135
+          ]
+        }
+      ]
+    }
+  }
+}

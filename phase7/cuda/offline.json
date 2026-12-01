@@ -1,0 +1,267 @@
+{
+  "scope": "Offline compilation, no device launch",
+  "source": {
+    "phase6/nvidia/device_codec.py": "5d0c1158caa504bca59b968b6ad4c6a344e079b03d009b6578e070e6e3abf27d",
+    "phase6/nvidia/fit.cuh": "e4a0dda7c99166357bcaf77dc1855a4ce73b47cdda4f60a5caf718961127253c",
+    "phase6/nvidia/gate.py": "668d2e501cd69cd1832e3db036352969b8e87b7f35c98dbe1858402abc34947b",
+    "phase5/cuda/returns.cu": "d6c05c15bc8c2005b59fddc0006b98eaed011529d93074ecad9fa7c3613c8720",
+    "phase5/cuda_codec.py": "fe51148672eda11c5d4bb9b89084be7ec49c417b4fc400fec2c93e5e53373d07",
+    "phase6/nvidia/fit_boundary.py": "f395fcedadc2512dee8d6ad5b654df6448a6394e3063e74e5bacde8565fe14b3",
+    "phase6/nvidia/fit_boundary.cuh": "f173ccdef9e73b310c03167e44d1b3e29be2e26909cfae8b82db316ebba9a308",
+    "phase6/nvidia/rate_bench.py": "ec904ffd30a9aa826e71da63791608dba5c70ccf4b43f315d9764297ff646f2f",
+    "phase7/cuda/repair.py": "14f7dd844245719b4d25da166e49aeb0d073163e02f914f810ca2139897b2302",
+    "phase7/cuda/reduce4.cuh": "9903d9d431a5736b582bb5023a086a6ec2d5b2f33975019f5eb86788ef8d00cd",
+    "phase7/cuda/TESTS.md": "837ae11299116e34be6f7a440860ee6b0c229e85b1ed1da29531f2f710fbd975",
+    "phase6/nvidia/recurrent_gate.py": "150a87b41ab7db1e45db9d3ca2f87accc033c7e2dca69cdf3b7225ba5daaf637",
+    "phase3/offset.py": "c7a8a4ccb71c8a318220e3f13dbbf916ac6771b58d9c3e8c66ef742710d0864f",
+    "phase3/codec.py": "b82109d9db10d39bf6f3c2f151296551ab1575dea2e7b38c033554fa2d53b4f9"
+  },
+  "llvm": [
+    22,
+    1,
+    0
+  ],
+  "clang": "Apple clang version 17.0.0 (clang-1700.6.3.2)",
+  "modules": [
+    {
+      "sm": "sm_80",
+      "bits": 3,
+      "group": 32,
+      "history": 0,
+      "rot": 0,
+      "source": "b33cc0fb7052a2fea4995a2cfbad5e726ffab39b85bac355c6a141315a602a9a",
+      "ptx": "9460cbe9f121cbb876335b50b8e9c057f9287f17e6dd5dcb009f735f9b202230",
+      "bytes": 24006,
+      "entries": [
+        "encode_returns",
+        "decode_returns",
+        "combine_returns"
+      ]
+    },
+    {
+      "sm": "sm_90",
+      "bits": 3,
+      "group": 32,
+      "history": 0,
+      "rot": 0,
+      "source": "b33cc0fb7052a2fea4995a2cfbad5e726ffab39b85bac355c6a141315a602a9a",
+      "ptx": "159788f10b3d544505962d99f04d57a57e5fbf4f3b8f68cee9fee7ad0744d9bc",
+      "bytes": 24006,
+      "entries": [
+        "encode_returns",
+        "decode_returns",
+        "combine_returns"
+      ]
+    },
+    {
+      "sm": "sm_80",
+      "bits": 3,
+      "group": 32,
+      "history": 1,
+      "rot": 0,
+      "source": "b33cc0fb7052a2fea4995a2cfbad5e726ffab39b85bac355c6a141315a602a9a",
+      "ptx": "ba11201912b5c463bda1a6b4a2722c98d0ce8a37ed091bca882d1799623ed33c",
+      "bytes": 28071,
+      "entries": [
+        "encode_returns",
+        "decode_returns",
+        "combine_returns"
+      ]
+    },
+    {
+      "sm": "sm_90",
+      "bits": 3,
+      "group": 32,
+      "history": 1,
+      "rot": 0,
+      "source": "b33cc0fb7052a2fea4995a2cfbad5e726ffab39b85bac355c6a141315a602a9a",
+      "ptx": "9b5c6aa7f5afd3cb086c8b9c4982a2b432f1edd690e90bfea6de22c931120836",
+      "bytes": 28071,
+      "entries": [
+        "encode_returns",
+        "decode_returns",
+        "combine_returns"
+      ]
+    },
+    {
+      "sm": "sm_80",
+      "bits": 3,
+      "group": 64,
+      "history": 0,
+      "rot": 128,
+      "source": "1020c91c15fc3b2a23d3e77c3a404930ecd0fadd4f2dd54fd8318c72c81f4e1f",
+      "ptx": "f2d32048b7839bfcf4a5466be5c9f15826289d1a5e098044151e65e4fcfaadb6",
+      "bytes": 36078,
+      "entries": [
+        "encode_returns",
+        "decode_returns",
+        "combine_returns"
+      ]
+    },
+    {
+      "sm": "sm_90",
+      "bits": 3,
+      "group": 64,
+      "history": 0,
+      "rot": 128,
+      "source": "1020c91c15fc3b2a23d3e77c3a404930ecd0fadd4f2dd54fd8318c72c81f4e1f",
+      "ptx": "95afb53d138aa244748a946e0451709c89826122a51e4f88ae65592633cbb48c",
+      "bytes": 36078,
+      "entries": [
+        "encode_returns",
+        "decode_returns",
+        "combine_returns"
+      ]
+    },
+    {
+      "sm": "sm_80",
+      "bits": 3,
+      "group": 64,
+      "history": 1,
+      "rot": 128,
+      "source": "1020c91c15fc3b2a23d3e77c3a404930ecd0fadd4f2dd54fd8318c72c81f4e1f",
+      "ptx": "e1a1a9715e05c203bf0aca3625ca6f288224830573d59e6dbe5f8641d97a7558",
+      "bytes": 39773,
+      "entries": [
+        "encode_returns",
+        "decode_returns",
+        "combine_returns"
+      ]
+    },
+    {
+      "sm": "sm_90",
+      "bits": 3,
+      "group": 64,
+      "history": 1,
+      "rot": 128,
+      "source": "1020c91c15fc3b2a23d3e77c3a404930ecd0fadd4f2dd54fd8318c72c81f4e1f",
+      "ptx": "d06299b53cc18d563002c5db36de85f5b32808cc5859b6c042c6b78e1181fc4c",
+      "bytes": 39773,
+      "entries": [
+        "encode_returns",
+        "decode_returns",
+        "combine_returns"
+      ]
+    },
+    {
+      "sm": "sm_80",
+      "bits": 4,
+      "group": 32,
+      "history": 0,
+      "rot": 0,
+      "source": "4773fa3cd95490d889fc690d9d928d6f90ec78434358282100c5a0983bc63bcc",
+      "ptx": "8191f6ac1e029751ae48632355f8809b75cea654b9914bb3f7883626ade8fa5f",
+      "bytes": 23466,
+      "entries": [
+        "encode_returns",
+        "decode_returns",
+        "combine_returns"
+      ]
+    },
+    {
+      "sm": "sm_90",
+      "bits": 4,
+      "group": 32,
+      "history": 0,
+      "rot": 0,
+      "source": "4773fa3cd95490d889fc690d9d928d6f90ec78434358282100c5a0983bc63bcc",
+      "ptx": "df0d953e4bca7b6ae53895ede4b8f1f20da5b768851416f16991f0d7e951a8c7",
+      "bytes": 23466,
+      "entries": [
+        "encode_returns",
+        "decode_returns",
+        "combine_returns"
+      ]
+    },
+    {
+      "sm": "sm_80",
+      "bits": 4,
+      "group": 32,
+      "history": 1,
+      "rot": 0,
+      "source": "4773fa3cd95490d889fc690d9d928d6f90ec78434358282100c5a0983bc63bcc",
+      "ptx": "591858d9ed98076d1305315085b1bcab5ad3e95f6f38c7b74e433e5a17c67630",
+      "bytes": 27533,
+      "entries": [
+        "encode_returns",
+        "decode_returns",
+        "combine_returns"
+      ]
+    },
+    {
+      "sm": "sm_90",
+      "bits": 4,
+      "group": 32,
+      "history": 1,
+      "rot": 0,
+      "source": "4773fa3cd95490d889fc690d9d928d6f90ec78434358282100c5a0983bc63bcc",
+      "ptx": "ef68372c5fbfbbf4ee5b62750c87ee69d5dca197acbcb73956d1f952f638c01a",
+      "bytes": 27533,
+      "entries": [
+        "encode_returns",
+        "decode_returns",
+        "combine_returns"
+      ]
+    },
+    {
+      "sm": "sm_80",
+      "bits": 4,
+      "group": 64,
+      "history": 0,
+      "rot": 0,
+      "source": "a97a03819efc01ab70e9521d5d5e60c36b513a223c6c5d078ae9a85b1c6efbe9",
+      "ptx": "c10e8d5835bfc8e9e8d49e1880552485f8256c65e60e077474830a27365e6360",
+      "bytes": 26719,
+      "entries": [
+        "encode_returns",
+        "decode_returns",
+        "combine_returns"
+      ]
+    },
+    {
+      "sm": "sm_90",
+      "bits": 4,
+      "group": 64,
+      "history": 0,
+      "rot": 0,
+      "source": "a97a03819efc01ab70e9521d5d5e60c36b513a223c6c5d078ae9a85b1c6efbe9",
+      "ptx": "750f0359e2e8986d6bf98a18986bb5b0d85898e3d53edd0fffa816ffd4df964b",
+      "bytes": 26719,
+      "entries": [
+        "encode_returns",
+        "decode_returns",
+        "combine_returns"
+      ]
+    },
+    {
+      "sm": "sm_80",
+      "bits": 4,
+      "group": 64,
+      "history": 1,
+      "rot": 0,
+      "source": "a97a03819efc01ab70e9521d5d5e60c36b513a223c6c5d078ae9a85b1c6efbe9",
+      "ptx": "9d51d3b5e73e426a4fec895a72919ef4f27633d33133e9aafa7e880853c1d877",
+      "bytes": 30559,
+      "entries": [
+        "encode_returns",
+        "decode_returns",
+        "combine_returns"
+      ]
+    },
+    {
+      "sm": "sm_90",
+      "bits": 4,
+      "group": 64,
+      "history": 1,
+      "rot": 0,
+      "source": "a97a03819efc01ab70e9521d5d5e60c36b513a223c6c5d078ae9a85b1c6efbe9",
+      "ptx": "f099f8df9f63c0105d6f7cdcc780f98781c672312eed823502458f4296899a9b",
+      "bytes": 30559,
+      "entries": [
+        "encode_returns",
+        "decode_returns",
+        "combine_returns"
+      ]
+    }
+  ]
+}

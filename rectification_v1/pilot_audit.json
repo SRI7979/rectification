@@ -1,0 +1,65 @@
+{
+  "immutable_files": 50,
+  "trace_runs_verified": 29,
+  "paired_intervals_verified": 12,
+  "window_rows_checked": 464,
+  "weight_hashes_match": true,
+  "native_off_bitwise_equal": true,
+  "reruns": [
+    {
+      "mode": "native",
+      "ranks": 0,
+      "bits": 0,
+      "mean_nll": 2.580395902572707,
+      "rmse": 0.0,
+      "accuracy": 0.48572834645669294,
+      "pilot_scorer_nll": 2.58035758882761,
+      "max_metric_discrepancy": 3.8313745096996144e-05,
+      "all_ids_and_gates_equal": true
+    },
+    {
+      "mode": "off",
+      "ranks": 0,
+      "bits": 0,
+      "mean_nll": 2.580395902572707,
+      "rmse": 0.0,
+      "accuracy": 0.48572834645669294,
+      "pilot_scorer_nll": 2.58035758882761,
+      "max_metric_discrepancy": 3.8313745096996144e-05,
+      "all_ids_and_gates_equal": true
+    },
+    {
+      "mode": "plain",
+      "ranks": 8,
+      "bits": 4,
+      "mean_nll": 2.6025384201821993,
+      "rmse": 0.33614490128677965,
+      "accuracy": 0.48868110236220474,
+      "pilot_scorer_nll": 2.6024997755885124,
+      "max_metric_discrepancy": 3.864459368685402e-05,
+      "all_ids_and_gates_equal": true
+    },
+    {
+      "mode": "ledger",
+      "ranks": 8,
+      "bits": 4,
+      "mean_nll": 2.5851412714630944,
+      "rmse": 0.2687549102206862,
+      "accuracy": 0.4911417322834646,
+      "pilot_scorer_nll": 2.58510272949934,
+      "max_metric_discrepancy": 3.8541963754301634e-05,
+      "all_ids_and_gates_equal": true
+    },
+    {
+      "mode": "ledger",
+      "ranks": 32,
+      "bits": 2,
+      "mean_nll": 3.1408283343752723,
+      "rmse": 1.385798096009576,
+      "accuracy": 0.4094488188976378,
+      "pilot_scorer_nll": 3.140787571668625,
+      "max_metric_discrepancy": 4.0762706647434754e-05,
+      "all_ids_and_gates_equal": true
+    }
+  ]
+}

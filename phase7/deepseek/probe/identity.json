@@ -1,0 +1,21 @@
+{
+  "probe": true,
+  "source": {
+    "phase7/deepseek/replicate.py": "c363193bc8ea9a0c429227607081b5b6dcf89caa11338086800ffea9a691cada",
+    "phase7/deepseek/operator7.py": "32de7c7ed0effb2b05f3f46bd2ca7fd61df851efc26b8e575afa842e649c7cb1",
+    "phase6/deepseek/experiment.py": "7dbbf582d763995f21f18962b9cb216b75e02223c3d8137681654bd2d7af40c5",
+    "phase6/deepseek/manifest.json": "ae2133e954c0fbceb50b9a7bda26f3ddd6e74af83abaea23831b4da47fbc14f2",
+    "phase4/wire4.py": "c3253986c6b77ac1361da4499cd967bbdcda65a892a1d4fdd0842be54ddc9dae",
+    "phase3/codec.py": "b82109d9db10d39bf6f3c2f151296551ab1575dea2e7b38c033554fa2d53b4f9",
+    "phase3/offset.py": "c7a8a4ccb71c8a318220e3f13dbbf916ac6771b58d9c3e8c66ef742710d0864f",
+    "phase6/sideinfo/protocol.py": "9e2dbdd2994affc075923e014bf9edb1e1344ddf34822ac70066d99e554fdc74",
+    "phase7/historical.py": "08c7ce200b01dfdc09f72a42c57068f26182cba09b13aefe87827afd3a8201fe"
+  },
+  "revision": "c85be81dea5f8ef0c4c2056e7b2a714b3584847e",
+  "historical": {
+    "phase6_manifest": "17ee9b429208e353cc4be7e8fc47c38a5955e2b43e3773c712944b41e1f357da",
+    "phase6_files": 664,
+    "historical_before_phase6": 2444,
+    "verified_including_phase6_manifest": 3109
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "base_freeze": "9793de556ef8f88f6c6b60ca7c98e6827e16d7f3d38fd779b3223051602b29d6",
+  "preregistration": "8fc0375c2a1965932eb9f7f164269ed30bf4e8b400daa1d2b86a2332348cd924",
+  "fitted_policy": "1801547b4f5be76439225c31ca53a2eb59f9240d18ccb1d444098779b97adaa6",
+  "published_utc": "2026-11-30T23:46:56.592136+00:00",
+  "calibration_script": "d896b55a559eae55953526e727d5e816f0ed897f62048d34b500f3e513712d63",
+  "models": {
+    "olmoe": {
+      "4": {
+        "enabled": 14,
+        "total": 16
+      },
+      "3": {
+        "enabled": 8,
+        "total": 16
+      }
+    },
+    "granite": {
+      "4": {
+        "enabled": 18,
+        "total": 24
+      },
+      "3": {
+        "enabled": 6,
+        "total": 24
+      }
+    }
+  },
+  "available_checks": [
+    "look00064.json",
+    "look00128.json"
+  ],
+  "wp4_confirmatory_evaluations": 0
+}

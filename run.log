@@ -1,0 +1,18 @@
+Self-tests passed: telescoping, leakage identity, gamma=0 baseline.
+Nonlinear example: reference=2.640381, quantized=2.000000, direct error=-0.462811, outstanding ledger=0.462811
+fixed lattice  GPUs= 8 fanout=4 revisit=95.8% plain RMSE=1.00078 ledger RMSE=0.20370 ratio=4.91x
+fixed lattice  GPUs=32 fanout=4 revisit=83.4% plain RMSE=1.00184 ledger RMSE=0.40976 ratio=2.44x
+fixed lattice  GPUs=32 fanout=8 revisit=91.7% plain RMSE=1.40693 ledger RMSE=0.40738 ratio=3.45x
+8-bit integer  GPUs= 8 fanout=4 revisit=95.8% plain RMSE=0.03687 ledger RMSE=0.00756 ratio=4.87x
+8-bit integer  GPUs=32 fanout=4 revisit=83.4% plain RMSE=0.03676 ledger RMSE=0.01511 ratio=2.43x
+8-bit integer  GPUs=32 fanout=8 revisit=91.7% plain RMSE=0.03698 ledger RMSE=0.01073 ratio=3.45x
+4-bit integer  GPUs= 8 fanout=4 revisit=95.8% plain RMSE=0.67268 ledger RMSE=0.13857 ratio=4.86x
+4-bit integer  GPUs=32 fanout=4 revisit=83.4% plain RMSE=0.66909 ledger RMSE=0.27600 ratio=2.42x
+4-bit integer  GPUs=32 fanout=8 revisit=91.7% plain RMSE=0.67157 ledger RMSE=0.19463 ratio=3.45x
+3-bit integer  GPUs= 8 fanout=4 revisit=95.8% plain RMSE=1.56122 ledger RMSE=0.32834 ratio=4.76x
+3-bit integer  GPUs=32 fanout=4 revisit=83.4% plain RMSE=1.57185 ledger RMSE=0.65671 ratio=2.39x
+3-bit integer  GPUs=32 fanout=8 revisit=91.7% plain RMSE=1.57274 ledger RMSE=0.46614 ratio=3.37x
+2-bit integer  GPUs= 8 fanout=4 revisit=95.8% plain RMSE=4.55648 ledger RMSE=1.20426 ratio=3.78x
+2-bit integer  GPUs=32 fanout=4 revisit=83.4% plain RMSE=4.57436 ledger RMSE=2.37786 ratio=1.92x
+2-bit integer  GPUs=32 fanout=8 revisit=91.7% plain RMSE=4.54856 ledger RMSE=1.71743 ratio=2.65x
+Saved /mnt/data/errorledger_starter/results.csv

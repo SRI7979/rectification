@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "stage": "complete",
+  "verified_historical_metal_manifest": "767983a86bf785cacd1c1ddc408c63c80e3c0dda42433c13677a54b5884c064e",
+  "parsed_kernel_timing_cells": 72,
+  "raw_paired_path_measurements": 1800,
+  "real_trace_returns": 1376,
+  "repeated_token_sender_visits": 732,
+  "measured_full_model_requests": 180,
+  "dev_documents": 12,
+  "source_files": {
+    "phase5/metal/codec.metal": "29d7a4548bd4ef9dacad54f499557ac2bd4316f646286187f761185f4dfcb6b8",
+    "phase6/resident/device.metal": "39289d106332dbd47ddc9f4b50298293851b9936bce692ba70c996f2d8517a24",
+    "phase6/resident/device.py": "f142a574caa24ffad40874408ee67cc3e6363936911118f554e4fb4caf1c8dd1",
+    "live.py": "8f8f6ae7137623f3ee9215b65f5d28e9569ee66770232c61911596d402732c61",
+    "packet_check.py": "828faaa331ad6471ae09a6d51010752030a496a4823b881cc6e3edc47f6d6431",
+    "prior_resident": "5fe100138586fd691de7f66efcbc0754f58f4e0d1bf9ae198c1e90484e41520b"
+  }
+}

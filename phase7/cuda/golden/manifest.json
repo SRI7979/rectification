@@ -1,0 +1,53 @@
+{
+  "scope": "Frozen Apple CPU scalar codec outputs on the inherited disjoint threshold-crossing workload.",
+  "platform": "macOS-26.3-arm64-arm-64bit",
+  "torch": "2.7.1",
+  "source": "3afabf816de3505b36cc4f2892de408495d9de6784caf777de526d64edca99e3",
+  "oracle_sources": {
+    "phase5/dist/dist_runner.py": "d4e2b65f19c73c19733e77255e42e4673bc3313f1ad5c753f3048bd630b83ca0",
+    "phase5/dist/shared.py": "7b354e8d4ac882b7eb7c0c3ab953a270ba677eca37e6e5787749be24dd9c5cd9",
+    "phase4/wire4.py": "c3253986c6b77ac1361da4499cd967bbdcda65a892a1d4fdd0842be54ddc9dae",
+    "phase3/codec.py": "b82109d9db10d39bf6f3c2f151296551ab1575dea2e7b38c033554fa2d53b4f9",
+    "phase3/offset.py": "c7a8a4ccb71c8a318220e3f13dbbf916ac6771b58d9c3e8c66ef742710d0864f",
+    "phase6/nvidia/recurrent_gate.py": "150a87b41ab7db1e45db9d3ca2f87accc033c7e2dca69cdf3b7225ba5daaf637",
+    "phase6/nvidia/rate_bench.py": "ec904ffd30a9aa826e71da63791608dba5c70ccf4b43f315d9764297ff646f2f"
+  },
+  "cases": {
+    "olmoe": {
+      "arm": "shared32_p3_stateless",
+      "width": 2048,
+      "metadata": {
+        "layers": [
+          2,
+          3
+        ],
+        "tested_pairs": 41,
+        "capture": "922bbc7c25be8defb317a0c80b57c843c5e66afe0aa7858b72fde251ae98fbac",
+        "weights": [
+          "b9570065caca5d2f41cb3c476fc37e5d8b90962d5187560ff3c8500ae91acb26",
+          "68b006076aaeb77173055cc196336f3f7518df023fb9131184c46e97298f9e2e"
+        ]
+      },
+      "tensors": 24,
+      "file_sha256": "73ff5a6a3902916253b76a16daeaeb10501cb78e601e3c87d87892fbcb18cf00"
+    },
+    "granite": {
+      "arm": "shared32_fit4_single",
+      "width": 1024,
+      "metadata": {
+        "layers": [
+          2,
+          3
+        ],
+        "tested_pairs": 35,
+        "capture": "e91cee00be24b37b95623c2d703fba66492dd283463a34cd0ca88d3bf43a064f",
+        "weights": [
+          "af08b97d2f1e67d29c82b3668a58bb3b96726c195745256d8e64a0475887333f",
+          "f5812f24850eaff017de58c5a1cb5826d1ff3df79382ae25933ce6ac906be72c"
+        ]
+      },
+      "tensors": 26,
+      "file_sha256": "d77e9770f3f62095d9645336cebaa86073716e1c4a190e8c4e63f46c80a26906"
+    }
+  }
+}

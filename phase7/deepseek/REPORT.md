@@ -1,0 +1,26 @@
+# WP2 · DeepSeek-V2-Lite replication runbook
+
+**[F] Prepared and locally operator-tested. Pretrained third-architecture evidence requires a successful two-model WP1 gate and an authorized GPU session.** The four original BF16 shards contain 29.26 GiB of tensor data. The pinned model has width 2,048, 27 transformer layers, one dense first layer, 64 routed experts, top-six routing, and two shared experts. The adapter preserves the native shared branch and rotary/attention implementation. The router processes each arm’s evolving hidden state. [Publisher configuration](https://huggingface.co/deepseek-ai/DeepSeek-V2-Lite/blob/c85be81dea5f8ef0c4c2056e7b2a714b3584847e/config.json) · [Publisher weights and source hashes](../../phase6/deepseek/manifest.json)
+
+[F] The eight virtual owners partition routed experts contiguously. Each remote expert receives the reconstructed FP8 dispatch before its forward. A local expert sees the full BF16 input. For each active remote pair the dispatch contains 2,096 fixed bytes, one expert-ID byte and four bytes per gate. Joint FP8 returns 2,096 bytes per message. The fitted group-64 returns occupy 1,168 or 912 bytes at four or three bits respectively. Sender- and owner-side prediction use separately decoded or locally reconstructed activations and local copies of the calibrated bases. Per-forward q8 history uses token/sender keys. The 48 historical fit articles are excluded from the independent replication titles. [Operator](operator7.py) · [Calibration and strict native parity](replicate.py) · [Frozen endpoints](../design/PROTOCOL.md)
+
+[E] Two 16-token random sequences ran through the pinned publisher class with reduced widths, one dense and two routed layers. All nine packet paths executed. Uncompressed instrumentation matched native logits and routes exactly on both sequences. Maximum endpoint mismatch was zero. A second verifier checks every saved trial, physical packet count, calibration digest and source digest. Every scored article binds the actual fitted-weights manifest, and the scorer verifies all 3,109 historical repository files. This probe measures operator behavior. Its random weights and 30 next-token targets provide no evidence about pretrained loss or GPU runtime. [Raw records](probe/complete.json) · [Independent check](check_probe.py)
+
+## One command on an existing GPU allocation
+
+[F] Acquire approval separately. Select a single BF16-capable accelerator with 48–80 GB device memory, at least 48 GiB of usable host RAM and 40 GiB of available local disk. Transfer the sealed repository including the local WP1 batches and all look records. Use Python 3.11+ with a CUDA build of PyTorch compatible with the driver, Transformers 4.48.1, NumPy, tokenizers, accelerate, safetensors, huggingface_hub, packaging and mpmath. An internet connection is required only to fetch missing publisher files. The launcher rejects a missing or unsuccessful local gate before downloading weights. An existing local checkpoint directory can be passed with `--checkpoint`. [Launcher](run.py) · [Source validation](selection.py)
+
+```sh
+PYTHONDONTWRITEBYTECODE=1 python -B phase7/deepseek/run.py --session-dir /fast/rectification-wp2 --max-minutes 180
+```
+
+[F] Replace 180 with the actual available minutes within the approved rental budget, allowing time to stop the node. The operator controls allocation and shutdown. It validates the pretrained files, calibrates only when the selected method needs a predictor and runs every planned article. Use the same output directory to resume complete atomic records. After three new articles, the launcher’s child estimates whether the remaining panel can fit. A failed projection, parity check, deadline, or incomplete panel leaves the replication unqualified. Read `pretrained/time_screen.json` if present, copy the session directory including all receipts and release the allocation with the provider. Hardware, sampling variances and session wall time for this model have not been measured locally. For a three-hour session, the full-run average must be at most 4.58 seconds per article at four bits or 1.82 seconds at three bits, including setup. The corresponding eight-hour limits are 12.20 and 4.86 seconds. Download and calibration consume part of that allowance. An externally enforced rental cutoff provides the spending limit. [Timed scorer](replicate.py)
+
+[F] The selected rate fixes 2,360 or 5,928 untouched titles. The candidate must satisfy the original paired NLL and byte limits against joint FP8 and same-rate ordinary, plus both comparisons with four-bit ordinary for a three-bit winner. The command writes `pretrained/inference.json` only after a complete per-article digest audit and all one-sided t and bootstrap calculations. Its file records which individual bounds passed. GPU execution here would measure single-device model quality and logical wire budgets. Physical EP timing is a separate experiment. [Confirmation analysis](selection.py)
+
+## Free operator reproduction
+
+```sh
+PYTHONDONTWRITEBYTECODE=1 python -B phase7/deepseek/run.py --probe --session-dir /tmp/rectification-wp2-probe --max-minutes 10 --cpu-threads 1
+PYTHONDONTWRITEBYTECODE=1 python -B phase7/deepseek/check_probe.py
+```

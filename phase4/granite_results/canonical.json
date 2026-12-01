@@ -1,0 +1,26 @@
+{
+  "model": "d91cbed802d85eb1b32374623331f6ab2b37403a",
+  "loader": "AutoModelForCausalLM.from_pretrained",
+  "dtype": "torch.bfloat16",
+  "rotary_inv_freq_dtype": "torch.float32",
+  "samples": [
+    {
+      "tokens": 14,
+      "logit_sha256": "7dfe6c6b6e16bba9786b233ac94c183b243d93208aa5e81b34f0909e46e0a95a",
+      "route_gate_router_sha256": [
+        "972f7a19695a10181163dfeae40ef0a3fa66073f20dd29f864c4db692bb73fa3",
+        "3dbdc2278904e4e1c1329acd1162dd6faeab6bc5d04d3ceb628548548981fe8b",
+        "65c8a0fedbe422af27329cc18dfa6c0ae5cc0195919846cebdc389e66e1d6ff7"
+      ]
+    },
+    {
+      "tokens": 25,
+      "logit_sha256": "bf0de0432b175d2859062128a9d0ae3d9451635e632a236c1ddb185a3ba4d65d",
+      "route_gate_router_sha256": [
+        "bb9c153f1a211cbc260a497c683930ba6f19a4c5280e27385cf80c50357b9fd8",
+        "e7c5c853380a6e1fd66217529c5fdd884762348590a1bacb4c4fe9738c14a470",
+        "757d147a1850543d0ca344192826fb1d4722ecc020216d5d5af4db2a87a86a5b"
+      ]
+    }
+  ]
+}

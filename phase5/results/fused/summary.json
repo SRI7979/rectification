@@ -1,0 +1,8 @@
+{
+  "full_layer_remote_returns": 4694,
+  "full_layer_packet_bytes": 2572640,
+  "full_layer_revisits": 4358,
+  "max_cpu_predictor_relative_rms": 6.598175426658273e-07,
+  "timed_shapes": 28,
+  "second_burst_shapes": 12
+}

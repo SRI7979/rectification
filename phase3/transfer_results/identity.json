@@ -1,0 +1,1 @@
+{"input_ids":[7989,273,253,17372,4410,44363,273,253],"layers":16,"interleaved_logits_and_routes_equal_model":["native_0_32_bf16_0_f16_rms_0.0_none_8_block_False","rect_2_32_affine_0_f16_rms_0.75_bf16_8_block_False"],"bitwise_equal":["logits","top8_expert_ids","top8_gate_weights"],"logits_sha256":"30c7c410d1af03699b867ed9d8b03025eb8ce40ef7f33ed4b2785bbc39dfba03"}

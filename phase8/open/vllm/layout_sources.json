@@ -1,0 +1,33 @@
+{
+  "scope": "static pinned layout contract",
+  "sources": {
+    "vllm/model_executor/layers/fused_moe/prepare_finalize/naive_dp_ep.py": {
+      "url": "https://raw.githubusercontent.com/vllm-project/vllm/ee0da84ab9e04ac7610e28580af62c365e898389/vllm/model_executor/layers/fused_moe/prepare_finalize/naive_dp_ep.py",
+      "sha256": "db015e5b18750bbbf5b2bbaceca877dd6f3f3e74c2a94e8dc185f7413b387f91"
+    },
+    "vllm/distributed/device_communicators/all2all.py": {
+      "url": "https://raw.githubusercontent.com/vllm-project/vllm/ee0da84ab9e04ac7610e28580af62c365e898389/vllm/distributed/device_communicators/all2all.py",
+      "sha256": "121ad61f98d7d3e0d57578eb9a0a177a1edba564d05be9eeb2f4729d8b5b17b6"
+    },
+    "vllm/model_executor/layers/fused_moe/routed_experts.py": {
+      "url": "https://raw.githubusercontent.com/vllm-project/vllm/ee0da84ab9e04ac7610e28580af62c365e898389/vllm/model_executor/layers/fused_moe/routed_experts.py",
+      "sha256": "957e62a0acbe665f5a15641161f2854d982ebdbffb74456b405105533ed8ed05"
+    },
+    "vllm/model_executor/layers/fused_moe/modular_kernel.py": {
+      "url": "https://raw.githubusercontent.com/vllm-project/vllm/ee0da84ab9e04ac7610e28580af62c365e898389/vllm/model_executor/layers/fused_moe/modular_kernel.py",
+      "sha256": "78f3320364425f62b1c855a6b46bc5827847bd5f21470aea53f298e53825ef31"
+    },
+    "vllm/v1/worker/gpu_worker.py": {
+      "url": "https://raw.githubusercontent.com/vllm-project/vllm/ee0da84ab9e04ac7610e28580af62c365e898389/vllm/v1/worker/gpu_worker.py",
+      "sha256": "271c3e2eaab7f1ca36fcd7c8e1620db9db4705f46ba5b3257dd6a3937f56b7df"
+    },
+    "vllm/model_executor/layers/fused_moe/topk_weight_and_reduce.py": {
+      "url": "https://raw.githubusercontent.com/vllm-project/vllm/ee0da84ab9e04ac7610e28580af62c365e898389/vllm/model_executor/layers/fused_moe/topk_weight_and_reduce.py",
+      "sha256": "6a269547fc2bddb5e1784676f78d63a1b3e796699a2c9bfe2c8e446e95fd3425"
+    },
+    "vllm/engine/arg_utils.py": {
+      "url": "https://raw.githubusercontent.com/vllm-project/vllm/ee0da84ab9e04ac7610e28580af62c365e898389/vllm/engine/arg_utils.py",
+      "sha256": "f1a32e2207e9ed2f0d954e3e6457effca17ca907cb0cf17bba2ca8bde855a719"
+    }
+  }
+}

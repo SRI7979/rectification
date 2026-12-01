@@ -1,0 +1,182 @@
+[
+  {
+    "model": "olmoe",
+    "arm": "grouped_bf16",
+    "own_reference_matching_tokens": 12,
+    "own_reference_common_prefix": [
+      6,
+      6
+    ],
+    "own_reference_exact_prompts": 2,
+    "native_matching_tokens": 12,
+    "native_common_prefix": [
+      6,
+      6
+    ]
+  },
+  {
+    "model": "olmoe",
+    "arm": "rotated2",
+    "own_reference_matching_tokens": 0,
+    "own_reference_common_prefix": [
+      0,
+      0
+    ],
+    "own_reference_exact_prompts": 0,
+    "native_matching_tokens": 1,
+    "native_common_prefix": [
+      1,
+      0
+    ]
+  },
+  {
+    "model": "olmoe",
+    "arm": "rotated_dual",
+    "own_reference_matching_tokens": 6,
+    "own_reference_common_prefix": [
+      0,
+      6
+    ],
+    "own_reference_exact_prompts": 1,
+    "native_matching_tokens": 0,
+    "native_common_prefix": [
+      0,
+      0
+    ]
+  },
+  {
+    "model": "olmoe",
+    "arm": "shared32_plain",
+    "own_reference_matching_tokens": 1,
+    "own_reference_common_prefix": [
+      1,
+      0
+    ],
+    "own_reference_exact_prompts": 0,
+    "native_matching_tokens": 6,
+    "native_common_prefix": [
+      6,
+      0
+    ]
+  },
+  {
+    "model": "olmoe",
+    "arm": "shared32_single",
+    "own_reference_matching_tokens": 1,
+    "own_reference_common_prefix": [
+      0,
+      0
+    ],
+    "own_reference_exact_prompts": 0,
+    "native_matching_tokens": 1,
+    "native_common_prefix": [
+      1,
+      0
+    ]
+  },
+  {
+    "model": "olmoe",
+    "arm": "wide3_cr",
+    "own_reference_matching_tokens": 0,
+    "own_reference_common_prefix": [
+      0,
+      0
+    ],
+    "own_reference_exact_prompts": 0,
+    "native_matching_tokens": 1,
+    "native_common_prefix": [
+      1,
+      0
+    ]
+  },
+  {
+    "model": "granite",
+    "arm": "grouped_bf16",
+    "own_reference_matching_tokens": 12,
+    "own_reference_common_prefix": [
+      6,
+      6
+    ],
+    "own_reference_exact_prompts": 2,
+    "native_matching_tokens": 12,
+    "native_common_prefix": [
+      6,
+      6
+    ]
+  },
+  {
+    "model": "granite",
+    "arm": "rotated2",
+    "own_reference_matching_tokens": 0,
+    "own_reference_common_prefix": [
+      0,
+      0
+    ],
+    "own_reference_exact_prompts": 0,
+    "native_matching_tokens": 0,
+    "native_common_prefix": [
+      0,
+      0
+    ]
+  },
+  {
+    "model": "granite",
+    "arm": "rotated_dual",
+    "own_reference_matching_tokens": 2,
+    "own_reference_common_prefix": [
+      0,
+      2
+    ],
+    "own_reference_exact_prompts": 0,
+    "native_matching_tokens": 8,
+    "native_common_prefix": [
+      6,
+      2
+    ]
+  },
+  {
+    "model": "granite",
+    "arm": "shared32_plain",
+    "own_reference_matching_tokens": 11,
+    "own_reference_common_prefix": [
+      6,
+      2
+    ],
+    "own_reference_exact_prompts": 1,
+    "native_matching_tokens": 11,
+    "native_common_prefix": [
+      6,
+      2
+    ]
+  },
+  {
+    "model": "granite",
+    "arm": "shared32_single",
+    "own_reference_matching_tokens": 3,
+    "own_reference_common_prefix": [
+      0,
+      3
+    ],
+    "own_reference_exact_prompts": 0,
+    "native_matching_tokens": 3,
+    "native_common_prefix": [
+      0,
+      3
+    ]
+  },
+  {
+    "model": "granite",
+    "arm": "wide3_cr",
+    "own_reference_matching_tokens": 6,
+    "own_reference_common_prefix": [
+      6,
+      0
+    ],
+    "own_reference_exact_prompts": 1,
+    "native_matching_tokens": 8,
+    "native_common_prefix": [
+      6,
+      2
+    ]
+  }
+]

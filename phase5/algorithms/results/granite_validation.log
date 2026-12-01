@@ -1,0 +1,12 @@
+batch00 native-0-32-bf16-0-f16-rms-0.0-none-8-0.0-0-0-none 2.94974
+batch00 plain-2-32-offset-0-f16-rms-0.0-none-8-0.0-0-0-none 3.29552
+batch00 plain-2-16-lloyd--32-f16-ls-0.0-none-8-0.0-0-0-none 3.17796
+batch00 echo-2-16-lloyd--32-f16-ls-0.75-q8-8-0.0-0-0-none 3.13961
+batch00 plain-2-32-offset-0-f16-rms-0.0-none-8-0.0-0-0-shared32-on 3.17438
+batch00 single-2-32-offset-0-f16-rms-0.75-q8-8-0.3-0-0-shared32-on 3.12157
+batch00 plain-2-32-offset-0-f16-rms-0.0-none-8-0.0-0-0-mean-on 5.20476
+batch00 plain-2-32-offset-0-f16-rms-0.0-none-8-0.0-0-0-mean-energy 3.19927
+batch00 plain-2-32-offset-0-f16-rms-0.0-none-8-0.0-0-0-mean-static 3.26056
+batch00 plain-2-32-offset-0-f16-rms-0.0-none-8-0.0-0-0-mean-random 3.99094
+batch00 single-2-32-offset-0-f16-rms-0.75-q8-8-0.3-0-0-shared32-energy 3.1413
+batch00 plain-2-32-offset-0-f16-rms-0.0-none-8-0.0-0-0-int8-on 3.188

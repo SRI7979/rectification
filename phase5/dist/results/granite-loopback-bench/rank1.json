@@ -1,0 +1,1941 @@
+{
+  "settings": {
+    "software": {
+      "protocol": {
+        "phase5/dist/dist_runner.py": "d4e2b65f19c73c19733e77255e42e4673bc3313f1ad5c753f3048bd630b83ca0",
+        "phase5/dist/shared.py": "7b354e8d4ac882b7eb7c0c3ab953a270ba677eca37e6e5787749be24dd9c5cd9",
+        "phase5/dist/verify.py": "e02d9f0cd37ab7bbaf0ececcc5115cf04082252a11f753755cc5e2579088569c",
+        "phase3/codec.py": "b82109d9db10d39bf6f3c2f151296551ab1575dea2e7b38c033554fa2d53b4f9",
+        "phase3/offset.py": "c7a8a4ccb71c8a318220e3f13dbbf916ac6771b58d9c3e8c66ef742710d0864f",
+        "phase3/results/calibrated.json": "7c9d2a998618c1d5b1c467164cffb579f6ca0484a90df4f3b8d2ee7a724239a8",
+        "phase4/wire4.py": "c3253986c6b77ac1361da4499cd967bbdcda65a892a1d4fdd0842be54ddc9dae"
+      },
+      "inference": "92b93a068d6a4b26c57edd2b83a1c84c13ec4dfee6d4370a649da7bd082176e2"
+    },
+    "ep_gate": "70732e277ba9ae3aa000df02a442b677334606ad9ac977bfc8f71d647472b46a",
+    "torch": "2.7.1",
+    "backend": "gloo",
+    "world": 2,
+    "model": "granite",
+    "checkpoint_index_sha256": "4175df20c70ccd95367fb57390012d21ebc8d90d3cadc09d78ad8943698984cc",
+    "checkpoint_config_sha256": "d281b6413c613a618863dc613f50a17fc4460a2a9882cf9c8e77c8329280c062",
+    "documents_sha256": "b2631b1759b3844294510bac761b95a4157d8d94e1124c99f92e05270dceab6d",
+    "local_ids": [
+      "wt-train-49-2569"
+    ],
+    "prompt": 8,
+    "generate": 2,
+    "batch": 1
+  },
+  "passed": true,
+  "quality": {},
+  "measurement": {
+    "grouped_bf16": {
+      "warmup": [
+        {
+          "slowest_rank_ms": 10496.838791994378,
+          "prefill_ms": 8452.51112501137,
+          "decode_step_ms": [
+            2044.2868331447244
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 10.717627359554172,
+            "decode_predict_add_combine": 8.909124648198485,
+            "dispatch_all_to_all": 10.241583688184619,
+            "dispatch_pack": 6.620460189878941,
+            "dispatch_unpack": 19.994046771898866,
+            "encode_pack_update": 4.73933550529182,
+            "native_rank_owned_expert_mlp_and_gate": 8267.836162820458,
+            "return_all_to_all": 711.8593347258866,
+            "return_associate": 5.848044063895941,
+            "route_group": 7.692373124882579
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 445824,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 0,
+          "peak_torch_bytes_max_rank": null
+        },
+        {
+          "slowest_rank_ms": 3278.555667027831,
+          "prefill_ms": 2900.303291156888,
+          "decode_step_ms": [
+            378.210874972865
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 6.8898797035217285,
+            "decode_predict_add_combine": 4.933377029374242,
+            "dispatch_all_to_all": 5.026795668527484,
+            "dispatch_pack": 3.443705150857568,
+            "dispatch_unpack": 3.2938383519649506,
+            "encode_pack_update": 2.9498336371034384,
+            "native_rank_owned_expert_mlp_and_gate": 2698.9561228547245,
+            "return_all_to_all": 504.10699960775673,
+            "return_associate": 3.0346643179655075,
+            "route_group": 3.6777069326490164
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 445824,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 0,
+          "peak_torch_bytes_max_rank": null
+        },
+        {
+          "slowest_rank_ms": 354.0539999958128,
+          "prefill_ms": 291.3762910757214,
+          "decode_step_ms": [
+            62.67133285291493
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 5.28766680508852,
+            "decode_predict_add_combine": 3.9675382431596518,
+            "dispatch_all_to_all": 4.706291481852531,
+            "dispatch_pack": 3.049327991902828,
+            "dispatch_unpack": 2.998499432578683,
+            "encode_pack_update": 1.7777085304260254,
+            "native_rank_owned_expert_mlp_and_gate": 222.40303759463131,
+            "return_all_to_all": 40.38662672974169,
+            "return_associate": 2.3036685306578875,
+            "route_group": 2.756203757598996
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 445824,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 0,
+          "peak_torch_bytes_max_rank": null
+        }
+      ],
+      "samples": [
+        {
+          "slowest_rank_ms": 427.8310830704868,
+          "prefill_ms": 342.0535840559751,
+          "decode_step_ms": [
+            85.80120815895498
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 6.64621009491384,
+            "decode_predict_add_combine": 5.404372001066804,
+            "dispatch_all_to_all": 5.499246530234814,
+            "dispatch_pack": 4.217339446768165,
+            "dispatch_unpack": 4.017709521576762,
+            "encode_pack_update": 2.2188357543200254,
+            "native_rank_owned_expert_mlp_and_gate": 259.00337658822536,
+            "return_all_to_all": 46.00316262803972,
+            "return_associate": 3.204499604180455,
+            "route_group": 3.5962441470474005
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 445824,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 0,
+          "peak_torch_bytes_max_rank": null
+        },
+        {
+          "slowest_rank_ms": 678.7423749919981,
+          "prefill_ms": 572.6432502269745,
+          "decode_step_ms": [
+            106.09462484717369
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 11.048580054193735,
+            "decode_predict_add_combine": 8.420083904638886,
+            "dispatch_all_to_all": 7.262205239385366,
+            "dispatch_pack": 6.280333269387484,
+            "dispatch_unpack": 6.449752254411578,
+            "encode_pack_update": 3.635335946455598,
+            "native_rank_owned_expert_mlp_and_gate": 417.2261233907193,
+            "return_all_to_all": 89.45416612550616,
+            "return_associate": 5.758954444900155,
+            "route_group": 6.510165985673666
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 445824,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 0,
+          "peak_torch_bytes_max_rank": null
+        },
+        {
+          "slowest_rank_ms": 639.3451250623912,
+          "prefill_ms": 522.9445421136916,
+          "decode_step_ms": [
+            116.38816585764289
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 8.443036815151572,
+            "decode_predict_add_combine": 7.853999733924866,
+            "dispatch_all_to_all": 6.743124453350902,
+            "dispatch_pack": 6.039041560143232,
+            "dispatch_unpack": 5.761956796050072,
+            "encode_pack_update": 2.9926684219390154,
+            "native_rank_owned_expert_mlp_and_gate": 389.87045525573194,
+            "return_all_to_all": 66.79366528987885,
+            "return_associate": 4.401876358315349,
+            "route_group": 5.175871541723609
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 445824,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 0,
+          "peak_torch_bytes_max_rank": null
+        },
+        {
+          "slowest_rank_ms": 643.1282090488821,
+          "prefill_ms": 538.2450418546796,
+          "decode_step_ms": [
+            105.01641617156565
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 8.025830844417214,
+            "decode_predict_add_combine": 7.135747699066997,
+            "dispatch_all_to_all": 6.730500841513276,
+            "dispatch_pack": 5.562502890825272,
+            "dispatch_unpack": 6.040339590981603,
+            "encode_pack_update": 2.7328405994921923,
+            "native_rank_owned_expert_mlp_and_gate": 398.4441226348281,
+            "return_all_to_all": 68.14591749571264,
+            "return_associate": 4.128710133954883,
+            "route_group": 4.806084558367729
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 445824,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 0,
+          "peak_torch_bytes_max_rank": null
+        },
+        {
+          "slowest_rank_ms": 633.9434168767184,
+          "prefill_ms": 530.497542116791,
+          "decode_step_ms": [
+            103.91112510114908
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 8.19566915743053,
+            "decode_predict_add_combine": 6.968917325139046,
+            "dispatch_all_to_all": 6.944873137399554,
+            "dispatch_pack": 5.600167438387871,
+            "dispatch_unpack": 5.896915448829532,
+            "encode_pack_update": 2.8017915319651365,
+            "native_rank_owned_expert_mlp_and_gate": 386.0136684961617,
+            "return_all_to_all": 64.48078993707895,
+            "return_associate": 4.034452373161912,
+            "route_group": 4.971041809767485
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 445824,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 0,
+          "peak_torch_bytes_max_rank": null
+        },
+        {
+          "slowest_rank_ms": 649.7457080986351,
+          "prefill_ms": 515.2376249898225,
+          "decode_step_ms": [
+            134.49858408421278
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 11.440455913543701,
+            "decode_predict_add_combine": 8.517082082107663,
+            "dispatch_all_to_all": 7.416081381961703,
+            "dispatch_pack": 5.71683282032609,
+            "dispatch_unpack": 6.500578252598643,
+            "encode_pack_update": 3.5019556526094675,
+            "native_rank_owned_expert_mlp_and_gate": 394.90437926724553,
+            "return_all_to_all": 67.75816343724728,
+            "return_associate": 4.957251949235797,
+            "route_group": 5.469419062137604
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 445824,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 0,
+          "peak_torch_bytes_max_rank": null
+        },
+        {
+          "slowest_rank_ms": 683.5645420942456,
+          "prefill_ms": 565.3365410398692,
+          "decode_step_ms": [
+            118.2230410631746
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 9.84487822279334,
+            "decode_predict_add_combine": 8.41462635435164,
+            "dispatch_all_to_all": 6.94328872486949,
+            "dispatch_pack": 6.651376374065876,
+            "dispatch_unpack": 6.63304328918457,
+            "encode_pack_update": 3.6102912854403257,
+            "native_rank_owned_expert_mlp_and_gate": 414.9594628252089,
+            "return_all_to_all": 70.62125112861395,
+            "return_associate": 5.203500157222152,
+            "route_group": 6.396287586539984
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 445824,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 0,
+          "peak_torch_bytes_max_rank": null
+        },
+        {
+          "slowest_rank_ms": 769.3290419410914,
+          "prefill_ms": 596.2627499829978,
+          "decode_step_ms": [
+            173.04787482134998
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 13.900380115956068,
+            "decode_predict_add_combine": 11.62170642055571,
+            "dispatch_all_to_all": 9.404632961377501,
+            "dispatch_pack": 8.100498700514436,
+            "dispatch_unpack": 8.50695907138288,
+            "encode_pack_update": 5.1367084961384535,
+            "native_rank_owned_expert_mlp_and_gate": 453.659086022526,
+            "return_all_to_all": 79.59816325455904,
+            "return_associate": 7.689667167142034,
+            "route_group": 8.719996316358447
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 445824,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 0,
+          "peak_torch_bytes_max_rank": null
+        },
+        {
+          "slowest_rank_ms": 735.3554998990148,
+          "prefill_ms": 573.208250105381,
+          "decode_step_ms": [
+            162.129458039999
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 13.846872840076685,
+            "decode_predict_add_combine": 10.732830036431551,
+            "dispatch_all_to_all": 9.18462174013257,
+            "dispatch_pack": 7.704541087150574,
+            "dispatch_unpack": 8.550999918952584,
+            "encode_pack_update": 4.827127326279879,
+            "native_rank_owned_expert_mlp_and_gate": 425.0423356425017,
+            "return_all_to_all": 76.506337383762,
+            "return_associate": 6.863828748464584,
+            "route_group": 8.160879369825125
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 445824,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 0,
+          "peak_torch_bytes_max_rank": null
+        },
+        {
+          "slowest_rank_ms": 675.208792090416,
+          "prefill_ms": 564.6535838022828,
+          "decode_step_ms": [
+            110.78337486833334
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 9.987042983993888,
+            "decode_predict_add_combine": 8.193832822144032,
+            "dispatch_all_to_all": 6.9754584692418575,
+            "dispatch_pack": 6.086496170610189,
+            "dispatch_unpack": 6.339333718642592,
+            "encode_pack_update": 3.3798380754888058,
+            "native_rank_owned_expert_mlp_and_gate": 415.74416938237846,
+            "return_all_to_all": 70.40670863352716,
+            "return_associate": 4.660876002162695,
+            "route_group": 5.902791395783424
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 445824,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 0,
+          "peak_torch_bytes_max_rank": null
+        },
+        {
+          "slowest_rank_ms": 671.220958000049,
+          "prefill_ms": 547.7793330792338,
+          "decode_step_ms": [
+            123.50608292035758
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 9.599913144484162,
+            "decode_predict_add_combine": 8.033329620957375,
+            "dispatch_all_to_all": 7.065873127430677,
+            "dispatch_pack": 6.510546430945396,
+            "dispatch_unpack": 6.560586858540773,
+            "encode_pack_update": 3.724249778315425,
+            "native_rank_owned_expert_mlp_and_gate": 411.02820402011275,
+            "return_all_to_all": 69.48783667758107,
+            "return_associate": 5.168957402929664,
+            "route_group": 6.024372531101108
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 445824,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 0,
+          "peak_torch_bytes_max_rank": null
+        },
+        {
+          "slowest_rank_ms": 634.1220829635859,
+          "prefill_ms": 530.7846248615533,
+          "decode_step_ms": [
+            103.55095798149705
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 8.721543475985527,
+            "decode_predict_add_combine": 7.61620863340795,
+            "dispatch_all_to_all": 6.599328946322203,
+            "dispatch_pack": 5.778372520580888,
+            "dispatch_unpack": 6.186080863699317,
+            "encode_pack_update": 3.089253790676594,
+            "native_rank_owned_expert_mlp_and_gate": 392.6963731646538,
+            "return_all_to_all": 67.27970694191754,
+            "return_associate": 4.614122677594423,
+            "route_group": 5.5663734674453735
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 445824,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 0,
+          "peak_torch_bytes_max_rank": null
+        }
+      ],
+      "ttft_ms_p50": 543.0121874669567,
+      "ttft_ms_p95": 583.5827750503086,
+      "itl_ms_p50": 113.58577036298811,
+      "itl_ms_p95": 167.04274559160694,
+      "request_ms_p50": 660.483333049342,
+      "request_ms_p95": 750.6435938179493,
+      "prefill_tokens_s": 29.46526867957937,
+      "decode_tokens_s": 17.607839376433894,
+      "generated_tokens_s_end_to_end": 6.05617098849817
+    },
+    "fitted2": {
+      "warmup": [
+        {
+          "slowest_rank_ms": 1006.9987080059946,
+          "prefill_ms": 789.3719580024481,
+          "decode_step_ms": [
+            219.7697500232607
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 16.323958756402135,
+            "decode_predict_add_combine": 15.78770694322884,
+            "dispatch_all_to_all": 8.738878881558776,
+            "dispatch_pack": 8.122256491333246,
+            "dispatch_unpack": 7.938497234135866,
+            "encode_pack_update": 19.354703836143017,
+            "native_rank_owned_expert_mlp_and_gate": 651.2732075061649,
+            "return_all_to_all": 202.4767491966486,
+            "return_associate": 7.701495895162225,
+            "route_group": 8.149497909471393
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 86400,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 0,
+          "peak_torch_bytes_max_rank": null
+        },
+        {
+          "slowest_rank_ms": 649.1249168757349,
+          "prefill_ms": 538.3559169713408,
+          "decode_step_ms": [
+            110.7591250911355
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 11.623376281931996,
+            "decode_predict_add_combine": 11.004499858245254,
+            "dispatch_all_to_all": 7.072415202856064,
+            "dispatch_pack": 6.105917738750577,
+            "dispatch_unpack": 6.437165662646294,
+            "encode_pack_update": 11.445165844634175,
+            "native_rank_owned_expert_mlp_and_gate": 382.2528363671154,
+            "return_all_to_all": 63.16279456950724,
+            "return_associate": 4.8355404287576675,
+            "route_group": 5.925663746893406
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 86400,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 0,
+          "peak_torch_bytes_max_rank": null
+        },
+        {
+          "slowest_rank_ms": 1064.9583330377936,
+          "prefill_ms": 593.6980000697076,
+          "decode_step_ms": [
+            471.62033384665847
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 11.163744376972318,
+            "decode_predict_add_combine": 12.397579848766327,
+            "dispatch_all_to_all": 8.315207669511437,
+            "dispatch_pack": 6.519289221614599,
+            "dispatch_unpack": 7.171292323619127,
+            "encode_pack_update": 14.350375160574913,
+            "native_rank_owned_expert_mlp_and_gate": 686.4110410679132,
+            "return_all_to_all": 85.86608711630106,
+            "return_associate": 5.680124508216977,
+            "route_group": 6.783124525099993
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 86400,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 0,
+          "peak_torch_bytes_max_rank": null
+        }
+      ],
+      "samples": [
+        {
+          "slowest_rank_ms": 817.3697500023991,
+          "prefill_ms": 668.7907499726862,
+          "decode_step_ms": [
+            148.57020904310048
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 8.719628443941474,
+            "decode_predict_add_combine": 9.863913292065263,
+            "dispatch_all_to_all": 6.021291017532349,
+            "dispatch_pack": 5.365791032090783,
+            "dispatch_unpack": 5.135959712788463,
+            "encode_pack_update": 10.715212672948837,
+            "native_rank_owned_expert_mlp_and_gate": 499.66920958831906,
+            "return_all_to_all": 98.40941778384149,
+            "return_associate": 4.177664406597614,
+            "route_group": 5.161371547728777
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 86400,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 0,
+          "peak_torch_bytes_max_rank": null
+        },
+        {
+          "slowest_rank_ms": 597.2093751188368,
+          "prefill_ms": 485.6917499564588,
+          "decode_step_ms": [
+            111.85729200951755
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 9.358960669487715,
+            "decode_predict_add_combine": 10.542335454374552,
+            "dispatch_all_to_all": 6.416581338271499,
+            "dispatch_pack": 5.503289634361863,
+            "dispatch_unpack": 5.845996784046292,
+            "encode_pack_update": 10.83245687186718,
+            "native_rank_owned_expert_mlp_and_gate": 355.92762217856944,
+            "return_all_to_all": 60.81849476322532,
+            "return_associate": 4.625583998858929,
+            "route_group": 5.30683365650475
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 86400,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 0,
+          "peak_torch_bytes_max_rank": null
+        },
+        {
+          "slowest_rank_ms": 622.7902078535408,
+          "prefill_ms": 508.2537499256432,
+          "decode_step_ms": [
+            115.40433298796415
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 9.972710395231843,
+            "decode_predict_add_combine": 10.307126911357045,
+            "dispatch_all_to_all": 6.713210372254252,
+            "dispatch_pack": 5.936085246503353,
+            "dispatch_unpack": 5.765204085037112,
+            "encode_pack_update": 10.892458260059357,
+            "native_rank_owned_expert_mlp_and_gate": 369.462710339576,
+            "return_all_to_all": 61.38408253900707,
+            "return_associate": 4.689998226240277,
+            "route_group": 5.554915638640523
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 86400,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 0,
+          "peak_torch_bytes_max_rank": null
+        },
+        {
+          "slowest_rank_ms": 631.2508750706911,
+          "prefill_ms": 517.756334040314,
+          "decode_step_ms": [
+            113.51204104721546
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 9.2782536521554,
+            "decode_predict_add_combine": 10.37128665484488,
+            "dispatch_all_to_all": 6.296995561569929,
+            "dispatch_pack": 5.682914750650525,
+            "dispatch_unpack": 5.597332492470741,
+            "encode_pack_update": 11.649546679109335,
+            "native_rank_owned_expert_mlp_and_gate": 381.2567861750722,
+            "return_all_to_all": 59.671628987416625,
+            "return_associate": 4.375498741865158,
+            "route_group": 5.116167478263378
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 86400,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 0,
+          "peak_torch_bytes_max_rank": null
+        },
+        {
+          "slowest_rank_ms": 789.1307501122355,
+          "prefill_ms": 612.8720419947058,
+          "decode_step_ms": [
+            177.21054214052856
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 19.742544274777174,
+            "decode_predict_add_combine": 16.051166458055377,
+            "dispatch_all_to_all": 9.881746722385287,
+            "dispatch_pack": 8.444290608167648,
+            "dispatch_unpack": 9.36587294563651,
+            "encode_pack_update": 16.845712903887033,
+            "native_rank_owned_expert_mlp_and_gate": 458.5361620411277,
+            "return_all_to_all": 78.42061924748123,
+            "return_associate": 7.624080870300531,
+            "route_group": 8.786495076492429
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 86400,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 0,
+          "peak_torch_bytes_max_rank": null
+        },
+        {
+          "slowest_rank_ms": 914.1020409297198,
+          "prefill_ms": 740.2652909513563,
+          "decode_step_ms": [
+            174.1355420090258
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 17.44000194594264,
+            "decode_predict_add_combine": 19.79037281125784,
+            "dispatch_all_to_all": 10.438126744702458,
+            "dispatch_pack": 9.649873012676835,
+            "dispatch_unpack": 9.828000329434872,
+            "encode_pack_update": 20.026121521368623,
+            "native_rank_owned_expert_mlp_and_gate": 535.3279162663966,
+            "return_all_to_all": 95.07754119113088,
+            "return_associate": 9.99762280844152,
+            "route_group": 9.86966909840703
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 86400,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 0,
+          "peak_torch_bytes_max_rank": null
+        },
+        {
+          "slowest_rank_ms": 1048.5633329953998,
+          "prefill_ms": 808.5423330776393,
+          "decode_step_ms": [
+            240.00041699036956
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 27.588547207415104,
+            "decode_predict_add_combine": 23.524418007582426,
+            "dispatch_all_to_all": 15.303875552490354,
+            "dispatch_pack": 10.607251664623618,
+            "dispatch_unpack": 13.03133531473577,
+            "encode_pack_update": 23.706039879471064,
+            "native_rank_owned_expert_mlp_and_gate": 593.5949594713748,
+            "return_all_to_all": 108.11829473823309,
+            "return_associate": 10.97683236002922,
+            "route_group": 12.33475049957633
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 86400,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 0,
+          "peak_torch_bytes_max_rank": null
+        },
+        {
+          "slowest_rank_ms": 1074.853166937828,
+          "prefill_ms": 882.0065420586616,
+          "decode_step_ms": [
+            194.14324988611042
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 22.722215158864856,
+            "decode_predict_add_combine": 22.281540324911475,
+            "dispatch_all_to_all": 11.157706379890442,
+            "dispatch_pack": 11.306124739348888,
+            "dispatch_unpack": 12.200462631881237,
+            "encode_pack_update": 27.90374425239861,
+            "native_rank_owned_expert_mlp_and_gate": 621.722336858511,
+            "return_all_to_all": 134.99462814070284,
+            "return_associate": 10.81120315939188,
+            "route_group": 11.595625896006823
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 86400,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 0,
+          "peak_torch_bytes_max_rank": null
+        },
+        {
+          "slowest_rank_ms": 1091.3477919530123,
+          "prefill_ms": 805.5097088217735,
+          "decode_step_ms": [
+            286.0472919419408
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 29.104005312547088,
+            "decode_predict_add_combine": 23.75933388248086,
+            "dispatch_all_to_all": 17.500873655080795,
+            "dispatch_pack": 12.41437392309308,
+            "dispatch_unpack": 12.462459038943052,
+            "encode_pack_update": 24.952918523922563,
+            "native_rank_owned_expert_mlp_and_gate": 617.086956044659,
+            "return_all_to_all": 113.73637616634369,
+            "return_associate": 10.085706133395433,
+            "route_group": 14.586165780201554
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 86400,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 0,
+          "peak_torch_bytes_max_rank": null
+        },
+        {
+          "slowest_rank_ms": 1109.8039171192795,
+          "prefill_ms": 885.4383749421686,
+          "decode_step_ms": [
+            224.4750838726759
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 20.471254363656044,
+            "decode_predict_add_combine": 22.265789099037647,
+            "dispatch_all_to_all": 13.243165332823992,
+            "dispatch_pack": 11.072373483330011,
+            "dispatch_unpack": 13.186750700697303,
+            "encode_pack_update": 28.252917807549238,
+            "native_rank_owned_expert_mlp_and_gate": 659.1542086098343,
+            "return_all_to_all": 108.27204398810863,
+            "return_associate": 10.782708879560232,
+            "route_group": 12.883295305073261
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 86400,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 0,
+          "peak_torch_bytes_max_rank": null
+        },
+        {
+          "slowest_rank_ms": 1116.4242918603122,
+          "prefill_ms": 915.7457919791341,
+          "decode_step_ms": [
+            200.6000829860568
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 18.20124825462699,
+            "decode_predict_add_combine": 20.737332059070468,
+            "dispatch_all_to_all": 10.868663899600506,
+            "dispatch_pack": 11.533291079103947,
+            "dispatch_unpack": 11.950790183618665,
+            "encode_pack_update": 21.791418083012104,
+            "native_rank_owned_expert_mlp_and_gate": 643.6672490090132,
+            "return_all_to_all": 135.3879135567695,
+            "return_associate": 9.785794885829091,
+            "route_group": 12.225666316226125
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 86400,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 0,
+          "peak_torch_bytes_max_rank": null
+        },
+        {
+          "slowest_rank_ms": 1087.1047091204673,
+          "prefill_ms": 835.214207880199,
+          "decode_step_ms": [
+            253.13441595062613
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 19.462171010673046,
+            "decode_predict_add_combine": 22.662708535790443,
+            "dispatch_all_to_all": 12.572667328640819,
+            "dispatch_pack": 11.449957732111216,
+            "dispatch_unpack": 12.720246333628893,
+            "encode_pack_update": 24.026958970353007,
+            "native_rank_owned_expert_mlp_and_gate": 636.6910832002759,
+            "return_all_to_all": 132.38800736144185,
+            "return_associate": 9.71462856978178,
+            "route_group": 12.55287416279316
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 86400,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 0,
+          "peak_torch_bytes_max_rank": null
+        }
+      ],
+      "ttft_ms_p50": 772.8874998865649,
+      "ttft_ms_p95": 899.0767126088031,
+      "itl_ms_p50": 185.6768960133195,
+      "itl_ms_p95": 267.9452101467177,
+      "request_ms_p50": 981.3326869625598,
+      "request_ms_p95": 1112.7830857527442,
+      "prefill_tokens_s": 20.70158982044384,
+      "decode_tokens_s": 10.771399366006907,
+      "generated_tokens_s_end_to_end": 4.076089641302868
+    },
+    "rotated2": {
+      "warmup": [
+        {
+          "slowest_rank_ms": 1962.1970001608133,
+          "prefill_ms": 1431.809457950294,
+          "decode_step_ms": [
+            531.8142080213875
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 78.99583084508777,
+            "decode_predict_add_combine": 45.84591672755778,
+            "dispatch_all_to_all": 47.19937266781926,
+            "dispatch_pack": 16.56091888435185,
+            "dispatch_unpack": 17.75578665547073,
+            "encode_pack_update": 84.56296310760081,
+            "native_rank_owned_expert_mlp_and_gate": 1082.6340813655406,
+            "return_all_to_all": 301.7280027270317,
+            "return_associate": 24.51162994839251,
+            "route_group": 19.966666353866458
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 86400,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 0,
+          "peak_torch_bytes_max_rank": null
+        },
+        {
+          "slowest_rank_ms": 2215.8813341520727,
+          "prefill_ms": 1858.1570000387728,
+          "decode_step_ms": [
+            358.41533401980996
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 76.40841952525079,
+            "decode_predict_add_combine": 37.225332111120224,
+            "dispatch_all_to_all": 56.08736979775131,
+            "dispatch_pack": 15.73874894529581,
+            "dispatch_unpack": 21.510170307010412,
+            "encode_pack_update": 48.02733031101525,
+            "native_rank_owned_expert_mlp_and_gate": 1334.2379161622375,
+            "return_all_to_all": 322.7615375071764,
+            "return_associate": 17.865497851744294,
+            "route_group": 25.7312071043998
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 86400,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 0,
+          "peak_torch_bytes_max_rank": null
+        },
+        {
+          "slowest_rank_ms": 1668.073375010863,
+          "prefill_ms": 1358.3422920200974,
+          "decode_step_ms": [
+            309.68974996358156
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 33.34225295111537,
+            "decode_predict_add_combine": 26.1942520737648,
+            "dispatch_all_to_all": 26.308751199394464,
+            "dispatch_pack": 13.197917025536299,
+            "dispatch_unpack": 15.183372190222144,
+            "encode_pack_update": 32.79682667925954,
+            "native_rank_owned_expert_mlp_and_gate": 1003.3455844968557,
+            "return_all_to_all": 230.44137563556433,
+            "return_associate": 12.62963144108653,
+            "route_group": 15.811958583071828
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 86400,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 0,
+          "peak_torch_bytes_max_rank": null
+        }
+      ],
+      "samples": [
+        {
+          "slowest_rank_ms": 1806.7738329991698,
+          "prefill_ms": 1274.3699580896646,
+          "decode_step_ms": [
+            545.7992909941822
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 88.8236272148788,
+            "decode_predict_add_combine": 29.402339830994606,
+            "dispatch_all_to_all": 37.68208180554211,
+            "dispatch_pack": 14.662039699032903,
+            "dispatch_unpack": 19.501535454764962,
+            "encode_pack_update": 44.36912224628031,
+            "native_rank_owned_expert_mlp_and_gate": 975.3385840449482,
+            "return_all_to_all": 213.40725081972778,
+            "return_associate": 13.304586056619883,
+            "route_group": 20.29700018465519
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 86400,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 0,
+          "peak_torch_bytes_max_rank": null
+        },
+        {
+          "slowest_rank_ms": 3642.7773751784116,
+          "prefill_ms": 2626.8805409781635,
+          "decode_step_ms": [
+            1026.1536249890924
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 186.1353749409318,
+            "decode_predict_add_combine": 49.59708172827959,
+            "dispatch_all_to_all": 128.7590826395899,
+            "dispatch_pack": 27.84758643247187,
+            "dispatch_unpack": 37.51942282542586,
+            "encode_pack_update": 68.47958266735077,
+            "native_rank_owned_expert_mlp_and_gate": 1873.9045832771808,
+            "return_all_to_all": 531.9749973714352,
+            "return_associate": 23.12866970896721,
+            "route_group": 51.321374950930476
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 86400,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 0,
+          "peak_torch_bytes_max_rank": null
+        },
+        {
+          "slowest_rank_ms": 1728.710083058104,
+          "prefill_ms": 1403.971750056371,
+          "decode_step_ms": [
+            324.70916607417166
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 57.50582949258387,
+            "decode_predict_add_combine": 33.38166675530374,
+            "dispatch_all_to_all": 46.9584169331938,
+            "dispatch_pack": 19.364376785233617,
+            "dispatch_unpack": 19.49520781636238,
+            "encode_pack_update": 52.33616731129587,
+            "native_rank_owned_expert_mlp_and_gate": 950.0294604804367,
+            "return_all_to_all": 189.09138068556786,
+            "return_associate": 17.676368122920394,
+            "route_group": 22.780082654207945
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 86400,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 0,
+          "peak_torch_bytes_max_rank": null
+        },
+        {
+          "slowest_rank_ms": 2226.7513750120997,
+          "prefill_ms": 1609.10754208453,
+          "decode_step_ms": [
+            617.7831250242889
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 65.50329574383795,
+            "decode_predict_add_combine": 39.732919773086905,
+            "dispatch_all_to_all": 45.48787581734359,
+            "dispatch_pack": 17.835541162639856,
+            "dispatch_unpack": 23.265749914571643,
+            "encode_pack_update": 48.08191768825054,
+            "native_rank_owned_expert_mlp_and_gate": 1326.320169493556,
+            "return_all_to_all": 141.56133262440562,
+            "return_associate": 19.64591769501567,
+            "route_group": 22.194541059434414
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 86400,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 0,
+          "peak_torch_bytes_max_rank": null
+        },
+        {
+          "slowest_rank_ms": 2349.61120900698,
+          "prefill_ms": 2091.8623751495034,
+          "decode_step_ms": [
+            257.7237500809133
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 47.029462177306414,
+            "decode_predict_add_combine": 27.311373502016068,
+            "dispatch_all_to_all": 29.2371257673949,
+            "dispatch_pack": 14.991496223956347,
+            "dispatch_unpack": 15.825285343453288,
+            "encode_pack_update": 39.8605412337929,
+            "native_rank_owned_expert_mlp_and_gate": 1549.8647906351835,
+            "return_all_to_all": 265.19970246590674,
+            "return_associate": 12.733080890029669,
+            "route_group": 15.81562589854002
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 86400,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 0,
+          "peak_torch_bytes_max_rank": null
+        },
+        {
+          "slowest_rank_ms": 1295.771542005241,
+          "prefill_ms": 880.6507920380682,
+          "decode_step_ms": [
+            416.45695897750556
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 40.136039489880204,
+            "decode_predict_add_combine": 27.119710110127926,
+            "dispatch_all_to_all": 36.37167182751,
+            "dispatch_pack": 13.548668706789613,
+            "dispatch_unpack": 16.186458989977837,
+            "encode_pack_update": 36.707832710817456,
+            "native_rank_owned_expert_mlp_and_gate": 722.4262945819646,
+            "return_all_to_all": 136.62070804275572,
+            "return_associate": 12.876252876594663,
+            "route_group": 15.914245508611202
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 86400,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 0,
+          "peak_torch_bytes_max_rank": null
+        },
+        {
+          "slowest_rank_ms": 1287.1856249403208,
+          "prefill_ms": 940.070082899183,
+          "decode_step_ms": [
+            347.1185420639813
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 37.64937585219741,
+            "decode_predict_add_combine": 25.194832123816013,
+            "dispatch_all_to_all": 25.263584917411208,
+            "dispatch_pack": 13.350754044950008,
+            "dispatch_unpack": 14.098538318648934,
+            "encode_pack_update": 33.52816868573427,
+            "native_rank_owned_expert_mlp_and_gate": 746.5725839138031,
+            "return_all_to_all": 125.9865437168628,
+            "return_associate": 12.693790020421147,
+            "route_group": 14.036456122994423
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 86400,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 0,
+          "peak_torch_bytes_max_rank": null
+        },
+        {
+          "slowest_rank_ms": 1314.9129999801517,
+          "prefill_ms": 1066.1565409973264,
+          "decode_step_ms": [
+            250.5304580554366
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 28.766873758286238,
+            "decode_predict_add_combine": 24.415788939222693,
+            "dispatch_all_to_all": 17.631746595725417,
+            "dispatch_pack": 12.479124357923865,
+            "dispatch_unpack": 12.236288748681545,
+            "encode_pack_update": 28.91982696019113,
+            "native_rank_owned_expert_mlp_and_gate": 760.3091693017632,
+            "return_all_to_all": 136.95642072707415,
+            "return_associate": 11.008953675627708,
+            "route_group": 12.459288816899061
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 86400,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 0,
+          "peak_torch_bytes_max_rank": null
+        },
+        {
+          "slowest_rank_ms": 1050.4258750006557,
+          "prefill_ms": 852.284416090697,
+          "decode_step_ms": [
+            198.15170811489224
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 20.68571117706597,
+            "decode_predict_add_combine": 21.559705259278417,
+            "dispatch_all_to_all": 13.017878867685795,
+            "dispatch_pack": 10.705373482778668,
+            "dispatch_unpack": 11.30745536647737,
+            "encode_pack_update": 26.785542024299502,
+            "native_rank_owned_expert_mlp_and_gate": 618.3595464099199,
+            "return_all_to_all": 95.433289417997,
+            "return_associate": 9.918542113155127,
+            "route_group": 11.47749787196517
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 86400,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 0,
+          "peak_torch_bytes_max_rank": null
+        },
+        {
+          "slowest_rank_ms": 1271.3695419952273,
+          "prefill_ms": 873.7538331188262,
+          "decode_step_ms": [
+            398.30570784397423
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 41.88733408227563,
+            "decode_predict_add_combine": 27.142914943397045,
+            "dispatch_all_to_all": 31.093626748770475,
+            "dispatch_pack": 11.825877241790295,
+            "dispatch_unpack": 13.074127491563559,
+            "encode_pack_update": 33.02824799902737,
+            "native_rank_owned_expert_mlp_and_gate": 683.2087528891861,
+            "return_all_to_all": 138.74882995150983,
+            "return_associate": 12.540829135105014,
+            "route_group": 13.552382122725248
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 86400,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 0,
+          "peak_torch_bytes_max_rank": null
+        },
+        {
+          "slowest_rank_ms": 1579.038083087653,
+          "prefill_ms": 1250.577124999836,
+          "decode_step_ms": [
+            328.62016605213284
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 46.10854457132518,
+            "decode_predict_add_combine": 27.190207736566663,
+            "dispatch_all_to_all": 30.90450307354331,
+            "dispatch_pack": 12.19700207002461,
+            "dispatch_unpack": 14.52320977114141,
+            "encode_pack_update": 34.047834342345595,
+            "native_rank_owned_expert_mlp_and_gate": 980.679249856621,
+            "return_all_to_all": 203.72349908575416,
+            "return_associate": 11.68295624665916,
+            "route_group": 15.869042137637734
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 86400,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 0,
+          "peak_torch_bytes_max_rank": null
+        },
+        {
+          "slowest_rank_ms": 1351.5411249827594,
+          "prefill_ms": 1054.994709091261,
+          "decode_step_ms": [
+            296.533124987036
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 44.920912478119135,
+            "decode_predict_add_combine": 29.57933582365513,
+            "dispatch_all_to_all": 28.55883212760091,
+            "dispatch_pack": 14.222252648323774,
+            "dispatch_unpack": 14.915541745722294,
+            "encode_pack_update": 36.80324833840132,
+            "native_rank_owned_expert_mlp_and_gate": 773.0358289554715,
+            "return_all_to_all": 138.75512406229973,
+            "return_associate": 13.72353732585907,
+            "route_group": 16.388710821047425
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 86400,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 0,
+          "peak_torch_bytes_max_rank": null
+        }
+      ],
+      "ttft_ms_p50": 1158.3668329985812,
+      "ttft_ms_p95": 2332.6205497724,
+      "itl_ms_p50": 337.86935405805707,
+      "itl_ms_p95": 801.5498500084502,
+      "request_ms_p50": 1465.2896040352061,
+      "request_ms_p95": 2931.5359837841233,
+      "prefill_tokens_s": 13.812550173404004,
+      "decode_tokens_s": 5.9194477864847554,
+      "generated_tokens_s_end_to_end": 2.7298357873996717
+    },
+    "rotated_dual": {
+      "warmup": [
+        {
+          "slowest_rank_ms": 1582.2036659810692,
+          "prefill_ms": 1255.6122501846403,
+          "decode_step_ms": [
+            326.5682919882238
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 38.86075271293521,
+            "decode_predict_add_combine": 25.84492089226842,
+            "dispatch_all_to_all": 25.34613129682839,
+            "dispatch_pack": 12.586456025019288,
+            "dispatch_unpack": 17.494536703452468,
+            "encode_pack_update": 67.26816925220191,
+            "native_rank_owned_expert_mlp_and_gate": 992.9789614398032,
+            "return_all_to_all": 317.6002115942538,
+            "return_associate": 10.720879072323442,
+            "route_group": 16.951497411355376
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 86400,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 16896,
+          "peak_torch_bytes_max_rank": null
+        },
+        {
+          "slowest_rank_ms": 1369.3012921139598,
+          "prefill_ms": 1005.8284590486437,
+          "decode_step_ms": [
+            363.43154194764793
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 37.78512543067336,
+            "decode_predict_add_combine": 26.09137655235827,
+            "dispatch_all_to_all": 24.675208143889904,
+            "dispatch_pack": 11.69058564119041,
+            "dispatch_unpack": 13.548704329878092,
+            "encode_pack_update": 70.53633336909115,
+            "native_rank_owned_expert_mlp_and_gate": 759.2284588608891,
+            "return_all_to_all": 140.39049670100212,
+            "return_associate": 11.104333912953734,
+            "route_group": 13.824996771290898
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 86400,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 16896,
+          "peak_torch_bytes_max_rank": null
+        },
+        {
+          "slowest_rank_ms": 2503.985958173871,
+          "prefill_ms": 1714.8722081910819,
+          "decode_step_ms": [
+            789.1024579294026
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 45.88924697600305,
+            "decode_predict_add_combine": 31.88570635393262,
+            "dispatch_all_to_all": 34.661122132092714,
+            "dispatch_pack": 14.141879975795746,
+            "dispatch_unpack": 16.485332511365414,
+            "encode_pack_update": 79.44612740539014,
+            "native_rank_owned_expert_mlp_and_gate": 1497.2332117613405,
+            "return_all_to_all": 443.23054188862443,
+            "return_associate": 13.205710798501968,
+            "route_group": 16.10345533117652
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 86400,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 16896,
+          "peak_torch_bytes_max_rank": null
+        }
+      ],
+      "samples": [
+        {
+          "slowest_rank_ms": 11874.748124973848,
+          "prefill_ms": 7223.841957980767,
+          "decode_step_ms": [
+            4651.013999944553
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 30.802456429228187,
+            "decode_predict_add_combine": 26.677832705900073,
+            "dispatch_all_to_all": 28.57037424109876,
+            "dispatch_pack": 12.849288759753108,
+            "dispatch_unpack": 13.124750228598714,
+            "encode_pack_update": 75.10199979878962,
+            "native_rank_owned_expert_mlp_and_gate": 8495.180333731696,
+            "return_all_to_all": 1278.8689145818353,
+            "return_associate": 12.550209648907185,
+            "route_group": 16.445372719317675
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 86400,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 16896,
+          "peak_torch_bytes_max_rank": null
+        },
+        {
+          "slowest_rank_ms": 22004.78266715072,
+          "prefill_ms": 13581.213749945164,
+          "decode_step_ms": [
+            8423.578332876787
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 70.23516553454101,
+            "decode_predict_add_combine": 37.353919353336096,
+            "dispatch_all_to_all": 50.29391264542937,
+            "dispatch_pack": 18.602709285914898,
+            "dispatch_unpack": 18.744501750916243,
+            "encode_pack_update": 102.87754517048597,
+            "native_rank_owned_expert_mlp_and_gate": 15881.902457913384,
+            "return_all_to_all": 1784.3163385987282,
+            "return_associate": 21.476831287145615,
+            "route_group": 23.52178585715592
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 86400,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 16896,
+          "peak_torch_bytes_max_rank": null
+        },
+        {
+          "slowest_rank_ms": 20074.830500176176,
+          "prefill_ms": 12559.328333009034,
+          "decode_step_ms": [
+            7515.5381669756025
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 48.192914575338364,
+            "decode_predict_add_combine": 30.12674767524004,
+            "dispatch_all_to_all": 31.692544231191278,
+            "dispatch_pack": 15.42941597290337,
+            "dispatch_unpack": 14.459087513387203,
+            "encode_pack_update": 93.84733741171658,
+            "native_rank_owned_expert_mlp_and_gate": 14905.608753673732,
+            "return_all_to_all": 1286.682828096673,
+            "return_associate": 16.212541610002518,
+            "route_group": 22.475788136944175
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 86400,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 16896,
+          "peak_torch_bytes_max_rank": null
+        },
+        {
+          "slowest_rank_ms": 22259.18324990198,
+          "prefill_ms": 14035.322833107784,
+          "decode_step_ms": [
+            8223.648957908154
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 46.455000061541796,
+            "decode_predict_add_combine": 34.74149596877396,
+            "dispatch_all_to_all": 39.91200332529843,
+            "dispatch_pack": 14.000085880979896,
+            "dispatch_unpack": 16.630000434815884,
+            "encode_pack_update": 98.71833072975278,
+            "native_rank_owned_expert_mlp_and_gate": 16614.343081833795,
+            "return_all_to_all": 1915.9933750052005,
+            "return_associate": 13.84333916939795,
+            "route_group": 22.426999174058437
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 86400,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 16896,
+          "peak_torch_bytes_max_rank": null
+        },
+        {
+          "slowest_rank_ms": 18539.293125038967,
+          "prefill_ms": 12240.633541950956,
+          "decode_step_ms": [
+            6299.10545819439
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 50.66408449783921,
+            "decode_predict_add_combine": 26.075169444084167,
+            "dispatch_all_to_all": 32.45262592099607,
+            "dispatch_pack": 13.797789579257369,
+            "dispatch_unpack": 13.444413896650076,
+            "encode_pack_update": 78.60195683315396,
+            "native_rank_owned_expert_mlp_and_gate": 14597.485083155334,
+            "return_all_to_all": 1170.063833007589,
+            "return_associate": 13.734662206843495,
+            "route_group": 20.24420816451311
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 86400,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 16896,
+          "peak_torch_bytes_max_rank": null
+        },
+        {
+          "slowest_rank_ms": 18081.28095907159,
+          "prefill_ms": 10571.055582957342,
+          "decode_step_ms": [
+            7510.5593749322
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 56.44129076972604,
+            "decode_predict_add_combine": 33.39424356818199,
+            "dispatch_all_to_all": 41.06496064923704,
+            "dispatch_pack": 14.108585193753242,
+            "dispatch_unpack": 15.012206276878715,
+            "encode_pack_update": 92.12166885845363,
+            "native_rank_owned_expert_mlp_and_gate": 13250.530335353687,
+            "return_all_to_all": 1602.7776228729635,
+            "return_associate": 28.724750271067023,
+            "route_group": 18.336747772991657
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 86400,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 16896,
+          "peak_torch_bytes_max_rank": null
+        },
+        {
+          "slowest_rank_ms": 16121.473083039746,
+          "prefill_ms": 12915.481041185558,
+          "decode_step_ms": [
+            3206.6045000683516
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 54.751587798818946,
+            "decode_predict_add_combine": 24.54295870848,
+            "dispatch_all_to_all": 52.946247858926654,
+            "dispatch_pack": 14.66670841909945,
+            "dispatch_unpack": 14.239456504583359,
+            "encode_pack_update": 78.55091826058924,
+            "native_rank_owned_expert_mlp_and_gate": 12384.726787917316,
+            "return_all_to_all": 1125.5112050566822,
+            "return_associate": 12.747454224154353,
+            "route_group": 17.262206645682454
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 86400,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 16896,
+          "peak_torch_bytes_max_rank": null
+        },
+        {
+          "slowest_rank_ms": 10639.497458003461,
+          "prefill_ms": 6790.04962509498,
+          "decode_step_ms": [
+            3849.271833896637
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 35.52329516969621,
+            "decode_predict_add_combine": 23.44483439810574,
+            "dispatch_all_to_all": 25.116162607446313,
+            "dispatch_pack": 12.567545054480433,
+            "dispatch_unpack": 12.015829561278224,
+            "encode_pack_update": 65.70792035199702,
+            "native_rank_owned_expert_mlp_and_gate": 7827.185494359583,
+            "return_all_to_all": 955.7985030114651,
+            "return_associate": 10.96641761250794,
+            "route_group": 12.973084347322583
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 86400,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 16896,
+          "peak_torch_bytes_max_rank": null
+        },
+        {
+          "slowest_rank_ms": 7565.615749917924,
+          "prefill_ms": 6172.168583841994,
+          "decode_step_ms": [
+            1393.6433750204742
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 61.188082210719585,
+            "decode_predict_add_combine": 27.284498559311032,
+            "dispatch_all_to_all": 51.763791125267744,
+            "dispatch_pack": 13.867249945178628,
+            "dispatch_unpack": 13.654293259605765,
+            "encode_pack_update": 73.51621170528233,
+            "native_rank_owned_expert_mlp_and_gate": 5934.30766556412,
+            "return_all_to_all": 752.8063349891454,
+            "return_associate": 13.026918051764369,
+            "route_group": 15.248543117195368
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 86400,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 16896,
+          "peak_torch_bytes_max_rank": null
+        },
+        {
+          "slowest_rank_ms": 6619.333166861907,
+          "prefill_ms": 5969.918832881376,
+          "decode_step_ms": [
+            650.3226249478757
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 69.98049677349627,
+            "decode_predict_add_combine": 24.271998088806868,
+            "dispatch_all_to_all": 41.81596450507641,
+            "dispatch_pack": 13.093080138787627,
+            "dispatch_unpack": 13.846624176949263,
+            "encode_pack_update": 64.14033379405737,
+            "native_rank_owned_expert_mlp_and_gate": 4313.607125543058,
+            "return_all_to_all": 654.2693350929767,
+            "return_associate": 12.186754494905472,
+            "route_group": 14.736375771462917
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 86400,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 16896,
+          "peak_torch_bytes_max_rank": null
+        },
+        {
+          "slowest_rank_ms": 1398.391708964482,
+          "prefill_ms": 1079.4275829102844,
+          "decode_step_ms": [
+            320.1947081834078
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 36.421038210392,
+            "decode_predict_add_combine": 20.36862983368337,
+            "dispatch_all_to_all": 25.103164603933692,
+            "dispatch_pack": 11.646663770079613,
+            "dispatch_unpack": 13.039793819189072,
+            "encode_pack_update": 59.772704262286425,
+            "native_rank_owned_expert_mlp_and_gate": 849.8157465364784,
+            "return_all_to_all": 180.1162518095225,
+            "return_associate": 10.839546099305153,
+            "route_group": 12.26133294403553
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 86400,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 16896,
+          "peak_torch_bytes_max_rank": null
+        },
+        {
+          "slowest_rank_ms": 1365.0750839151442,
+          "prefill_ms": 1042.3428330104798,
+          "decode_step_ms": [
+            323.92512494698167
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 84.02312290854752,
+            "decode_predict_add_combine": 23.78991572186351,
+            "dispatch_all_to_all": 58.29479405656457,
+            "dispatch_pack": 11.42238057218492,
+            "dispatch_unpack": 13.464838499203324,
+            "encode_pack_update": 71.8280472792685,
+            "native_rank_owned_expert_mlp_and_gate": 688.2009140681475,
+            "return_all_to_all": 162.43778984062374,
+            "return_associate": 10.830166982486844,
+            "route_group": 14.980419306084514
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 86400,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 16896,
+          "peak_torch_bytes_max_rank": null
+        }
+      ],
+      "ttft_ms_p50": 8897.448770469055,
+      "ttft_ms_p95": 13785.562837368343,
+      "itl_ms_p50": 4250.142916920595,
+      "itl_ms_p95": 8313.617176644038,
+      "request_ms_p50": 13998.110604006797,
+      "request_ms_p95": 22119.262929388788,
+      "prefill_tokens_s": 1.798268291592143,
+      "decode_tokens_s": 0.47057241111531445,
+      "generated_tokens_s_end_to_end": 0.2857528500207054
+    },
+    "shared32_single": {
+      "warmup": [
+        {
+          "slowest_rank_ms": 1523.280416848138,
+          "prefill_ms": 1061.2891670316458,
+          "decode_step_ms": [
+            461.9773330632597
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 38.50950254127383,
+            "decode_predict_add_combine": 24.10616842098534,
+            "dispatch_all_to_all": 24.007122730836272,
+            "dispatch_pack": 12.952914694324136,
+            "dispatch_unpack": 13.753711245954037,
+            "encode_pack_update": 57.22442315891385,
+            "home_predict": 48.071458004415035,
+            "native_rank_owned_expert_mlp_and_gate": 782.2851706296206,
+            "return_all_to_all": 215.58746206574142,
+            "return_associate": 12.779662385582924,
+            "route_group": 14.614167623221874,
+            "sender_predict": 83.17970624193549
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 86400,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 8448,
+          "peak_torch_bytes_max_rank": null
+        },
+        {
+          "slowest_rank_ms": 1540.3967080637813,
+          "prefill_ms": 1210.4185000061989,
+          "decode_step_ms": [
+            329.94795800186694
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 62.786081340163946,
+            "decode_predict_add_combine": 27.269620215520263,
+            "dispatch_all_to_all": 38.89332921244204,
+            "dispatch_pack": 12.744418578222394,
+            "dispatch_unpack": 15.27754357084632,
+            "encode_pack_update": 48.465121537446976,
+            "home_predict": 41.07642197050154,
+            "native_rank_owned_expert_mlp_and_gate": 757.709541823715,
+            "return_all_to_all": 199.03541589155793,
+            "return_associate": 12.148333247750998,
+            "route_group": 12.907418655231595,
+            "sender_predict": 54.09987969323993
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 86400,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 8448,
+          "peak_torch_bytes_max_rank": null
+        },
+        {
+          "slowest_rank_ms": 1214.8463330231607,
+          "prefill_ms": 946.7822092119604,
+          "decode_step_ms": [
+            268.08616681955755
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 28.148419223725796,
+            "decode_predict_add_combine": 20.076039945706725,
+            "dispatch_all_to_all": 20.246501313522458,
+            "dispatch_pack": 10.576419997960329,
+            "dispatch_unpack": 12.214041547849774,
+            "encode_pack_update": 45.62966478988528,
+            "home_predict": 41.183957597240806,
+            "native_rank_owned_expert_mlp_and_gate": 656.1136320233345,
+            "return_all_to_all": 104.34799850918353,
+            "return_associate": 9.879831224679947,
+            "route_group": 11.790372896939516,
+            "sender_predict": 44.622247805818915
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 86400,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 8448,
+          "peak_torch_bytes_max_rank": null
+        }
+      ],
+      "samples": [
+        {
+          "slowest_rank_ms": 1304.612958105281,
+          "prefill_ms": 921.5975829865783,
+          "decode_step_ms": [
+            383.1075830385089
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 22.382913855835795,
+            "decode_predict_add_combine": 21.271376870572567,
+            "dispatch_all_to_all": 14.423789689317346,
+            "dispatch_pack": 12.109206523746252,
+            "dispatch_unpack": 11.473251972347498,
+            "encode_pack_update": 46.11890786327422,
+            "home_predict": 43.35612407885492,
+            "native_rank_owned_expert_mlp_and_gate": 712.7289571799338,
+            "return_all_to_all": 131.04509166441858,
+            "return_associate": 9.610869223251939,
+            "route_group": 12.60483544319868,
+            "sender_predict": 48.32937102764845
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 86400,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 8448,
+          "peak_torch_bytes_max_rank": null
+        },
+        {
+          "slowest_rank_ms": 1543.902250006795,
+          "prefill_ms": 1155.1575420890003,
+          "decode_step_ms": [
+            390.62866708263755
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 82.68729108385742,
+            "decode_predict_add_combine": 25.700083235278726,
+            "dispatch_all_to_all": 35.86574806831777,
+            "dispatch_pack": 13.076001778244972,
+            "dispatch_unpack": 21.96254301816225,
+            "encode_pack_update": 58.21657902561128,
+            "home_predict": 52.37808357924223,
+            "native_rank_owned_expert_mlp_and_gate": 763.8053759001195,
+            "return_all_to_all": 174.04491803608835,
+            "return_associate": 12.7411640714854,
+            "route_group": 16.282165190204978,
+            "sender_predict": 60.34995778463781
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 86400,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 8448,
+          "peak_torch_bytes_max_rank": null
+        },
+        {
+          "slowest_rank_ms": 1607.2142920456827,
+          "prefill_ms": 1154.511374887079,
+          "decode_step_ms": [
+            452.87966704927385
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 35.73349700309336,
+            "decode_predict_add_combine": 25.754794711247087,
+            "dispatch_all_to_all": 20.659874193370342,
+            "dispatch_pack": 13.712250627577305,
+            "dispatch_unpack": 13.1979591678828,
+            "encode_pack_update": 56.46154563874006,
+            "home_predict": 53.83887165226042,
+            "native_rank_owned_expert_mlp_and_gate": 947.5199999287724,
+            "return_all_to_all": 290.12449993751943,
+            "return_associate": 11.50875212624669,
+            "route_group": 15.32608037814498,
+            "sender_predict": 51.15883215330541
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 86400,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 8448,
+          "peak_torch_bytes_max_rank": null
+        },
+        {
+          "slowest_rank_ms": 1753.7412920501083,
+          "prefill_ms": 1210.5208330322057,
+          "decode_step_ms": [
+            543.1890420150012
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 136.41120842657983,
+            "decode_predict_add_combine": 31.95345774292946,
+            "dispatch_all_to_all": 83.40208418667316,
+            "dispatch_pack": 14.791751746088266,
+            "dispatch_unpack": 19.47763003408909,
+            "encode_pack_update": 66.02421123534441,
+            "home_predict": 50.40750722400844,
+            "native_rank_owned_expert_mlp_and_gate": 802.1989637054503,
+            "return_all_to_all": 222.10899856872857,
+            "return_associate": 16.527127008885145,
+            "route_group": 18.62050103954971,
+            "sender_predict": 71.5420430060476
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 86400,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 8448,
+          "peak_torch_bytes_max_rank": null
+        },
+        {
+          "slowest_rank_ms": 1562.4080831184983,
+          "prefill_ms": 1201.8188750371337,
+          "decode_step_ms": [
+            363.376084016636
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 67.47412262484431,
+            "decode_predict_add_combine": 26.40316798351705,
+            "dispatch_all_to_all": 61.63462600670755,
+            "dispatch_pack": 12.25641486234963,
+            "dispatch_unpack": 14.101586770266294,
+            "encode_pack_update": 53.587207570672035,
+            "home_predict": 43.936498928815126,
+            "native_rank_owned_expert_mlp_and_gate": 804.0220821276307,
+            "return_all_to_all": 287.65879361890256,
+            "return_associate": 13.953205198049545,
+            "route_group": 14.734629774466157,
+            "sender_predict": 47.329793218523264
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 86400,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 8448,
+          "peak_torch_bytes_max_rank": null
+        },
+        {
+          "slowest_rank_ms": 1490.7130831852555,
+          "prefill_ms": 1114.9224999826401,
+          "decode_step_ms": [
+            375.83991698920727
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 43.323535937815905,
+            "decode_predict_add_combine": 30.70141887292266,
+            "dispatch_all_to_all": 25.56716464459896,
+            "dispatch_pack": 13.35899904370308,
+            "dispatch_unpack": 16.824411926791072,
+            "encode_pack_update": 73.4692090190947,
+            "home_predict": 49.43583137355745,
+            "native_rank_owned_expert_mlp_and_gate": 752.5919582694769,
+            "return_all_to_all": 207.6499992981553,
+            "return_associate": 12.771085370332003,
+            "route_group": 17.343210289254785,
+            "sender_predict": 52.546875551342964
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 86400,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 8448,
+          "peak_torch_bytes_max_rank": null
+        },
+        {
+          "slowest_rank_ms": 1370.0359999202192,
+          "prefill_ms": 934.8315000534058,
+          "decode_step_ms": [
+            436.45975016988814
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 47.13791701942682,
+            "decode_predict_add_combine": 27.562170522287488,
+            "dispatch_all_to_all": 33.96154334768653,
+            "dispatch_pack": 12.682165717706084,
+            "dispatch_unpack": 15.09149931371212,
+            "encode_pack_update": 56.58291885629296,
+            "home_predict": 46.89696058630943,
+            "native_rank_owned_expert_mlp_and_gate": 676.3226240873337,
+            "return_all_to_all": 142.09512784145772,
+            "return_associate": 13.703499687835574,
+            "route_group": 16.74041571095586,
+            "sender_predict": 51.90791888162494
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 86400,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 8448,
+          "peak_torch_bytes_max_rank": null
+        },
+        {
+          "slowest_rank_ms": 1606.7309158388525,
+          "prefill_ms": 1210.2575418539345,
+          "decode_step_ms": [
+            398.03533302620053
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 49.42379146814346,
+            "decode_predict_add_combine": 24.14933522231877,
+            "dispatch_all_to_all": 46.74683744087815,
+            "dispatch_pack": 13.495917432010174,
+            "dispatch_unpack": 20.983623806387186,
+            "encode_pack_update": 57.307499926537275,
+            "home_predict": 50.10529072023928,
+            "native_rank_owned_expert_mlp_and_gate": 796.3689132593572,
+            "return_all_to_all": 166.3401664700359,
+            "return_associate": 13.516541803255677,
+            "route_group": 15.438915928825736,
+            "sender_predict": 94.12887180224061
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 86400,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 8448,
+          "peak_torch_bytes_max_rank": null
+        },
+        {
+          "slowest_rank_ms": 1780.4039171896875,
+          "prefill_ms": 1236.407999880612,
+          "decode_step_ms": [
+            544.0489579923451
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 70.38008538074791,
+            "decode_predict_add_combine": 33.941835165023804,
+            "dispatch_all_to_all": 46.93625005893409,
+            "dispatch_pack": 16.533334273844957,
+            "dispatch_unpack": 19.212665734812617,
+            "encode_pack_update": 66.23074784874916,
+            "home_predict": 58.040795382112265,
+            "native_rank_owned_expert_mlp_and_gate": 884.576958604157,
+            "return_all_to_all": 199.27933090366423,
+            "return_associate": 15.801709378138185,
+            "route_group": 23.39145797304809,
+            "sender_predict": 61.21849943883717
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 86400,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 8448,
+          "peak_torch_bytes_max_rank": null
+        },
+        {
+          "slowest_rank_ms": 1407.0572089403868,
+          "prefill_ms": 1103.8813330233097,
+          "decode_step_ms": [
+            303.3218749333173
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 29.567952500656247,
+            "decode_predict_add_combine": 26.604707818478346,
+            "dispatch_all_to_all": 23.471832973882556,
+            "dispatch_pack": 13.770792167633772,
+            "dispatch_unpack": 13.174912193790078,
+            "encode_pack_update": 52.89729428477585,
+            "home_predict": 46.39679240062833,
+            "native_rank_owned_expert_mlp_and_gate": 759.5042067114264,
+            "return_all_to_all": 131.06074836105108,
+            "return_associate": 11.016458040103316,
+            "route_group": 15.210953075438738,
+            "sender_predict": 47.16070438735187
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 86400,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 8448,
+          "peak_torch_bytes_max_rank": null
+        },
+        {
+          "slowest_rank_ms": 1375.5133328959346,
+          "prefill_ms": 1090.9383329562843,
+          "decode_step_ms": [
+            284.5602501183748
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 35.03208118490875,
+            "decode_predict_add_combine": 22.495790850371122,
+            "dispatch_all_to_all": 34.04779662378132,
+            "dispatch_pack": 11.46549778059125,
+            "dispatch_unpack": 14.94025089778006,
+            "encode_pack_update": 52.209505112841725,
+            "home_predict": 46.96995811536908,
+            "native_rank_owned_expert_mlp_and_gate": 724.526748759672,
+            "return_all_to_all": 138.22770887054503,
+            "return_associate": 11.174208018928766,
+            "route_group": 13.335581636056304,
+            "sender_predict": 48.699961975216866
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 86400,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 8448,
+          "peak_torch_bytes_max_rank": null
+        },
+        {
+          "slowest_rank_ms": 1319.404915906489,
+          "prefill_ms": 1040.5295419041067,
+          "decode_step_ms": [
+            278.8175840396434
+          ],
+          "slowest_rank_stages_ms": {
+            "count_exchange_sync": 23.39954045601189,
+            "decode_predict_add_combine": 20.699250046163797,
+            "dispatch_all_to_all": 15.245583839714527,
+            "dispatch_pack": 12.082164641469717,
+            "dispatch_unpack": 11.720213107764721,
+            "encode_pack_update": 42.70875104703009,
+            "home_predict": 41.215290781110525,
+            "native_rank_owned_expert_mlp_and_gate": 750.3534555435181,
+            "return_all_to_all": 130.43537526391447,
+            "return_associate": 8.685708977282047,
+            "route_group": 11.95337250828743,
+            "sender_predict": 43.87279390357435
+          },
+          "local_dispatch_bytes": 448920,
+          "local_return_bytes": 86400,
+          "local_count_exchange_bytes": 384,
+          "local_peak_ledger_bytes": 8448,
+          "peak_torch_bytes_max_rank": null
+        }
+      ],
+      "ttft_ms_p50": 1134.7169374348596,
+      "ttft_ms_p95": 1222.1700581139885,
+      "itl_ms_p50": 386.8681250605732,
+      "itl_ms_p95": 543.5760042048059,
+      "request_ms_p50": 1517.3076665960252,
+      "request_ms_p95": 1765.739473362919,
+      "prefill_tokens_s": 14.100432867574526,
+      "decode_tokens_s": 5.169720301166847,
+      "generated_tokens_s_end_to_end": 2.63624846038887
+    }
+  },
+  "aggregate_token_counts_for_timing": 2,
+  "scope": "Complete live eager HF model, one request shard per rank, fixed-length greedy decode with KV cache."
+}

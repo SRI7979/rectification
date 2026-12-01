@@ -1,0 +1,195 @@
+{
+  "engineering": {
+    "historical_files": 2444,
+    "hardware": "Apple M4",
+    "compiled_modules": 24,
+    "host_gate_modes": 20,
+    "gloo": {
+      "2": {
+        "world": 2,
+        "packets": 2016,
+        "eligible": 20,
+        "rejected": [
+          "shared32_wide_single"
+        ]
+      },
+      "4": {
+        "world": 4,
+        "packets": 1470,
+        "eligible": 21,
+        "rejected": []
+      },
+      "8": {
+        "world": 8,
+        "packets": 1302,
+        "eligible": 20,
+        "rejected": [
+          "shared32_p3_single"
+        ]
+      },
+      "granite": {
+        "world": 2,
+        "packets": 1344,
+        "eligible": 21,
+        "rejected": []
+      }
+    },
+    "fp8_joint_gates": 84,
+    "fp8_joint_timed_samples": 360,
+    "rate_host_rejected": {
+      "granite": [
+        "shared32_fit4_single"
+      ],
+      "olmoe": [
+        "p3_ordinary",
+        "shared32_p3_stateless"
+      ]
+    },
+    "recurrent_host_rejected": {
+      "granite": [
+        "shared32_fit4_single"
+      ],
+      "olmoe": [
+        "p3_ordinary",
+        "shared32_p3_stateless"
+      ]
+    },
+    "live_oracle_injections": 2,
+    "smoke_joint": {
+      "granite": {
+        "model": "granite",
+        "scope": "random small operator smoke",
+        "backend": "gloo",
+        "targets": 16,
+        "rank_max_timing_repeats_per_arm": 3,
+        "gate_cells": 84,
+        "application_bytes": {
+          "bf16_bf16": 149536,
+          "fp8_fp8": 76960
+        },
+        "report_sha256": "f77d2571ed916908ecfbaa5f657a8d3e66b488ea413a81d754299d793fa8d9b8",
+        "gate_sha256": "172e0be7a31338585a1d613476a0d94831edd7828c08997fdbf4c2f7bb1114f0"
+      },
+      "olmoe": {
+        "model": "olmoe",
+        "scope": "random small operator smoke",
+        "backend": "gloo",
+        "targets": 16,
+        "rank_max_timing_repeats_per_arm": 3,
+        "gate_cells": 84,
+        "application_bytes": {
+          "bf16_bf16": 149536,
+          "fp8_fp8": 76960
+        },
+        "report_sha256": "d0645ab1eb9bbc0cbc2a617c9e0a3e5de417ef01e714248e6d90296e475a2ea4",
+        "gate_sha256": "172e0be7a31338585a1d613476a0d94831edd7828c08997fdbf4c2f7bb1114f0"
+      }
+    },
+    "m4_requests": 180,
+    "resident_trace_returns": 1376,
+    "m4_large_batch_ratios": {
+      "granite-1024": 3.4323416348276807,
+      "granite-4096": 4.181242755112111,
+      "olmoe-1024": 3.36654470041484,
+      "olmoe-4096": 4.161651241913055
+    },
+    "random_deepseek_conditions": 14
+  },
+  "complete": {
+    "high_rate": {
+      "olmoe": {
+        "documents": 208,
+        "targets": 13104,
+        "primary": "p3stateless3",
+        "passes_margin": false,
+        "rate_passes": {
+          "three": false,
+          "four": true
+        }
+      },
+      "granite": {
+        "documents": 96,
+        "targets": 7578,
+        "primary": "fitpredict4",
+        "passes_margin": true,
+        "rate_passes": {
+          "three": false,
+          "four": true
+        }
+      }
+    },
+    "sideinfo_fresh_records": 240,
+    "shared_subset": 3024,
+    "pretrained_gloo": {
+      "olmoe": {
+        "shadow_eligible": [
+          "grouped_bf16",
+          "rotated2",
+          "p3_ordinary",
+          "shared32_p3_stateless",
+          "fit4_ordinary",
+          "shared32_fit4_single",
+          "shared32_single_owner"
+        ],
+        "shadow_rejected": [],
+        "two_rank_joint": {
+          "model": "olmoe",
+          "scope": "pretrained BF16 model with two rank-private expert shards and live routing",
+          "backend": "gloo",
+          "targets": 16,
+          "rank_max_timing_repeats_per_arm": 0,
+          "gate_cells": 84,
+          "application_bytes": {
+            "bf16_bf16": 2367688,
+            "fp8_fp8": 1210504
+          },
+          "report_sha256": "a153350424bd5862e3de4f3e5575c0d3e2cdf89ff2a8711d856525487fe3142f",
+          "gate_sha256": "172e0be7a31338585a1d613476a0d94831edd7828c08997fdbf4c2f7bb1114f0"
+        }
+      },
+      "granite": {
+        "shadow_eligible": [
+          "grouped_bf16",
+          "rotated2",
+          "p3_ordinary",
+          "shared32_p3_stateless",
+          "fit4_ordinary",
+          "shared32_fit4_single",
+          "shared32_single_owner",
+          "fit3_ordinary",
+          "shared32_fit3_single"
+        ],
+        "shadow_rejected": [],
+        "two_rank_joint": {
+          "model": "granite",
+          "scope": "pretrained BF16 model with two rank-private expert shards and live routing",
+          "backend": "gloo",
+          "targets": 16,
+          "rank_max_timing_repeats_per_arm": 12,
+          "gate_cells": 84,
+          "application_bytes": {
+            "bf16_bf16": 1790280,
+            "fp8_fp8": 921384
+          },
+          "report_sha256": "8b0ca37500d6ba1ed53a18c7d03a73cae820286bc49d2de8c5b30eb06d054a67",
+          "gate_sha256": "172e0be7a31338585a1d613476a0d94831edd7828c08997fdbf4c2f7bb1114f0"
+        }
+      }
+    },
+    "awake_granite_gloo": {
+      "model": "granite",
+      "scope": "pretrained BF16 model with two rank-private expert shards and live routing",
+      "backend": "gloo",
+      "targets": 16,
+      "rank_max_timing_repeats_per_arm": 12,
+      "gate_cells": 84,
+      "application_bytes": {
+        "bf16_bf16": 1790280,
+        "fp8_fp8": 921384
+      },
+      "report_sha256": "5239d9eb46cf848ae7ab0864eb8c36ce58a3dd2e38d15611534bc35ffada132f",
+      "gate_sha256": "172e0be7a31338585a1d613476a0d94831edd7828c08997fdbf4c2f7bb1114f0"
+    }
+  },
+  "passed": true
+}

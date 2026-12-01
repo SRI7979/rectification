@@ -1,0 +1,1132 @@
+{
+  "analysis": "exploratory, same articles within model/source, nominal paired 95% intervals",
+  "benefit": "ordinary NLL minus predictive NLL",
+  "weights": "unweighted least squares across aggregate rate contrasts",
+  "draws": 10000,
+  "results": {
+    "olmoe": {
+      "history": {
+        "widths": [
+          2,
+          3,
+          4
+        ],
+        "n_articles": 208,
+        "targets": 13104,
+        "positive_means_prediction_better": true,
+        "benefit_nats": [
+          0.09258419645278522,
+          0.0438830853099045,
+          0.008571492340483624
+        ],
+        "benefit_article_CI95": [
+          [
+            0.07913475633083024,
+            0.10577886892203235
+          ],
+          [
+            0.03439516985854352,
+            0.053541069112902254
+          ],
+          [
+            0.0037025990929970575,
+            0.013221786407807072
+          ]
+        ],
+        "coefficient": 0.09760884845858843,
+        "coefficient_CI95": [
+          0.08456469242814207,
+          0.11029569954000137
+        ],
+        "predicted": [
+          0.09760884845858843,
+          0.024402212114647107,
+          0.006100553028661777
+        ],
+        "errors": [
+          -0.00502465200580321,
+          0.019480873195257393,
+          0.002470939311821847
+        ],
+        "errors_CI95": [
+          [
+            -0.007395369680907641,
+            -0.0027104187706973575
+          ],
+          [
+            0.010177263534665677,
+            0.029084547025005257
+          ],
+          [
+            -0.0022963683362537445,
+            0.007081104660109192
+          ]
+        ],
+        "RMSE": 0.011702664786446815,
+        "leave_one_width_out": [
+          0.1732741963106839,
+          0.023189395106382057,
+          0.006091468692956549
+        ],
+        "decrease_per_additional_bit": [
+          2.1097923220063284,
+          5.119655197338544
+        ],
+        "adjacent_excess_over_fourfold": [
+          0.020737036196708195,
+          -0.002399278986992501
+        ],
+        "adjacent_excess_CI95": [
+          [
+            0.010875447766866513,
+            0.030919439603604295
+          ],
+          [
+            -0.008026632088776428,
+            0.002878116276148326
+          ]
+        ],
+        "damage_reference": "native",
+        "ordinary_excess_nll_fit": {
+          "observed": [
+            0.14365009767128303,
+            0.06431966747025382,
+            0.01031727821779308
+          ],
+          "coefficient": 0.15038813250340435,
+          "predicted": [
+            0.15038813250340435,
+            0.03759703312585109,
+            0.009399258281462772
+          ],
+          "leave_one_width_out": [
+            0.25185500997534904,
+            0.03593336717444858,
+            0.00939588320816744
+          ]
+        },
+        "predictive_excess_nll_fit": {
+          "observed": [
+            0.051065901218497786,
+            0.020436582160349322,
+            0.001745785877309454
+          ],
+          "coefficient": 0.052779284044815904,
+          "predicted": [
+            0.052779284044815904,
+            0.013194821011203976,
+            0.003298705252800994
+          ],
+          "leave_one_width_out": [
+            0.07858081366466518,
+            0.012743972068066522,
+            0.0033044145152108895
+          ]
+        }
+      },
+      "matched": {
+        "widths": [
+          2,
+          3,
+          4
+        ],
+        "n_articles": 12,
+        "targets": 564,
+        "positive_means_prediction_better": true,
+        "benefit_nats": [
+          0.18232601556876135,
+          0.06875725194056785,
+          0.01960712740878828
+        ],
+        "benefit_article_CI95": [
+          [
+            0.1016680676165254,
+            0.2881478917055031
+          ],
+          [
+            0.021653838036235,
+            0.11895464780353224
+          ],
+          [
+            0.0024161624104824487,
+            0.03594045877648007
+          ]
+        ],
+        "coefficient": 0.18824043277780167,
+        "coefficient_CI95": [
+          0.11560136127816638,
+          0.28501826744797026
+        ],
+        "predicted": [
+          0.18824043277780167,
+          0.04706010819445042,
+          0.011765027048612604
+        ],
+        "errors": [
+          -0.005914417209040318,
+          0.021697143746117434,
+          0.007842100360175675
+        ],
+        "errors_CI95": [
+          [
+            -0.021259201704962354,
+            0.00854348884884209
+          ],
+          [
+            -0.0332388439500115,
+            0.08031210454148266
+          ],
+          [
+            -0.011947913841319772,
+            0.02624209158350539
+          ]
+        ],
+        "RMSE": 0.013750695930525875,
+        "leave_one_width_out": [
+          0.27730459780805616,
+          0.045709313253057895,
+          0.01173619579728843
+        ],
+        "decrease_per_additional_bit": [
+          2.6517350595448415,
+          3.5067478528114
+        ],
+        "adjacent_excess_over_fourfold": [
+          0.023175748048377513,
+          0.0024178144236463167
+        ],
+        "adjacent_excess_CI95": [
+          [
+            -0.035462217790269764,
+            0.08558065894518965
+          ],
+          [
+            -0.01368635251205799,
+            0.019468468220153894
+          ]
+        ],
+        "damage_reference": "FP8 dispatch, grouped BF16 return (sealed identical development inputs)",
+        "ordinary_excess_nll_fit": {
+          "observed": [
+            0.275604638824704,
+            0.07801454104186381,
+            0.024054754213806016
+          ],
+          "coefficient": 0.27814137081767176,
+          "predicted": [
+            0.27814137081767176,
+            0.06953534270441794,
+            0.017383835676104485
+          ],
+          "leave_one_width_out": [
+            0.3163415702411871,
+            0.06900745487018006,
+            0.017359310240304113
+          ]
+        },
+        "predictive_excess_nll_fit": {
+          "observed": [
+            0.09327862325594265,
+            0.009257289101295968,
+            0.004447626805017736
+          ],
+          "coefficient": 0.08990093803987012,
+          "predicted": [
+            0.08990093803987012,
+            0.02247523450996753,
+            0.0056188086274918825
+          ],
+          "leave_one_width_out": [
+            0.03903697243313092,
+            0.02329814161712218,
+            0.005623114443015685
+          ]
+        },
+        "explained_energy_fourfold_fit": {
+          "coefficient": 0.27304315077870284,
+          "predicted": [
+            0.18838546051028335,
+            0.045948502812155026,
+            0.011424183656571427
+          ],
+          "errors": [
+            -0.006059444941521996,
+            0.022808749128412825,
+            0.008182943752216853
+          ],
+          "leave_one_width_out": [
+            0.28431121405819026,
+            0.04459656960113613,
+            0.011395780404393515
+          ]
+        },
+        "uncentered_explained_signal_fraction": [
+          0.6899475777840214,
+          0.6731317402558918,
+          0.6694434120901599
+        ],
+        "changed_route_fraction": [
+          0.4613715277777778,
+          0.2877604166666667,
+          0.17838541666666666
+        ],
+        "return_SSE_reduction_per_target": [
+          2.420505114530049,
+          0.7987270787038755,
+          0.21010694665314944
+        ],
+        "empirical_energy_coefficient": 0.0764963120319203,
+        "energy_leave_one_width_out": [
+          0.20949919930655475,
+          0.06027208420074416,
+          0.01604838860976099
+        ],
+        "energy_model_residual": [
+          -0.00283369894718824,
+          0.007657576099692032,
+          0.0035347208575349266
+        ]
+      },
+      "wp1": {
+        "widths": [
+          3,
+          4
+        ],
+        "n_articles": 64,
+        "targets": 4032,
+        "positive_means_prediction_better": true,
+        "benefit_nats": [
+          0.0410643264295547,
+          0.013514368515713434
+        ],
+        "benefit_article_CI95": [
+          [
+            0.02127215014251134,
+            0.05981470390184138
+          ],
+          [
+            0.002456962634991554,
+            0.024690865053587717
+          ]
+        ],
+        "coefficient": 0.1673145169260539,
+        "coefficient_CI95": [
+          0.09233570317676866,
+          0.2392078293781201
+        ],
+        "predicted": [
+          0.041828629231513474,
+          0.010457157307878369
+        ],
+        "errors": [
+          -0.0007643028019587716,
+          0.0030572112078350658
+        ],
+        "errors_CI95": [
+          [
+            -0.0035700822980527687,
+            0.002023548888128755
+          ],
+          [
+            -0.00809419555251503,
+            0.014280329192211066
+          ]
+        ],
+        "RMSE": 0.0022283064356585216,
+        "leave_one_width_out": [
+          0.05405747406285374,
+          0.010266081607388676
+        ],
+        "decrease_per_additional_bit": [
+          3.038567905101031
+        ],
+        "adjacent_excess_over_fourfold": [
+          0.0032482869083247587
+        ],
+        "adjacent_excess_CI95": [
+          [
+            -0.00860008277454722,
+            0.01517284976672426
+          ]
+        ],
+        "damage_reference": "fp8_fp8",
+        "ordinary_excess_nll_fit": {
+          "observed": [
+            0.06060964912376235,
+            0.019872267351986453
+          ],
+          "coefficient": 0.2468808130325043,
+          "predicted": [
+            0.06172020325812608,
+            0.01543005081453152
+          ],
+          "leave_one_width_out": [
+            0.07948906940794581,
+            0.015152412280940587
+          ]
+        },
+        "predictive_excess_nll_fit": {
+          "observed": [
+            0.019545322694207643,
+            0.0063578988362730186
+          ],
+          "coefficient": 0.07956629610645044,
+          "predicted": [
+            0.01989157402661261,
+            0.0049728935066531525
+          ],
+          "leave_one_width_out": [
+            0.025431595345092074,
+            0.004886330673551911
+          ]
+        },
+        "explained_energy_fourfold_fit": {
+          "coefficient": 0.27001510673555135,
+          "predicted": [
+            0.04184034987542149,
+            0.010389049702504958
+          ],
+          "errors": [
+            -0.0007760234458667886,
+            0.0031253188132084764
+          ],
+          "leave_one_width_out": [
+            0.0544271057733503,
+            0.010196361396278456
+          ]
+        },
+        "uncentered_explained_signal_fraction": [
+          0.6198223555898935,
+          0.6156129456966914
+        ],
+        "changed_route_fraction": [
+          0.27825927734375,
+          0.180267333984375
+        ],
+        "return_SSE_reduction_per_target": [
+          0.24851417802353612,
+          0.20083866435651343
+        ],
+        "empirical_energy_coefficient": 0.1265411245489202,
+        "energy_leave_one_width_out": [
+          0.01672243835095371,
+          0.033186454545183174
+        ],
+        "energy_model_residual": [
+          0.009617062876105892,
+          -0.01189998192486291
+        ]
+      }
+    },
+    "granite": {
+      "history": {
+        "widths": [
+          2,
+          3,
+          4
+        ],
+        "n_articles": 96,
+        "targets": 7578,
+        "positive_means_prediction_better": true,
+        "benefit_nats": [
+          0.07637178014680204,
+          0.029544163266248986,
+          0.020726065098806
+        ],
+        "benefit_article_CI95": [
+          [
+            0.053842934258345895,
+            0.09942647090688936
+          ],
+          [
+            0.012511760668021446,
+            0.04776038803751698
+          ],
+          [
+            0.01292859227130712,
+            0.028496932135206546
+          ]
+        ],
+        "coefficient": 0.0797568469164914,
+        "coefficient_CI95": [
+          0.05792197183549291,
+          0.10269900822164184
+        ],
+        "predicted": [
+          0.0797568469164914,
+          0.01993921172912285,
+          0.004984802932280713
+        ],
+        "errors": [
+          -0.00338506676968936,
+          0.009604951537126136,
+          0.015741262166525286
+        ],
+        "errors_CI95": [
+          [
+            -0.007645642604262572,
+            0.0007163557721572076
+          ],
+          [
+            -0.006670488384419056,
+            0.026428654199777513
+          ],
+          [
+            0.0076544131032780585,
+            0.023784784078197393
+          ]
+        ],
+        "RMSE": 0.010824372278352175,
+        "leave_one_width_out": [
+          0.13073197003651948,
+          0.01934123809257025,
+          0.004926930644903782
+        ],
+        "decrease_per_additional_bit": [
+          2.5850039975255807,
+          1.4254593491531098
+        ],
+        "adjacent_excess_over_fourfold": [
+          0.010451218229548476,
+          0.013340024282243753
+        ],
+        "adjacent_excess_CI95": [
+          [
+            -0.006844037659854538,
+            0.028326333132150296
+          ],
+          [
+            0.00438125864978005,
+            0.0221343472569773
+          ]
+        ],
+        "damage_reference": "native",
+        "ordinary_excess_nll_fit": {
+          "observed": [
+            0.21359753252313218,
+            0.06560927845587355,
+            0.026947406615059503
+          ],
+          "coefficient": 0.21725685220856666,
+          "predicted": [
+            0.21725685220856666,
+            0.054314213052141666,
+            0.013578553263035417
+          ],
+          "leave_one_width_out": [
+            0.272361901589227,
+            0.053611018318835406,
+            0.013529403066888268
+          ]
+        },
+        "predictive_excess_nll_fit": {
+          "observed": [
+            0.13722575237633014,
+            0.03606511518962456,
+            0.006221341516253503
+          ],
+          "coefficient": 0.13750000529207523,
+          "predicted": [
+            0.13750000529207523,
+            0.03437500132301881,
+            0.008593750330754702
+          ],
+          "leave_one_width_out": [
+            0.14162993155270753,
+            0.034269780226265145,
+            0.008602472421984487
+          ]
+        }
+      },
+      "matched": {
+        "widths": [
+          2,
+          3,
+          4
+        ],
+        "n_articles": 12,
+        "targets": 709,
+        "positive_means_prediction_better": true,
+        "benefit_nats": [
+          0.08461565761835997,
+          0.04892509900712015,
+          0.023841904531016315
+        ],
+        "benefit_article_CI95": [
+          [
+            0.028687078510435646,
+            0.14634005900474287
+          ],
+          [
+            0.005330410591953137,
+            0.0870634814579909
+          ],
+          [
+            -0.01899475805725973,
+            0.06226304162263988
+          ]
+        ],
+        "coefficient": 0.0922134987518392,
+        "coefficient_CI95": [
+          0.036551976172793425,
+          0.15190890654736489
+        ],
+        "predicted": [
+          0.0922134987518392,
+          0.0230533746879598,
+          0.00576334367198995
+        ],
+        "errors": [
+          -0.007597841133479236,
+          0.02587172431916035,
+          0.018078560859026364
+        ],
+        "errors_CI95": [
+          [
+            -0.016913010034630426,
+            0.002736313137716016
+          ],
+          [
+            -0.014543022075717857,
+            0.061467823447664056
+          ],
+          [
+            -0.024703027392910717,
+            0.05585357964877714
+          ]
+        ],
+        "RMSE": 0.018743066912592348,
+        "leave_one_width_out": [
+          0.20662804758540887,
+          0.02144268367976305,
+          0.005696878374714118
+        ],
+        "decrease_per_additional_bit": [
+          1.7294938453991828,
+          2.0520633720126136
+        ],
+        "adjacent_excess_over_fourfold": [
+          0.02777118460253016,
+          0.011610629779236277
+        ],
+        "adjacent_excess_CI95": [
+          [
+            -0.015165633691509259,
+            0.06569900602223784
+          ],
+          [
+            -0.03282476443535526,
+            0.05008049983609598
+          ]
+        ],
+        "damage_reference": "FP8 dispatch, grouped BF16 return (sealed identical development inputs)",
+        "ordinary_excess_nll_fit": {
+          "observed": [
+            0.35964936579868023,
+            0.08915084645607421,
+            0.030814403509420527
+          ],
+          "coefficient": 0.3599594222483576,
+          "predicted": [
+            0.3599594222483576,
+            0.0899898555620894,
+            0.02249746389052235
+          ],
+          "leave_one_width_out": [
+            0.3646285076082046,
+            0.09004208959203587,
+            0.02246688690662934
+          ]
+        },
+        "predictive_excess_nll_fit": {
+          "observed": [
+            0.27503370818032025,
+            0.04022574744895406,
+            0.006972498978404215
+          ],
+          "coefficient": 0.2677459234965184,
+          "predicted": [
+            0.2677459234965184,
+            0.0669364808741296,
+            0.0167341202185324
+          ],
+          "leave_one_width_out": [
+            0.15800046002279572,
+            0.06859940591227282,
+            0.01677000853191522
+          ]
+        },
+        "explained_energy_fourfold_fit": {
+          "coefficient": 0.09337271554991736,
+          "predicted": [
+            0.09221448370407137,
+            0.023083810084015728,
+            0.0057644366525383016
+          ],
+          "errors": [
+            -0.007598826085711399,
+            0.025841288923104423,
+            0.018077467878478012
+          ],
+          "leave_one_width_out": [
+            0.20635991120325242,
+            0.021470799875413053,
+            0.005697961831464875
+          ]
+        },
+        "uncentered_explained_signal_fraction": [
+          0.9875956071425727,
+          0.9888888824990871,
+          0.9877723476008989
+        ],
+        "changed_route_fraction": [
+          0.52999306518724,
+          0.3040915395284327,
+          0.18284789644012944
+        ],
+        "return_SSE_reduction_per_target": [
+          6023.0307842663415,
+          2287.49162405566,
+          1042.321624613509
+        ],
+        "empirical_energy_coefficient": 1.517537149025969e-05,
+        "energy_leave_one_width_out": [
+          0.1303597321473466,
+          0.03272325017281462,
+          0.015607597097312536
+        ],
+        "energy_model_residual": [
+          -0.006786072030151927,
+          0.014211563831218056,
+          0.00802428666517531
+        ]
+      },
+      "wp1": {
+        "widths": [
+          3,
+          4
+        ],
+        "n_articles": 64,
+        "targets": 4933,
+        "positive_means_prediction_better": true,
+        "benefit_nats": [
+          0.010746836056909488,
+          0.02677990356288302
+        ],
+        "benefit_article_CI95": [
+          [
+            -0.00875421297047665,
+            0.030114295537005176
+          ],
+          [
+            0.016025968137456322,
+            0.03801187356682285
+          ]
+        ],
+        "coefficient": 0.06566329203813738,
+        "coefficient_CI95": [
+          0.0,
+          0.13857079258096258
+        ],
+        "predicted": [
+          0.016415823009534345,
+          0.004103955752383586
+        ],
+        "errors": [
+          -0.005668986952624857,
+          0.022675947810499433
+        ],
+        "errors_CI95": [
+          [
+            -0.009530171071717839,
+            -0.0028001117261657127
+          ],
+          [
+            0.011200446904662858,
+            0.034004509995627465
+          ]
+        ],
+        "RMSE": 0.0165277951066306,
+        "leave_one_width_out": [
+          0.10711961425153207,
+          0.002686709014227372
+        ],
+        "decrease_per_additional_bit": [
+          0.40130226875815256
+        ],
+        "adjacent_excess_over_fourfold": [
+          0.024093194548655647
+        ],
+        "adjacent_excess_CI95": [
+          [
+            0.011900474836204286,
+            0.036216239853484204
+          ]
+        ],
+        "damage_reference": "fp8_fp8",
+        "ordinary_excess_nll_fit": {
+          "observed": [
+            0.06412613445803994,
+            0.04053462000224483
+          ],
+          "coefficient": 0.2795662661970867,
+          "predicted": [
+            0.06989156654927167,
+            0.017472891637317918
+          ],
+          "leave_one_width_out": [
+            0.16213848000897932,
+            0.016031533614509985
+          ]
+        },
+        "predictive_excess_nll_fit": {
+          "observed": [
+            0.053379298401130454,
+            0.013754716439361811
+          ],
+          "coefficient": 0.21390297415894932,
+          "predicted": [
+            0.05347574353973733,
+            0.013368935884934333
+          ],
+          "leave_one_width_out": [
+            0.055018865757447244,
+            0.013344824600282613
+          ]
+        },
+        "explained_energy_fourfold_fit": {
+          "coefficient": 0.06607816267453147,
+          "predicted": [
+            0.016415303145909856,
+            0.004103337593763931
+          ],
+          "errors": [
+            -0.005668467089000368,
+            0.022676565969119086
+          ],
+          "leave_one_width_out": [
+            0.1071323587586459,
+            0.0026863894022768715
+          ]
+        },
+        "uncentered_explained_signal_fraction": [
+          0.993690047149983,
+          0.9935718373950446
+        ],
+        "changed_route_fraction": [
+          0.2977536521913148,
+          0.18278467080248148
+        ],
+        "return_SSE_reduction_per_target": [
+          1681.9875833294566,
+          997.8099546112304
+        ],
+        "empirical_energy_coefficient": 1.1712609597553355e-05,
+        "energy_leave_one_width_out": [
+          0.04514232902504914,
+          0.006375374054148878
+        ],
+        "energy_model_residual": [
+          -0.00895362785456068,
+          0.015092945111969245
+        ]
+      }
+    }
+  },
+  "inputs": {
+    "phase6/quality/results/olmoe/confirmation/batch000-rotated2.json": "ac97fdaa3c739fc614ce93b55f24402a6f12a910145ee318c369c90cc4a85509",
+    "phase6/quality/results/olmoe/confirmation/batch001-rotated2.json": "f558fc18831ecb69c287bf727e8cb5d5398379e0046d596420cf4ad25f3f0096",
+    "phase6/quality/results/olmoe/confirmation/batch002-rotated2.json": "1483b21844bd0b6a4c5b08ff624f989ac460dfa3ceca9766baf5362f0671b7a0",
+    "phase6/quality/results/olmoe/confirmation/batch003-rotated2.json": "c3aaebd7faad6a1db4cf71275d68b373add2c16fcf2083c4aafc14a40c03bd66",
+    "phase6/quality/results/olmoe/confirmation/batch004-rotated2.json": "3a38a46778f8441c2deeef882c3ea57ea8674e5d9d8091c6b92009230fac1b2d",
+    "phase6/quality/results/olmoe/confirmation/batch005-rotated2.json": "d72a15efaee3697b3cfd08248eeef3e77763946fa1560fa816dc4b68b7355602",
+    "phase6/quality/results/olmoe/confirmation/batch006-rotated2.json": "239573d511f489bafbe761d32aca4099eb5d29ac339e3224c1fb12126ef4a500",
+    "phase6/quality/results/olmoe/confirmation/batch007-rotated2.json": "6c81f226d9394d015bca31a2c376a96f12b5db84aae0ee3604f5859388983bf9",
+    "phase6/quality/results/olmoe/confirmation/batch008-rotated2.json": "6e97f5bf7ec9fbe439442aa2491963f528d7cfea1fa5c5bf8305a12e9d81024e",
+    "phase6/quality/results/olmoe/confirmation/batch009-rotated2.json": "b75f4f3be1a29b5bf4f73f9db89748928209c7be91e0dbcc52e7d0ec58e0586a",
+    "phase6/quality/results/olmoe/confirmation/batch010-rotated2.json": "39ed4f8ed4bb91bfb5a9f40d0e42531a5c252a2745a4dfa7c98c68bdb44b13e2",
+    "phase6/quality/results/olmoe/confirmation/batch011-rotated2.json": "1dbb25546c2b3714cafbe89c0350d1feb7fdc06f252476946764c3703cdc9e8f",
+    "phase6/quality/results/olmoe/confirmation/batch012-rotated2.json": "7956ba60ffff5329423d5cc2aafda063570959a87f4d3616c83e689d3dbbfce4",
+    "phase6/quality/results/olmoe/confirmation/batch013-rotated2.json": "214c968a9035ad23e419d47ce66ef847e576fbaabc06e9a30848b1e46fa47e89",
+    "phase6/quality/results/olmoe/confirmation/batch014-rotated2.json": "ee1b56f3f0ffe13f5ab21cb79230cb40e3e80a030b6f9d14fe559730e609e031",
+    "phase6/quality/results/olmoe/confirmation/batch015-rotated2.json": "b4fac3f312adf71ec2caf196c99e9bf681f68b97982134ba8e4f5f391c8deb81",
+    "phase6/quality/results/olmoe/confirmation/batch016-rotated2.json": "93f4331e8e4a693486ae370f222cc4fbdfb031712951975d10062c1a9553b664",
+    "phase6/quality/results/olmoe/confirmation/batch017-rotated2.json": "57db64728b23b61acd4dd1967189d851f77abaa7887175228b68bdbac83863f1",
+    "phase6/quality/results/olmoe/confirmation/batch018-rotated2.json": "b48b2b06521d3c64eb464dbf7bab9ff13058c338d2c70b8b4b887dd1ba97249e",
+    "phase6/quality/results/olmoe/confirmation/batch019-rotated2.json": "db2fcb598ba3b02e8b2ef191c04367d844f02cae68d1eb9ddb58a9d8c29260e0",
+    "phase6/quality/results/olmoe/confirmation/batch020-rotated2.json": "0c0a59ea7b6c2880b7275ef0df10e024ac35829b427387c791e9c9a1519d30f0",
+    "phase6/quality/results/olmoe/confirmation/batch021-rotated2.json": "e070959fce232f78a55be5b5e68b07a10297664dff4b169a6f640db3df870bb2",
+    "phase6/quality/results/olmoe/confirmation/batch022-rotated2.json": "60afb8f4d9f4a76dbca5011daaa3cfdf461c115c49b6e7d3b17349041e28f7fd",
+    "phase6/quality/results/olmoe/confirmation/batch023-rotated2.json": "96b28e0219dc894a186d27ba937a38f04ba3ab5da0efc7c91eb70c5be815ea0e",
+    "phase6/quality/results/olmoe/confirmation/batch024-rotated2.json": "8fc9682d2502eaf4f97b5d25a21adc55bf0c78333a17e29df81f5bcac4b1c288",
+    "phase6/quality/results/olmoe/confirmation/batch025-rotated2.json": "b99d8c76be106337c300647a7b51ad8086bb1db981c31c577bd5aac9145fd4f4",
+    "phase6/quality/results/olmoe/confirmation/batch000-native.json": "5fd83619d3f4695278082718e95bc7d01cb3d34ccf58ec745fab5628712b5e1c",
+    "phase6/quality/results/olmoe/confirmation/batch001-native.json": "019d5082bf5a483472939345ed988daa1777b018cd7d5dcd58d9bd88f97265ed",
+    "phase6/quality/results/olmoe/confirmation/batch002-native.json": "a15414d30e648c042564f9e536638ab40df143e2672aee5ddcec8de4d3b1a306",
+    "phase6/quality/results/olmoe/confirmation/batch003-native.json": "4e3582d456b8e229cd17b00999c2ac0c1b7de1836e4f3e325eb96672f6ac1734",
+    "phase6/quality/results/olmoe/confirmation/batch004-native.json": "c6beee9e6b504505efcce5610d901329bb2b35ec2f8f785c418d50c05e53570d",
+    "phase6/quality/results/olmoe/confirmation/batch005-native.json": "f44b0c68ab2fbfb744d43ac5869f0b05a87cc19ce60a186b5245cb3109bd115f",
+    "phase6/quality/results/olmoe/confirmation/batch006-native.json": "587b71bddfb9554a739b3b3cc221a8a4d03d8e0d932827f37adaa01c1bea357e",
+    "phase6/quality/results/olmoe/confirmation/batch007-native.json": "9e34de92a400beab7be1aceda4eb025adf0f0fba66eba15e8b05175733d05869",
+    "phase6/quality/results/olmoe/confirmation/batch008-native.json": "d4e391ae84c256cd6e72126705418286706e2d5d53f2ac7dd13832dad3485c75",
+    "phase6/quality/results/olmoe/confirmation/batch009-native.json": "8b97f5db121466b588abdc28ebd7fae9a551ff2f35bcc7ebd0deb7c7ac0076c4",
+    "phase6/quality/results/olmoe/confirmation/batch010-native.json": "33b2a5a86a5b5846d1f3eb152a80487d1023bec76a2e95e0f38d79bb438c0552",
+    "phase6/quality/results/olmoe/confirmation/batch011-native.json": "9fd699b62006b48a68a999f06ed1ad71a5bf4f062565230ebdfeaf4e89fda494",
+    "phase6/quality/results/olmoe/confirmation/batch012-native.json": "ae18400091b888abb0fd6db60b9422e4de5c2e7221f531284cb0d4845249e5ef",
+    "phase6/quality/results/olmoe/confirmation/batch013-native.json": "b682ce6abf228001d03d4fc384cec451f91efcb1cc3eed3e5e9d650274126a68",
+    "phase6/quality/results/olmoe/confirmation/batch014-native.json": "b3f5f2d5ccf3c7c6049882d766d88e2e025c4915230664d813a7bd3d2fcc3ec0",
+    "phase6/quality/results/olmoe/confirmation/batch015-native.json": "962afac3a262dfec779a081bd400f2d6a26191e0463ebf48c7d56030c3034b51",
+    "phase6/quality/results/olmoe/confirmation/batch016-native.json": "b4dc625b2c09a9b419939f937a3f3ba8d499d080c70e8ed54f253a51fcf5cb50",
+    "phase6/quality/results/olmoe/confirmation/batch017-native.json": "1ea4fe1946b25b08d19fe6e0bd783ed4cdc974a77317819471c4d91d5134a00f",
+    "phase6/quality/results/olmoe/confirmation/batch018-native.json": "c45f58d11f596ef73395b6325211d09ed90d0cfb29854847faf04353291bf457",
+    "phase6/quality/results/olmoe/confirmation/batch019-native.json": "058e75a66d0ed308118cf9f71e9abcc657966db67289b354a424e0bd04001fc0",
+    "phase6/quality/results/olmoe/confirmation/batch020-native.json": "27b8c4ca649c9dd7009e726160aa08eb3a7508b3d82756e6d2640208cc56467d",
+    "phase6/quality/results/olmoe/confirmation/batch021-native.json": "89626a5e376ac9b8c61cd9032fbc5236ce3da1de35ee620f869204dab0ff4a33",
+    "phase6/quality/results/olmoe/confirmation/batch022-native.json": "c8c2c378dd6c5c5db6b6e62c75861d93c86f686b20a24bddd0da0a9563f9209d",
+    "phase6/quality/results/olmoe/confirmation/batch023-native.json": "f4f0b88ece499a8b4e49df0f4bf2e650d0bf7f9354df48b2a570ef055dee3e1a",
+    "phase6/quality/results/olmoe/confirmation/batch024-native.json": "8a8165fbb52f50233986f8163c46fc1006dca490187139cc55bd1982bc710b9f",
+    "phase6/quality/results/olmoe/confirmation/batch025-native.json": "67168416554f0b18281c3c8797e920b68491296922b754282a313c54245e5f10",
+    "phase6/quality/results/olmoe/confirmation/batch000-predictive2.json": "6a687c3a691f02ac60a25a83e4b28b1f4cf1a500d895ae699a5e79f2b6493818",
+    "phase6/quality/results/olmoe/confirmation/batch001-predictive2.json": "40c81d4cda4b346ea36221e956961ca691d8581b08a9f4978f9bd464d754bf18",
+    "phase6/quality/results/olmoe/confirmation/batch002-predictive2.json": "ecf5e91169d14d9040d6d0152a4895662f0f959f1907a61d42791f11541fa5ec",
+    "phase6/quality/results/olmoe/confirmation/batch003-predictive2.json": "2ff38db38303dd3a2fb9d4413755e29bea14ac88700ca9e173d9876f4bc477a9",
+    "phase6/quality/results/olmoe/confirmation/batch004-predictive2.json": "d54957a7fb438c0102ae3aa68967afc786a9c8bf8222c0ad097aec9046ebe7af",
+    "phase6/quality/results/olmoe/confirmation/batch005-predictive2.json": "bbddc21a0931317ca15efeada450a9e6cd99318f01ae2119abe690cc688e4bfa",
+    "phase6/quality/results/olmoe/confirmation/batch006-predictive2.json": "c0c5d5dab4ed0409626a0a5d02fbcec1a8ed75a86f17a3effbfb37ea9bb8c959",
+    "phase6/quality/results/olmoe/confirmation/batch007-predictive2.json": "d2aaaeadf3910f59722b22a5389dc2503cf895bb5237e41fc3f17bdfe9d48ed2",
+    "phase6/quality/results/olmoe/confirmation/batch008-predictive2.json": "7500cd3ad8361f667a060181b22e6b3df5ef2f28705b4f67bff1039fa442e132",
+    "phase6/quality/results/olmoe/confirmation/batch009-predictive2.json": "89670677e3780d666de61f2a6e3e8e7f9a666ce09e6ca0215001f484dbcf1649",
+    "phase6/quality/results/olmoe/confirmation/batch010-predictive2.json": "85d6e26e1981512f4aca6cefaf877b5dab751aeea2e7773c094a820e937101d8",
+    "phase6/quality/results/olmoe/confirmation/batch011-predictive2.json": "bab8f475eb227812b075ed9d2be8c3f9daa97e08c2928f4cad1c781fdd165057",
+    "phase6/quality/results/olmoe/confirmation/batch012-predictive2.json": "a0ef531632a3843c8bea55a7b2808e3ca8a31a5add26f879fc9a4a9ae1734324",
+    "phase6/quality/results/olmoe/confirmation/batch013-predictive2.json": "6e2ef470d15f4aa20a0c1b5597f29cfd522562facda613f370aa246f530f09dd",
+    "phase6/quality/results/olmoe/confirmation/batch014-predictive2.json": "bc48b2c22f77ed368bf8a0512f664ccf1afa98a15f3f8c2d6247765fd77366e6",
+    "phase6/quality/results/olmoe/confirmation/batch015-predictive2.json": "024eb8c5033a33d61658386f9a257776bb9244a931bf8262c795dfaf7e78e245",
+    "phase6/quality/results/olmoe/confirmation/batch016-predictive2.json": "e53b23da0ee7d1b76504ad7c11d88a8683f601fd8052090a16e6844293816bb3",
+    "phase6/quality/results/olmoe/confirmation/batch017-predictive2.json": "88799e71ce1f4778f82a0c42e88100913fe6104bebd4caa5322c44053600da7c",
+    "phase6/quality/results/olmoe/confirmation/batch018-predictive2.json": "863e25faf9b2d51a68a7fe3af5ca6740f3a333021045f206bcfaf55cb28c5014",
+    "phase6/quality/results/olmoe/confirmation/batch019-predictive2.json": "9fefd8506b319ae0d02c182fb4a3d83ca5ffa3e948bfdb96d535dfbcbedf2b3d",
+    "phase6/quality/results/olmoe/confirmation/batch020-predictive2.json": "174644c01034c736721819823b24f30ee00bcec9f7792a12d105f71ec181701b",
+    "phase6/quality/results/olmoe/confirmation/batch021-predictive2.json": "ad45c3c1eacd4064aac247e7d75376e888c71b28514cd21e12eac6493948c61f",
+    "phase6/quality/results/olmoe/confirmation/batch022-predictive2.json": "a41f3a31c264ebdb335a437c927a0bb7f2c3173dd9ae79bfca9095a1b423c3a3",
+    "phase6/quality/results/olmoe/confirmation/batch023-predictive2.json": "587e472376332b2f4954ea2da452b7b2cde39ec48d2f9f1bcd22f4f22e5fb596",
+    "phase6/quality/results/olmoe/confirmation/batch024-predictive2.json": "14de91a5aad26eb48a01fe3345a02afb8b365009fd46c1818f418455f35e25d6",
+    "phase6/quality/results/olmoe/confirmation/batch025-predictive2.json": "4edebacc2ef9e30816c03fa92783e1b430156218aa93951be212ba4e51cd7989",
+    "phase6/quality/results/olmoe/confirmation/batch000-p3ordinary3.json": "64267ebd7bb12bc17ec6fe968e908666fc582ff96afe68c61c8a1ac847ca2a7a",
+    "phase6/quality/results/olmoe/confirmation/batch001-p3ordinary3.json": "49d099503ba663fcd98f67fe5a0317f91ae74953c1b92c657287d835f6cffffc",
+    "phase6/quality/results/olmoe/confirmation/batch002-p3ordinary3.json": "01d89d130abe76d3d9c85d690ae959d021d752ed942d76ba77c8f44b43a4e4f7",
+    "phase6/quality/results/olmoe/confirmation/batch003-p3ordinary3.json": "9ccc2a39a3a1e178fada0eb6b4c7139ced90061b4e19b86b1ac2e1dc9f7dad28",
+    "phase6/quality/results/olmoe/confirmation/batch004-p3ordinary3.json": "e17ec3a4fdcc6e08bd04b9a2e10fb4e55fd46c65ce871e64d2113e96e1183154",
+    "phase6/quality/results/olmoe/confirmation/batch005-p3ordinary3.json": "65d2affdff97b91a72b673311915bf9926f029b65f3c08a97422985e5f931d9d",
+    "phase6/quality/results/olmoe/confirmation/batch006-p3ordinary3.json": "966a75e1f84c2ae0acc0dd48d0a09dd58d5d4646add73f66d65e1793d7f350a7",
+    "phase6/quality/results/olmoe/confirmation/batch007-p3ordinary3.json": "a1fda0ab348c04517102fd3ae026f025ce686a5ef59984647029e4b37d714469",
+    "phase6/quality/results/olmoe/confirmation/batch008-p3ordinary3.json": "854302513c3ee3417a28f76f3466f7fe00bcf7e03401f3ad9e63759a5a4c5a20",
+    "phase6/quality/results/olmoe/confirmation/batch009-p3ordinary3.json": "090c3fdd5454cc83614c40bc8d161ac15ccf23c9f1cb507a008d8dd86166254c",
+    "phase6/quality/results/olmoe/confirmation/batch010-p3ordinary3.json": "841b8f2dde95d77104c8002f1bca53c78fe6c3cbc20a8c824ebb88460d23ec94",
+    "phase6/quality/results/olmoe/confirmation/batch011-p3ordinary3.json": "abd36d9d80772b6d0f734988a1484a672086e9ac177734c07535220b8ded0c05",
+    "phase6/quality/results/olmoe/confirmation/batch012-p3ordinary3.json": "333011bbd5291fc6a9895cb4b7a0b410fece73cc8ba5570d7c528b8461bbcc2b",
+    "phase6/quality/results/olmoe/confirmation/batch013-p3ordinary3.json": "809abb27f79bcfad12478e36cec988f578587da7c712679bde48b9a8918d0e5b",
+    "phase6/quality/results/olmoe/confirmation/batch014-p3ordinary3.json": "cc449d28bf9e0dc0d4534819da4e9dd4d0490e114d352bdedc359b3d61e200b2",
+    "phase6/quality/results/olmoe/confirmation/batch015-p3ordinary3.json": "4b4bb2144ab5d9d0e31789c9ac9613b5448206f28df620000c8fae70025d8257",
+    "phase6/quality/results/olmoe/confirmation/batch016-p3ordinary3.json": "64a59980934c2a80e10024a5c570664b5ceba42ef468de3e74455ac38724fad1",
+    "phase6/quality/results/olmoe/confirmation/batch017-p3ordinary3.json": "10bdc2beab2dfaab85dae907dda7d812adc981ef0f8e50837b79f7fc54e363d4",
+    "phase6/quality/results/olmoe/confirmation/batch018-p3ordinary3.json": "7e3aa5d15b95e3b022b077072743f8378da79080eaba7ce0cf65bb85b0fa6191",
+    "phase6/quality/results/olmoe/confirmation/batch019-p3ordinary3.json": "538e6240cb1c71f82da3b8b30782971f5e629d397ee32b263e720e0abee0ca0f",
+    "phase6/quality/results/olmoe/confirmation/batch020-p3ordinary3.json": "69ff577f8fd1353c5c5b8eca85dfaca76ae492d389faf88cdf34773590459ffe",
+    "phase6/quality/results/olmoe/confirmation/batch021-p3ordinary3.json": "97388ce31aa9ab5ee561faf7fa300c294cbc204b22901864f9fc310b6f6df73e",
+    "phase6/quality/results/olmoe/confirmation/batch022-p3ordinary3.json": "972b119f46faae6c7cdd0339151d77e196e0c1cabe98139a1f7b9a3cdc5a2552",
+    "phase6/quality/results/olmoe/confirmation/batch023-p3ordinary3.json": "15c3d5d10d21884b8a083480fda026df532e0bb5241c961ebaf8830b2d020f0d",
+    "phase6/quality/results/olmoe/confirmation/batch024-p3ordinary3.json": "5297e5a73da2f9e4fa745ddcf32355868eb0c4ebad8aa924479e6d8d2111f642",
+    "phase6/quality/results/olmoe/confirmation/batch025-p3ordinary3.json": "97cc45b71a32087bf8c38996d32231858faf85b0ca494e98e7e2d3d8b4bd5ee3",
+    "phase6/quality/results/olmoe/confirmation/batch000-p3stateless3.json": "10d60db90131d412fb980f1fd00f335630089d39c26a563b4209f54bbc55e372",
+    "phase6/quality/results/olmoe/confirmation/batch001-p3stateless3.json": "82038a03cadfeefcef364edad88184628dde224f5ecc266bfdda1c96eb9bb6f0",
+    "phase6/quality/results/olmoe/confirmation/batch002-p3stateless3.json": "25854307ed6351d4308554597160da6453e36606abdf43cedc176cdee31c8baf",
+    "phase6/quality/results/olmoe/confirmation/batch003-p3stateless3.json": "483d087aa2722355b942266a2fe9495c9650255ac0071d8c56aba7e7fafa61d9",
+    "phase6/quality/results/olmoe/confirmation/batch004-p3stateless3.json": "c74fe9baf16e0c7d827115e4cde3bce418c47a62ad182a289753c4bc10f83f26",
+    "phase6/quality/results/olmoe/confirmation/batch005-p3stateless3.json": "fa84313ea576fa88aa1782e1ca7fe412162503c7cd4a63101825eaeed1806aee",
+    "phase6/quality/results/olmoe/confirmation/batch006-p3stateless3.json": "ed4b130af70ffe2a7e0949a5f2f792ef98fda1b4aa55c49d64e45cd0251be0ad",
+    "phase6/quality/results/olmoe/confirmation/batch007-p3stateless3.json": "25647cc3b9bbb8f2791b87caabb7b5fe5400293bf6ad74a7545b15698308cc59",
+    "phase6/quality/results/olmoe/confirmation/batch008-p3stateless3.json": "91c9aaccf6d9a0a3a85085ef180e240d126b763deac5067edff6fba953e126b6",
+    "phase6/quality/results/olmoe/confirmation/batch009-p3stateless3.json": "555c7bcad3cd419b9e0b5ded7c5df92200abe3ede1c9e06e744a8dd25c529bfd",
+    "phase6/quality/results/olmoe/confirmation/batch010-p3stateless3.json": "c90c39b28392b87847e4588e153c808d62967f5a7fc39f5e0968ae88bf95b2b2",
+    "phase6/quality/results/olmoe/confirmation/batch011-p3stateless3.json": "00136a77989a66a31a29fb0d3c12f681a6b86a606743d565bdfb141bf1c0e5e0",
+    "phase6/quality/results/olmoe/confirmation/batch012-p3stateless3.json": "b84b1580d20e32d57c92cad7c45bf1379989286867c6f1453d3a2f9195c891ee",
+    "phase6/quality/results/olmoe/confirmation/batch013-p3stateless3.json": "63e7f1209c6dd1d98a3be8df98b9bbc2b1d76578f1f1caf5bc9115554634588d",
+    "phase6/quality/results/olmoe/confirmation/batch014-p3stateless3.json": "9cfd6dea8febcbe242c33c711f5dcb641651211bc057f2608faaa5e9ecefabc7",
+    "phase6/quality/results/olmoe/confirmation/batch015-p3stateless3.json": "03bd7959f358229830152f6033f3fe6e600b916269ff6906f5479fadbf53d5c6",
+    "phase6/quality/results/olmoe/confirmation/batch016-p3stateless3.json": "79dfd554ed4a732d3bc5559032d6fe52709a2b098428479f138099bcaa1e01dc",
+    "phase6/quality/results/olmoe/confirmation/batch017-p3stateless3.json": "abb15cdc234cdf46859ab126d94ccee315eaa17de1a542c1cb13a999f7a5ec22",
+    "phase6/quality/results/olmoe/confirmation/batch018-p3stateless3.json": "01c096895d80feb463683a42619ecc55b6010be4a45a093a6ab0520d1cdf177e",
+    "phase6/quality/results/olmoe/confirmation/batch019-p3stateless3.json": "8e93c6cb58f87e05cd2ec8ffb13c14b71741c46f143005f5871e01f627c4bcae",
+    "phase6/quality/results/olmoe/confirmation/batch020-p3stateless3.json": "b4370155005c42bf991da876d7c30800d5232abe183a45d5914c8b68db966098",
+    "phase6/quality/results/olmoe/confirmation/batch021-p3stateless3.json": "5e423fd7ae31fac16563471d521435528a55f152ea7fe01d8e882d461ee8e132",
+    "phase6/quality/results/olmoe/confirmation/batch022-p3stateless3.json": "7ee8fece9eead7e020b78c1bb5bcf7dd91a8adaa177cd86c424d898424ce9d05",
+    "phase6/quality/results/olmoe/confirmation/batch023-p3stateless3.json": "62285c8cd999dbff459afe1322cd4e2f2b3411af30db2781b45fe06217693437",
+    "phase6/quality/results/olmoe/confirmation/batch024-p3stateless3.json": "4f1bc6ecac542ada27e08fa6bbb7cf0524b2b0420dcc9574d4571a799a494c10",
+    "phase6/quality/results/olmoe/confirmation/batch025-p3stateless3.json": "429530dd325db6aef40353235e48def363597ec8ddfec4f20e1df3cb5d1467c8",
+    "phase6/quality/results/olmoe/confirmation/batch000-fit4.json": "e8a2327567013b4339e96485754715d104d1a80e68f764c3069e0ee5b752a3db",
+    "phase6/quality/results/olmoe/confirmation/batch001-fit4.json": "90b484fa80e544e5a60010e72637e7ae9bf27ac4c58dcda76fc1657a2ae5873e",
+    "phase6/quality/results/olmoe/confirmation/batch002-fit4.json": "a7da88eae43b2fbe6052496781cf320d1db41a4761c312bc5402cdbc61f54e36",
+    "phase6/quality/results/olmoe/confirmation/batch003-fit4.json": "f63a49ea0f5da4781dc6ac166ffe46564d09d9b3e93d3915eb434d72d390bb6d",
+    "phase6/quality/results/olmoe/confirmation/batch004-fit4.json": "a885d65c3086dc037019a383ccbcbd363a6a564d7eab518895dae95244c5106d",
+    "phase6/quality/results/olmoe/confirmation/batch005-fit4.json": "bf0b9bd83033b376e1470fd214fb4b842bd5812fd6a2dbc5c0085f4973e583ac",
+    "phase6/quality/results/olmoe/confirmation/batch006-fit4.json": "f06ecbeeffbff470affd7e6e7108a12920c162cb5f2611bdfe850eb7bf405fee",
+    "phase6/quality/results/olmoe/confirmation/batch007-fit4.json": "792bb2c08ce16334c907b66bc63668ae7b4115793adcff29c3b4ef1bf3aa2d46",
+    "phase6/quality/results/olmoe/confirmation/batch008-fit4.json": "632308bd462902004e1cb71651a88741c3880aef9c783f7949aedace0ad7b85d",
+    "phase6/quality/results/olmoe/confirmation/batch009-fit4.json": "8c4d8e212c85af34aea2db17965512c8a3337ce04e926a98e156f8eed889119a",
+    "phase6/quality/results/olmoe/confirmation/batch010-fit4.json": "a4427de30c4bdf01ab4362179eb12d0ec839a0455f7a4c89486f47e3e01f9b2b",
+    "phase6/quality/results/olmoe/confirmation/batch011-fit4.json": "2f5e461c77e60c05a20e1bff401352b39f6b55beab998b44116ddea851268604",
+    "phase6/quality/results/olmoe/confirmation/batch012-fit4.json": "9bbc97cb294a0bd866ec43136134db29a54a2246de196d44ce7972343fa7b544",
+    "phase6/quality/results/olmoe/confirmation/batch013-fit4.json": "4c76cc15a9251d546462dd013a81543f1fd945c010bd5be34c106ca84b20deac",
+    "phase6/quality/results/olmoe/confirmation/batch014-fit4.json": "3525e70c31bb4cc4506c27d2e2eceeca5c3fd65ca0785114c119b6438ee06450",
+    "phase6/quality/results/olmoe/confirmation/batch015-fit4.json": "5061d4395326b295173d4f7e84a6d078e5b1b95d85a34cb81c6ceecf63ed0758",
+    "phase6/quality/results/olmoe/confirmation/batch016-fit4.json": "b316fe627a3ea8652159cbf76ea0e444edea1fe9dc1bbbe8d8314cbc374de286",
+    "phase6/quality/results/olmoe/confirmation/batch017-fit4.json": "7a672c28ee4a1a110b96818a037a9c9089bc212b0de5c757ba1b47f420fa2908",
+    "phase6/quality/results/olmoe/confirmation/batch018-fit4.json": "14f823e30ed0bae7ca54b3e5eac8ab7b53da8aa4a9ee114d999949ac5a620b94",
+    "phase6/quality/results/olmoe/confirmation/batch019-fit4.json": "9022a2291a52ba1d01c9cc1e95fc0e28b2009008bd7f1ec692bf001ac31bf43f",
+    "phase6/quality/results/olmoe/confirmation/batch020-fit4.json": "cc2af50af0f86d8f6e8edb94221ec1936fb58a2f01560c4e307128efff764d2b",
+    "phase6/quality/results/olmoe/confirmation/batch021-fit4.json": "93d98eefa1a714017fe05d4751e40afbe8e979ed8a06a2c53ff224dc5e0d1ebc",
+    "phase6/quality/results/olmoe/confirmation/batch022-fit4.json": "1b328fd1c2844aef96911611b3285edaf821d475432d070ff0e57ca9935bcb84",
+    "phase6/quality/results/olmoe/confirmation/batch023-fit4.json": "d13daf65f645e35478e9434ceaa6aae315ae6a4819c618b90aa8dfc66287c275",
+    "phase6/quality/results/olmoe/confirmation/batch024-fit4.json": "d0dd2c3d6985cba239f7d4d73f6947818c174566f507ec0432480a3ec539ee24",
+    "phase6/quality/results/olmoe/confirmation/batch025-fit4.json": "8aed38beee8f7b7c34fb29a9b30f4f56a3859343287fe3f6ebd977747ef51d2c",
+    "phase6/quality/results/olmoe/confirmation/batch000-fitpredict4.json": "ea3d7b428ed396241e05369d345a8b27474927a3b6d55f6222987e2d5d1b40b1",
+    "phase6/quality/results/olmoe/confirmation/batch001-fitpredict4.json": "1f8c3c8b732dab5d0b424ced799907d7a9fd9f9c10a58f70b1d3dacc214d1ee6",
+    "phase6/quality/results/olmoe/confirmation/batch002-fitpredict4.json": "8ccd10393024dcb06966cdf11e7613ba0ce6eacbf361af8002cdb681d3d14dc2",
+    "phase6/quality/results/olmoe/confirmation/batch003-fitpredict4.json": "4cc6b652d0071f30ca0f5fef5b1f314fac46ad31be3bbf89a32abfc7cefeb2c7",
+    "phase6/quality/results/olmoe/confirmation/batch004-fitpredict4.json": "65bc044da9c3259b8c47d3184417993b911967ecf6ce6e69a6318a1a96b57b7c",
+    "phase6/quality/results/olmoe/confirmation/batch005-fitpredict4.json": "8bfdaf7593345cb35ec16225354f8c1d28d8c57c5d42f0a04d840630280f360d",
+    "phase6/quality/results/olmoe/confirmation/batch006-fitpredict4.json": "22d3a51202a059d8332b74f6fb58c7af364a6e9d3aceca9200096af4e9ca3027",
+    "phase6/quality/results/olmoe/confirmation/batch007-fitpredict4.json": "fd0a444a651b244e2c3e914de280fb23c4b41c5d1b2c47ec2ed1bf516797942c",
+    "phase6/quality/results/olmoe/confirmation/batch008-fitpredict4.json": "95c908c29ecd4f36698011a96aa3446c334155c50e5b4520828aa51187d63ed7",
+    "phase6/quality/results/olmoe/confirmation/batch009-fitpredict4.json": "82433b56cd0f6007a909eb42f31e8cb19294dd943fa0d71b8cd96263e3f8c279",
+    "phase6/quality/results/olmoe/confirmation/batch010-fitpredict4.json": "353c69cd5b607bfeec1393d2b809fcfcb5d9c7f2f6817e8a1c550d0a3efe3ba3",
+    "phase6/quality/results/olmoe/confirmation/batch011-fitpredict4.json": "45e4806da333007d92eb615eba1991d867245fd876b16bf95f8c0455db82eaa5",
+    "phase6/quality/results/olmoe/confirmation/batch012-fitpredict4.json": "abc567a2770534340d5896d09a170ec4bc5885fa3273c05d59207c659a2892ee",
+    "phase6/quality/results/olmoe/confirmation/batch013-fitpredict4.json": "dd3d8d05fcf6c86e1bdefab2597e3f0dd19a8207d5520743f6ee32c5faf36e8e",
+    "phase6/quality/results/olmoe/confirmation/batch014-fitpredict4.json": "9c7392f03e9e3c031450b9eb3289a2ea8735d45d6661a1705aff8025df537d7b",
+    "phase6/quality/results/olmoe/confirmation/batch015-fitpredict4.json": "3594705f17d4a7ece85c66b2af0c416aece320fdab8eb1ca00a4c780f2c5672b",
+    "phase6/quality/results/olmoe/confirmation/batch016-fitpredict4.json": "7d73ded530ec69b6f8542bfdf28fc5a4c183bdd4b9e91012bbb7a8bd8f7051b4",
+    "phase6/quality/results/olmoe/confirmation/batch017-fitpredict4.json": "ca6af3577e4691e05d3ccf085953b3bb73b2dff65fbd622c77d1d54c07d2e751",
+    "phase6/quality/results/olmoe/confirmation/batch018-fitpredict4.json": "439e5339edd5f2e128a7880149a4dbb1e4c884cd0b3317b8a5bd290b36b98e40",
+    "phase6/quality/results/olmoe/confirmation/batch019-fitpredict4.json": "0ce8dcfda838b9d665a3394c759c212defce76f8555f86f11eb7fae483779e13",
+    "phase6/quality/results/olmoe/confirmation/batch020-fitpredict4.json": "a539c4a7beb11e487416bde8704b17233955f351eabf2ff7928e1ac55e53c601",
+    "phase6/quality/results/olmoe/confirmation/batch021-fitpredict4.json": "8d1336729f153d372c732a508f475c3bf64f57878d2f3e9cba3963aa24bab289",
+    "phase6/quality/results/olmoe/confirmation/batch022-fitpredict4.json": "f3eff659aa948cb9f92d6baa85c8ee0504ab9e6a9f31476d90b60be4b0f741c0",
+    "phase6/quality/results/olmoe/confirmation/batch023-fitpredict4.json": "b94ec26353fb847ed19ddd549acd1a6412a61ee7fa959681cb28b06d7e0fa516",
+    "phase6/quality/results/olmoe/confirmation/batch024-fitpredict4.json": "57604b1af18a2bb0a0127b5f95f6d3d71c04e089e777a38babb01f51adf7afc8",
+    "phase6/quality/results/olmoe/confirmation/batch025-fitpredict4.json": "50c3e5797d5c8fcf19980aca401f46ec566d65f11b5c86864ae08240dcffbc86",
+    "phase7/mechanism/matched/olmoe/batch00.json": "36f7e0f6cdc5a962b94bbbaee6a19c08851d22f27ca91f400417b19c2eaa4b83",
+    "phase7/mechanism/matched/olmoe/batch01.json": "6b1bb9cf4f225b93d4f2d13a04fa0aec2410a977e444e29951be75736e88bdfe",
+    "phase7/mechanism/matched/olmoe/batch02.json": "857d4762ffd17a105db837700c287ad654bdb6cbb5f8f47d0a64a2bbaad00166",
+    "phase6/sideinfo/results/dev-0.json": "8831aeb8d050e26bda8906bd1a88eae433788c9f04b3a581d1b79722d0b12add",
+    "phase6/sideinfo/results/dev-1.json": "a22afbfe31eac17c76c238bcee6d771df4c6a6202fb2b5194788bfd9c4733ef9",
+    "phase6/sideinfo/results/dev-2.json": "c7df0e368be61796026bdcb040b533591780f714d6ffb119cc31a17a847a2e77",
+    "phase7/frontier/results/olmoe/batch00000.json": "cec9dff47bafea84b650fa60ca714419511077f6d0583d8b28ea3fb3b2f2f6d3",
+    "phase7/frontier/results/olmoe/batch00001.json": "0e1325c1a28386ecb65ae563c30f123e540b4f4331fc7414a9d483a012634fc4",
+    "phase7/frontier/results/olmoe/batch00002.json": "bd677b0606f10396642c43a0c205ba6eb97aeb2fcdace6de3234450de2d0df12",
+    "phase7/frontier/results/olmoe/batch00003.json": "697c01918794f13e0e7160ccdcf6285319dc243df35464d41bed0f09f1adb0e5",
+    "phase7/frontier/results/olmoe/batch00004.json": "b111b66950b02abb760cdb6091071a6ef7ad3c2c3fd5986f7db625980ecc6b3f",
+    "phase7/frontier/results/olmoe/batch00005.json": "96e5023ff3d5f9d54107a18deb572a2a9e373766268642afee9bba6cd893fe0c",
+    "phase7/frontier/results/olmoe/batch00006.json": "cf41c7eb856a6c587399d8f9c90ddf6fd1e3e79e88658ac4cea12bf70b21ae7e",
+    "phase7/frontier/results/olmoe/batch00007.json": "1c0a23a60f3ab21d76f07d59e740d511c5fb49a22e22d35a5bac3711cc656d05",
+    "phase6/quality/results/granite/confirmation/batch000-rotated2.json": "9a8c799de05575be9d5ea5f73aaa380abfb0dc8429532eea0a6edf55a824ecaa",
+    "phase6/quality/results/granite/confirmation/batch001-rotated2.json": "1984e8701c2f0a503327e806b9da7f1ded8d91e94b6251a4a72c41ee2ab43138",
+    "phase6/quality/results/granite/confirmation/batch002-rotated2.json": "d7969eb36b7c132e49da82f93bef91c64a6cefcaca81597d0020ae3224535b96",
+    "phase6/quality/results/granite/confirmation/batch003-rotated2.json": "f6d40ada8ae681ff4b299c735a539ce7f59e1cd6d7d9e7f507a9193bbc361b66",
+    "phase6/quality/results/granite/confirmation/batch004-rotated2.json": "c550795a14c9f25a82cab27584e1e0dd2f4713e96adc563b882178b97ff70706",
+    "phase6/quality/results/granite/confirmation/batch005-rotated2.json": "c25e4ec2c493245020e3ca1dfb416b5e5bc336244d96e796074a811f140e3b99",
+    "phase6/quality/results/granite/confirmation/batch006-rotated2.json": "091b115c5da57e183b6ef73f20cdc0224883b5a2bf8c910ee16d0e9c9151b120",
+    "phase6/quality/results/granite/confirmation/batch007-rotated2.json": "2e543eaf4f6475d31a7e5c56721e1c126c6c0162f07d3812280724b181c590e1",
+    "phase6/quality/results/granite/confirmation/batch008-rotated2.json": "dd6fa0582080b6fff3223804e5be696610b3ef45d0ea21710a6b7f9be36aa4f8",
+    "phase6/quality/results/granite/confirmation/batch009-rotated2.json": "5e46aaa13c1dd5e55209ac9578905aa0d7789c311743a6d84ae4ee446b2e7980",
+    "phase6/quality/results/granite/confirmation/batch010-rotated2.json": "75eaccbde1648bfca488091f3a041445ee33895ca1d9076d94b7a4dfd592128a",
+    "phase6/quality/results/granite/confirmation/batch011-rotated2.json": "810458bbd4b9b9c3aed089154c81161c9147242b1f2a052b4f299e3146d94253",
+    "phase6/quality/results/granite/confirmation/batch000-native.json": "78448dd2050e92de30ae1b06617dd701c23d80d2633d19f11065286623f0cc9e",
+    "phase6/quality/results/granite/confirmation/batch001-native.json": "738d2ccc1c35b8aa35e080ed6eadaf44dbf0dc52ca676fad5934b021784ff450",
+    "phase6/quality/results/granite/confirmation/batch002-native.json": "ddcad2337ebfa6572681eec6ad52de2b3c0f2db295e16d8df14f384d8a3dedd5",
+    "phase6/quality/results/granite/confirmation/batch003-native.json": "89dffccc0416f95feb392a47b360fd5c8d0d8a1419a147ebacd05ba3d9fca002",
+    "phase6/quality/results/granite/confirmation/batch004-native.json": "0bb628be472ff88002242e28bdcefa43b54ce3591fd05e1692a8acbee8a9f1a0",
+    "phase6/quality/results/granite/confirmation/batch005-native.json": "2daae48b93e2e24fe2d01502b3bdc57b46624dd312c91b10eb4b78f63d2a9cbe",
+    "phase6/quality/results/granite/confirmation/batch006-native.json": "aedf5c8b08500d2735515b7789bcd30b200d1c6fa638b8c7cc79948b134ba0a7",
+    "phase6/quality/results/granite/confirmation/batch007-native.json": "90b140bae3546cbde24ebd6f8f200976988c250d1214c7be1c7287b4b487e204",
+    "phase6/quality/results/granite/confirmation/batch008-native.json": "b59b5433d847026e0ada79e16f91ad6fc67735ec744b0ef8ecb91c38f7f721a3",
+    "phase6/quality/results/granite/confirmation/batch009-native.json": "7bc5a7e1c22f14587b7e54fc45eac921abbdb35aa14c31d2bbb31249917ba129",
+    "phase6/quality/results/granite/confirmation/batch010-native.json": "30fa42bacc53af0b1a74b0d06fbfd55ccd736a265c94709277afc608257ace9a",
+    "phase6/quality/results/granite/confirmation/batch011-native.json": "c55ba4cc5455170b94ae206b9694d349ef8c995258dcfabe13dd9eaaa6e183a7",
+    "phase6/quality/results/granite/confirmation/batch000-predictive2.json": "d0b0c0f66da5934534d5bbbfc147bc1429592faf3bd0401ecaae9712a3fb11ad",
+    "phase6/quality/results/granite/confirmation/batch001-predictive2.json": "9cf7aee4e280dfd469e3dd492ea7313e1b051901429a1da1ea111a95c800ecb5",
+    "phase6/quality/results/granite/confirmation/batch002-predictive2.json": "a408eca802f6d49f1c1d21876862ac49c620c77a2f4834675a2f2dcde892cdfb",
+    "phase6/quality/results/granite/confirmation/batch003-predictive2.json": "a78fe3811ca47739171be66cc172b4034be6289ae820f4b60276fe14d33f1263",
+    "phase6/quality/results/granite/confirmation/batch004-predictive2.json": "2c015c984af1fb7c4bf4fad22d8a90f8a965a6ae660cdd9a110fd345f1414ba8",
+    "phase6/quality/results/granite/confirmation/batch005-predictive2.json": "3b472021b7c4ad550f77a707dc4ba084b5dd2345b5977346f9077aa4736a103c",
+    "phase6/quality/results/granite/confirmation/batch006-predictive2.json": "3e3da869176f06e08a7372e9a525a775d29e2682416b3940f66dddd6b7930a18",
+    "phase6/quality/results/granite/confirmation/batch007-predictive2.json": "1ec4e51f9424fb6bd6bfdc9d49615e8ed31b913e0e658f3c89f0887e383b1d47",
+    "phase6/quality/results/granite/confirmation/batch008-predictive2.json": "ede3bf806372a2f51bcdeea18871e146aa91c2731e7ec794bf5d56e16bb6425b",
+    "phase6/quality/results/granite/confirmation/batch009-predictive2.json": "69f965f87405c629c464a03a511e988392e543ae7c99421fae8cffe5a5eb5bf9",
+    "phase6/quality/results/granite/confirmation/batch010-predictive2.json": "eb97c37370c5a5281cf07356bc0f259fc83e2c6202aa67748a4bd79f4c86821a",
+    "phase6/quality/results/granite/confirmation/batch011-predictive2.json": "43a50627ad3c9ac94a93fdc1f9dd5afd6477dab92f64a8f6aab10d2ba6136b7d",
+    "phase6/quality/results/granite/confirmation/batch000-fit3.json": "5c3f1b0dd865fe23fbec567ee251b1ed745ea1037b5574a8df15391aad04a2af",
+    "phase6/quality/results/granite/confirmation/batch001-fit3.json": "d13639635e03f40e9a19df37bb1b471ed594150e9160dd304d406f44eb3154b9",
+    "phase6/quality/results/granite/confirmation/batch002-fit3.json": "408bbd68d5bcd89fb3fa646f964c61ce938aa10ac9210b058abe74ae81144fc0",
+    "phase6/quality/results/granite/confirmation/batch003-fit3.json": "1a1b5011f443c19564d47b3394d21f690dd9aa30d6c5c0d5334ee03a996d9f9b",
+    "phase6/quality/results/granite/confirmation/batch004-fit3.json": "d5b985606fd4aada366f631e2a55493f6d241e565ffd32954ec974a8497888d7",
+    "phase6/quality/results/granite/confirmation/batch005-fit3.json": "90394550f64bf0b8558a7cd7f229e90b3030b70acc460ebd0b118a0c79ce94e3",
+    "phase6/quality/results/granite/confirmation/batch006-fit3.json": "8d788b817a4fffba0817789246a86edf8c199f0ab001f5d3332b7b0968962beb",
+    "phase6/quality/results/granite/confirmation/batch007-fit3.json": "e95395cf9a0ffded700b2c8ab1a780f39527959ed3b78c13c21c09db1abfd4f3",
+    "phase6/quality/results/granite/confirmation/batch008-fit3.json": "af234471e85e9fc7c7aeea224ae330007d229d70f3eca1d86196448e1c414174",
+    "phase6/quality/results/granite/confirmation/batch009-fit3.json": "fb012cd365593740668fcd468c178a1e4c556b67e0bec39b2ddeaefc3e2976e0",
+    "phase6/quality/results/granite/confirmation/batch010-fit3.json": "1b7057f07ba725fe96005c0bda96e3b297b022e4c5e40a8963a9c1b61190f4b7",
+    "phase6/quality/results/granite/confirmation/batch011-fit3.json": "3253d6178bbed3adf8eab823f80b5b6d6c16f977006b43f413ca68f688e547c7",
+    "phase6/quality/results/granite/confirmation/batch000-fitpredict3.json": "b857949c9de346ba37b4e6b19634a52b96fd9ef2c62519ed59d9c390e630c60c",
+    "phase6/quality/results/granite/confirmation/batch001-fitpredict3.json": "08bad30d36d7a4073bb4c06b4e96daa748814542fdf0b171150c4bb05b12e657",
+    "phase6/quality/results/granite/confirmation/batch002-fitpredict3.json": "cd79d8d1b80336a6040f9fedaa9f4df53feaa8446f05fdee3c78eae2e7d4ea91",
+    "phase6/quality/results/granite/confirmation/batch003-fitpredict3.json": "dc64d5836e516a000d7007d0fc911193be7db3b5a1d1e3c192a9f2162da18973",
+    "phase6/quality/results/granite/confirmation/batch004-fitpredict3.json": "8bd04d497af6bffe9a8836b2fdfd48a087356690c203f5522d68040cd417f618",
+    "phase6/quality/results/granite/confirmation/batch005-fitpredict3.json": "c7db409e79c96fc17c6326407d2218fa8e3bb8230c47f064d7223bd9d1f46e67",
+    "phase6/quality/results/granite/confirmation/batch006-fitpredict3.json": "04d11e70b9a4ae6971ff40de07042e58b5a6eb015c7be654b30814f391bfe25e",
+    "phase6/quality/results/granite/confirmation/batch007-fitpredict3.json": "3d0189e063c197574ff0f4f5a22691c886c37007de350836ca99883f92f2ee32",
+    "phase6/quality/results/granite/confirmation/batch008-fitpredict3.json": "5893e0d0e30405c834ce5a5aadfc81f5a603ccd7a22e8158b2d3d6c827c854ee",
+    "phase6/quality/results/granite/confirmation/batch009-fitpredict3.json": "959ef265d12eab05fe1a635d7a76ef87acab31c057af616399373155c0aebd17",
+    "phase6/quality/results/granite/confirmation/batch010-fitpredict3.json": "237c303997b0870284289de5aac64b5d1f9a1f058e3374d1df13c9ef1fb877d2",
+    "phase6/quality/results/granite/confirmation/batch011-fitpredict3.json": "87a3e0766c7e73890a847a288ceee7b3c34a72f41bb115e15b655e9f7b71cb2d",
+    "phase6/quality/results/granite/confirmation/batch000-fit4.json": "09f9a38bb3af9319742d512a774762a127732fa090469a51900c1e8b0794974e",
+    "phase6/quality/results/granite/confirmation/batch001-fit4.json": "9eddae7a711644a97762faedd8b9dd28b305cc076a241b4e2605546f7b15f829",
+    "phase6/quality/results/granite/confirmation/batch002-fit4.json": "04cbab1571d9a0795bd7f9437878ff440ca1897cebcff3abcaaf4404751d662c",
+    "phase6/quality/results/granite/confirmation/batch003-fit4.json": "2f842a00922c73d2889b20ec9baa013042760e2ebf35c5fd17e768be8fee6bfa",
+    "phase6/quality/results/granite/confirmation/batch004-fit4.json": "aa571f178fab83ff4ea4282eb50e5c659692717a06a95c04dc784c9feeefafa3",
+    "phase6/quality/results/granite/confirmation/batch005-fit4.json": "b7218a56eb54232308e3ae5eef531a9fd0550d09f5b11f0e8452dd21249fdcd8",
+    "phase6/quality/results/granite/confirmation/batch006-fit4.json": "a49931791f6c585a60aeb0bdf08347484e6b64409145614c2436cf4fb93ed3d9",
+    "phase6/quality/results/granite/confirmation/batch007-fit4.json": "d7f01b7d58b8d57965ec8b540847fd04163dd724daa7a54bc213685ca7ee1fe5",
+    "phase6/quality/results/granite/confirmation/batch008-fit4.json": "37d69d513f724a4f6bc71468e26f86dda585719b0546022a752029e29dab48e3",
+    "phase6/quality/results/granite/confirmation/batch009-fit4.json": "26e6de67536e09a22c4b38bb524e5f3a504a19f33034a1f41706f77cb7a921e3",
+    "phase6/quality/results/granite/confirmation/batch010-fit4.json": "8e57e1a05849a1fc6adfee07f18355a75cffb2ea5fb90471bdd4b9f4c1ce02af",
+    "phase6/quality/results/granite/confirmation/batch011-fit4.json": "748575aa9433d598bbab3efa7d712fd5c0e19caedbe1c5e31c6fc66ebb439912",
+    "phase6/quality/results/granite/confirmation/batch000-fitpredict4.json": "56c5293b24bd92ba598ed03a7734ce21916b7b2937039da5295c95b9e47ce710",
+    "phase6/quality/results/granite/confirmation/batch001-fitpredict4.json": "901dab7e2514e306f79ad2a91bd3b1fdddc654cc2bd62d62626ef00ded3e464c",
+    "phase6/quality/results/granite/confirmation/batch002-fitpredict4.json": "aca687504246f71d41e4fb74af14f0d1f2047aa9ae9f2ae4b1a1d9118f92b1dc",
+    "phase6/quality/results/granite/confirmation/batch003-fitpredict4.json": "9e30c8bad1b7f4eebea6c86e754438d774ac06c6fecdad761685d43a64b40534",
+    "phase6/quality/results/granite/confirmation/batch004-fitpredict4.json": "79863e0b99f09105f5fef0a6f4551e69f1d37a93bb3d0e0084164165afb77cbd",
+    "phase6/quality/results/granite/confirmation/batch005-fitpredict4.json": "051775653ffb518fde793b84497f8aad6fde53294c950978c0087f3770f7fa96",
+    "phase6/quality/results/granite/confirmation/batch006-fitpredict4.json": "c8dd7b3394511016ed45431c0467eced194cb18b80316672408223435a2549be",
+    "phase6/quality/results/granite/confirmation/batch007-fitpredict4.json": "6320e81b6f54f24c3d2b0470fd481857c613a8fc01d54b5bfc0088c75d7d2b25",
+    "phase6/quality/results/granite/confirmation/batch008-fitpredict4.json": "f24a029917225e05e1bc0d42dd5005c2c7a39bbb8160035c5346f159578cf26b",
+    "phase6/quality/results/granite/confirmation/batch009-fitpredict4.json": "b0b830e7546da7ec4bc085d5a68b524a5ebc7e8ecde5fdb8b32b7cd09b200303",
+    "phase6/quality/results/granite/confirmation/batch010-fitpredict4.json": "d0b05dfc3ec5f102233155c704c98e4fb69bb509ee7af7003165ea3c8ece713f",
+    "phase6/quality/results/granite/confirmation/batch011-fitpredict4.json": "b67ea837a049278bcc2e4b3a0a5927e8f86ebbd3c666a9e2321019e5f4824454",
+    "phase7/mechanism/matched/granite/batch00.json": "f67e7d3ddedd6f8053acf9ee92f3f5c62affc11f21c66d0be741e0227a0a42c7",
+    "phase7/mechanism/matched/granite/batch01.json": "98b2df9abc8e9235233be48466b5100d142fa6bf0d7088aa445267c27cfe42b5",
+    "phase7/mechanism/matched/granite/batch02.json": "41cddc45b056247db8625414eeace5e41496208edfe670c61d6cc8619f844633",
+    "phase6/sideinfo/results/granite-dev-0.json": "4e732f24cb4475825a5cc783e231977fea876cb4e1ef44d9f2cf8b2ddc0525af",
+    "phase6/sideinfo/results/granite-dev-1.json": "029f9a3ef31e2d9af37e599b2cb9c4017aa10d84db781f94576ab2c842da255a",
+    "phase6/sideinfo/results/granite-dev-2.json": "4d52afeb8f855ce83fbc7f2e8c029e26c6dab226e63c485c4169fd7bb03f0455",
+    "phase7/frontier/results/granite/batch00000.json": "88a13c7743e8f05c61f77352b0844dc49e326309470d4d1f654f16974aea788a",
+    "phase7/frontier/results/granite/batch00001.json": "d896ecbcc18ccd86c00e21a537f763d79ff6b5506ca5b766543be24fbeb59d35",
+    "phase7/frontier/results/granite/batch00002.json": "e564195d617a6f672d3e9d8a3a261e9b13fd4189ef818fab3444e5869f4610cf",
+    "phase7/frontier/results/granite/batch00003.json": "b5680f35e51311a6b40ac6f2cce522e88b5e940936f48ad826d42d33f1d0ad48",
+    "phase7/frontier/results/granite/batch00004.json": "daaf9bf9c24216aceac948909365332a8813e0deb4c9d1de6b9af455d9aefb32",
+    "phase7/frontier/results/granite/batch00005.json": "073f27fefe62c8686ba892df8bc8fee98e276094333674f3ab3d3d25578f8d91",
+    "phase7/frontier/results/granite/batch00006.json": "e9f84035b7bb52b3d1c15874e29aa8693e9abafec9c3b25494d3ced4a422ac79",
+    "phase7/frontier/results/granite/batch00007.json": "e6de837b890dbdad1bd4950a68229ddc8f80bd54eb658f456f4bc71541a648b7"
+  }
+}

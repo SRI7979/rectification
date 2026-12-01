@@ -1,0 +1,368 @@
+{
+  "scope": "Engineering timing prompts only. Prefixes from existing Phase 4 calibration articles.",
+  "fit_sha256": "52bf644cf41015f43eee7040ad42f0e592407853df0e55988b980004f53cee9b",
+  "source_sha256": "e83889baabc497075506f91975be5fac0d45c5290b6b20582c8cd1e853d0c9f7",
+  "revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+  "items": [
+    {
+      "id": "wt-train-0-616-prefix",
+      "cluster": "= Utah State Route 61 =",
+      "text": "State Route 61 ( SR @-@ 61 ) is a nearly 7 @.@ 3 @-@ mile @-@ long ( 11 @.@ 7 km ) state highway in the U.S. state of Utah , connecting SR @-@ 23 in Cornish , Cache County to U.S. Route 91 ( US @-@ 91 ) near Richmond via Lewiston , in the extreme northern part of the state . The highway has existed since at least 1914 , as SR @-@ 61 since at least 1937 , and between 735 and 2 @,@ 180 vehicles travel along the highway on an average day in 2012 .\n\n= = Route description = =\n\nAt the intersection of SR @-@ 23 ( 4800 West ) and 13400 North in the center of Cornish , SR @-@ 61 departs east on 13400 North due east , crossing over a single track belonging to the Union Pacific Railroad ( UP ) . Exiting Cornish , the highway crosses the Bear River and continues east through rural Cache County . Just shy of the western city limits of Lewiston , the highway intersects SR @-@ 200 ( 800 West ) , a connector road to Preston , Idaho . From the western terminus to SR @-@ 200 , the shoulder is up to four feet ( 1 @.@ 2 m ) wide , suitable for bicycling , however the remainder of the route has much narrower shoulders , between less than or equal to one and nine @-@ tenths feet ( 0 @.@ 58 m ) wide .\n\nT",
+      "token_counts": {
+        "olmoe": 318,
+        "granite": 420
+      }
+    },
+    {
+      "id": "wt-train-1-36-prefix",
+      "cluster": "= USS O 'Brien ( DD @-@ 51 ) =",
+      "text": "USS O 'Brien ( Destroyer No. 51 / DD @-@ 51 ) was the lead ship of O 'Brien @-@ class destroyers built for the United States Navy prior to the American entry into World War I. The ship was the second US Navy vessel named in honor of Jeremiah O 'Brien and his five brothers Gideon , John , William , Dennis , and Joseph who , together on the sloop Unity , captured a British warship during the American Revolutionary War .\n\nO 'Brien was laid down by William Cramp and Sons of Philadelphia in September 1913 and launched in July 1914 .\n\nAfter her May 1915 commissioning , O 'Brien sailed off the east coast and in the Caribbean . She was one of seventeen destroyers sent out to rescue survivors from five victims of German submarine U @-@ 53 off the Lightship Nantucket in October 1916 . After the United States entered World War I in April 1917 , O 'Brien was sent overseas to patrol the Irish Sea out of Queenstown , Ireland .\n\nAfter returning to the United States in January 1919 , O 'Brien revisited European waters in May to serve as one of the picket ships for the NC @-@ type seaplanes in the first aerial crossing of the Atlantic . O 'Brien was decommissioned at Philadelphia in June 1922 . She",
+      "token_counts": {
+        "olmoe": 273,
+        "granite": 376
+      }
+    },
+    {
+      "id": "wt-train-2-3304-prefix",
+      "cluster": "= Astraeus hygrometricus =",
+      "text": "Astraeus hygrometricus , commonly known as the hygroscopic earthstar , the barometer earthstar , or the false earthstar , is a species of fungus in the Diplocystaceae family . Young specimens resemble a puffball when young and unopened . In maturity , the mushroom displays the characteristic earthstar shape that is a result of the outer layer of fruit body tissue splitting open in a star @-@ like manner . The false earthstar is an ectomycorrhizal species that grows in association with various trees , especially in sandy soils . A. hygrometricus has a cosmopolitan distribution , and is common in temperate and tropical regions . Its common names refer to the fact that it is hygroscopic ( water @-@ absorbing ) , and can open up its rays to expose the spore sac in response to increased humidity , and close them up again in drier conditions . The rays have an irregularly cracked surface , while the spore case is pale brown and smooth with an irregular slit or tear at the top . The gleba is white initially , but turns brown and powdery when the spores mature . The spores are reddish @-@ brown , roughly spherical with minute warts , measuring 7 @.@ 5 – 11 micrometers in diameter .\n\nDespit",
+      "token_counts": {
+        "olmoe": 270,
+        "granite": 319
+      }
+    },
+    {
+      "id": "wt-train-3-383-prefix",
+      "cluster": "= Soviet cruiser Krasnyi Kavkaz =",
+      "text": "Krasnyi Kavkaz ( from Russian : \" Красный Кавказ \" - \" Red Caucasus \" ) was a cruiser of the Soviet Navy that began construction during World War I , but was still incomplete during the Russian Revolution . Her design was heavily modified by the Soviets and she was completed in 1932 . During World War II she supported Soviet troops during the Siege of Odessa , Siege of Sevastopol , and the Kerch @-@ Feodosiya Operation in the winter of 1941 — 42 . She was awarded the Guards title on 3 April 1942 . She was reclassified as a training ship in May 1947 before being used as a target in 1952 .\n\n= = Service history = =\n\nLaid down on 18 October 1913 at the Rossud Dockyard as Admiral Lazarev for the Imperial Russian Navy as a cruiser of the Svetlana class , she was launched on 8 June 1916 . Construction was abandoned in 1917 during the October Revolution when the ship was 63 % complete . In the second half of 1918 , the Marine Department of Hetman Pavlo Skoropadskyi was engaged in completion of ship . On 25 January 1919 , the ship was formally renamed in \" Hetman Petro Doroshenko \" , but Mykolaiv was captured shortly afterward by the Entente . The hull was relatively undamaged and the Sovie",
+      "token_counts": {
+        "olmoe": 288,
+        "granite": 379
+      }
+    },
+    {
+      "id": "wt-train-4-3897-prefix",
+      "cluster": "= Leg before wicket =",
+      "text": "Leg before wicket ( lbw ) is one of the ways in which a batsman can be dismissed in the sport of cricket . Following an appeal by the fielding side , the umpire may rule a batsman out lbw if the ball would have struck the wicket , but was instead intercepted by any part of the batsman 's body ( except the hand holding the bat ) . The umpire 's decision will depend on a number of criteria , including where the ball pitched , whether the ball hit in line with the wickets , and whether the batsman was attempting to hit the ball .\n\nLeg before wicket first appeared in the laws of cricket in 1774 , as batsmen began to use their pads to prevent the ball hitting their wicket . Over several years , refinements were made to clarify where the ball should pitch and to remove the element of interpreting the batsman 's intentions . The 1839 version of the law used a wording that remained in place for nearly 100 years . However , from the latter part of the 19th century , batsmen became increasingly expert at \" pad @-@ play \" to reduce the risk of their dismissal . Following a number of failed proposals for reform , in 1935 the law was expanded , such that batsmen could be dismissed lbw even if t",
+      "token_counts": {
+        "olmoe": 268,
+        "granite": 311
+      }
+    },
+    {
+      "id": "wt-train-5-3224-prefix",
+      "cluster": "= Art in Medieval Scotland =",
+      "text": "Art in Medieval Scotland includes all forms of artistic production within the modern borders of Scotland , between the fifth century and the adoption of the Renaissance in the early sixteenth century . In the early Middle Ages , there were distinct material cultures evident in the different federations and kingdoms within what is now Scotland . Pictish art was the only uniquely Scottish Medieval style ; it can be seen in the extensive survival of carved stones , particularly in the north and east of the country , which hold a variety of recurring images and patterns . It can also be seen in elaborate metal work that largely survives in buried hoards . Irish @-@ Scots art from the kingdom of Dál Riata suggests that it was one of the places , as a crossroads between cultures , where the Insular style developed .\n\nInsular art is the name given to the common style that developed in Britain and Ireland from the eighth century and which became highly influential in continental Europe and contributed to the development of Romanesque and Gothic styles . It can be seen in elaborate jewellery , often making extensive use of semi @-@ precious stones , in the heavily carved high crosses found ",
+      "token_counts": {
+        "olmoe": 233,
+        "granite": 296
+      }
+    },
+    {
+      "id": "wt-train-6-298-prefix",
+      "cluster": "= Tristan ( horse ) =",
+      "text": "Tristan ( 1878 – 1897 ) was a British Thoroughbred racehorse and sire . In a career that lasted from the April 1880 to October 1884 , he ran 51 times and won 27 races . A useful performer at two and three years old , he matured into an outstanding horse in his last three seasons , winning important races at distances ranging from six furlongs ( the July Cup ) to two and a half miles ( Ascot Gold Cup ) and defeating three winners of the Epsom Derby . Unusually for a 19th @-@ century racehorse , he was regularly campaigned internationally , winning three consecutive runnings of the Grand Prix de Deauville . Tristan 's success was achieved despite a dangerous and unpredictable temperament : at the height of his success , he was described as \" a very vile @-@ tempered animal \" .\n\n= = Background = =\n\nTristan was a dark chestnut horse standing just under 16 hands ( 64 inches , 163 cm ) high , bred by Robert St Clair @-@ Erskine , 4th Earl of Rosslyn at the Easton Stud near Great Dunmow in Essex . As a yearling , Tristan was bought by the French owner C. J. Lefevre , who sent the colt to be trained by Tom Jennings at the Phantom House stable at Newmarket , Suffolk . Jennings would later s",
+      "token_counts": {
+        "olmoe": 292,
+        "granite": 369
+      }
+    },
+    {
+      "id": "wt-train-7-1844-prefix",
+      "cluster": "= Mariana ( poem ) =",
+      "text": "\" Mariana \" is a poem by Alfred , Lord Tennyson , published in 1830 . The poem follows a common theme in much of Tennyson 's work — that of despondent isolation . The subject of Mariana is a woman who continuously laments her lack of connection with society . The isolation defines her existence , and her longing for a connection leaves her wishing for death at the end of every stanza . The premise of Mariana originates in William Shakespeare 's Measure for Measure , but the poem ends before Mariana 's lover returns . Tennyson 's version was adapted by others , including John Everett Millais and Elizabeth Gaskell , for use in their own works . The poem was well received by critics , and it is described by critics as an example of Tennyson 's skill at poetry .\n\n= = Background = =\n\nTennyson wrote Mariana in 1830 and printed it within his early collection Poems , Chiefly Lyrical . Previously , he contributed poems to the work Poems by Two Brothers ( 1827 ) , where his early poems dealing with isolation and memory can be found . The theme was continued in the later collection , with poems like Mariana , Ode to Memory , and others representing the earlier poems .\n\nDuring a visit to the P",
+      "token_counts": {
+        "olmoe": 262,
+        "granite": 313
+      }
+    },
+    {
+      "id": "wt-train-8-10819-prefix",
+      "cluster": "= Roger Federer =",
+      "text": "Roger Federer ( German : [ ˈfeːdərər ] born 8 August 1981 ) is a Swiss professional tennis player who is currently ranked world No. 3 by the Association of Tennis Professionals ( ATP ) . His accomplishments in professional tennis have led to him being regarded by many as the greatest tennis player of all time . Federer turned professional in 1998 and has been continuously ranked in the top 10 since October 2002 .\n\nFederer holds several records of the Open Era : holding the world No. 1 position for 302 weeks ( including 237 consecutive weeks ) ; winning 17 Grand Slam singles titles ; reaching each Grand Slam final at least five times ( an all @-@ time record ) ; and reaching the Wimbledon final ten times . He is among the eight men ( and among the five in Open Era ) to capture a career Grand Slam . Federer shares an Open Era record for most titles at Wimbledon with Pete Sampras ( seven ) and at the US Open with Jimmy Connors and Sampras ( five ) . He is the only male player to win five consecutive US Open titles .\n\nFederer has reached 27 men 's singles Grand Slam finals , including 10 in a row from the 2005 Wimbledon Championships to the 2007 US Open , both statistics being records ",
+      "token_counts": {
+        "olmoe": 282,
+        "granite": 356
+      }
+    },
+    {
+      "id": "wt-train-9-4888-prefix",
+      "cluster": "= Stay @-@ at @-@ home dad =",
+      "text": "A stay @-@ at @-@ home dad ( alternatively , stay at home father , house dad , SAHD , househusband , or house @-@ spouse ) is a father who is the main caregiver of the children and is the homemaker of the household . As families have evolved , the practice of being a stay @-@ at @-@ home dad has become more common , and socially more acceptable .\n\nPre @-@ industrialisation , the family worked together as a unit and was self @-@ sufficient . Beginning with the Industrial Revolution , large @-@ scale production replaced home manufacturing ; this shift , coupled with prevailing norms governing sex or gender roles , dictated that the father become the breadwinner and the mother the caregiver . When affection @-@ based marriages emerged in the 1830s , parents began devoting more attention to children and family relationships became more open . Beginning during World War II , many women entered the workforce out of necessity ; women resumed the caregiver position after the war , but their new @-@ found sense of independence changed the traditional family structure together with cultural shifts leading to the feminist movement and advances in birth control . Some women opted to return to ",
+      "token_counts": {
+        "olmoe": 243,
+        "granite": 292
+      }
+    },
+    {
+      "id": "wt-train-10-713-prefix",
+      "cluster": "= Kakapo =",
+      "text": "The kakapo ( Māori : kākāpō or night parrot ) , Strigops habroptilus ( Gray , 1845 ) , also called owl parrot , is a species of large , flightless , nocturnal , ground @-@ dwelling parrot of the super @-@ family Strigopoidea endemic to New Zealand .\n\nIt has finely blotched yellow @-@ green plumage , a distinct facial disc of sensory , vibrissa @-@ like feathers , a large grey beak , short legs , large feet , and wings and a tail of relatively short length . A combination of traits make it unique among its kind ; it is the world 's only flightless parrot , the heaviest parrot , nocturnal , herbivorous , visibly sexually dimorphic in body size , has a low basal metabolic rate and no male parental care , and is the only parrot to have a polygynous lek breeding system . It is also possibly one of the world 's longest @-@ living birds . Its anatomy typifies the tendency of bird evolution on oceanic islands , with few predators and abundant food : a generally robust physique , with accretion of thermodynamic efficiency at the expense of flight abilities , reduced wing muscles , and a diminished keel on the sternum . Like many other New Zealand bird species , the kakapo was historically i",
+      "token_counts": {
+        "olmoe": 287,
+        "granite": 340
+      }
+    },
+    {
+      "id": "wt-train-11-612-prefix",
+      "cluster": "= Lisa the Simpson =",
+      "text": "\" Lisa the Simpson \" is the seventeenth episode of The Simpsons 's ninth season . It originally aired on the Fox network in the United States on March 8 , 1998 . In the episode , Lisa fears that she may be genetically predisposed to lose her intelligence after Grandpa tells her of a family gene that can permanently take away intelligence .\n\n\" Lisa the Simpson \" was written by Ned Goldreyer and directed by Susie Dietter . This episode was the final episode with Bill Oakley and Josh Weinstein as show runners . It received generally positive reviews from critics , and is considered one of the best episodes of the ninth season .\n\n= = Plot = =\n\nAt Springfield Elementary , Lisa is presented with a brain teaser , which she is unable to solve . Following this incident , Lisa finds herself unable to perform simple tasks . Later , Lisa tells Grampa about her recent cognitive problems . He seems to recognize this , and tells Lisa about the \" Simpson Gene \" , which apparently causes all members of the Simpson family to gradually lose their intelligence as they get older .\n\nMeanwhile , Jasper visits the Kwik @-@ E @-@ Mart and attempts to empty the freezer containing ice cream in order to freez",
+      "token_counts": {
+        "olmoe": 250,
+        "granite": 305
+      }
+    },
+    {
+      "id": "wt-train-12-809-prefix",
+      "cluster": "= New Year 's Eve ( Up All Night ) =",
+      "text": "\" New Year 's Eve \" is the twelfth episode of the first season of the American comedy television series Up All Night . The episode originally aired on NBC in the United States on January 12 , 2012 . It was written by Erica Rivinoja and was directed by Beth McCarthy @-@ Miller . The episode also featured a guest appearance from Jason Lee as Chris and Reagan 's neighbor and Ava 's boyfriend , Kevin .\n\nDuring Reagan ( Christina Applegate ) and Chris 's ( Will Arnett ) first New Year 's Eve game night , Reagan 's competitiveness comes out causing Chris to become embarrassed . Meanwhile , Missy ( Jennifer Hall ) brings an unexpected date along to the party and , Kevin ( Jason Lee ) starts to feel as though Ava ( Maya Rudolph ) may be ashamed of him .\n\n\" New Year 's Eve \" received mostly positive reviews from critics . According to the Nielsen Media Research , \" New Year 's Eve \" drew 4 @.@ 28 million viewers and received a 2 @.@ 0 rating / 5 % share in the 18 – 49 demographic , marking a 5 % rise in the ratings from the previous episode , \" First Christmas \" . It ranked third in its timeslot and was the second highest @-@ rated NBC program of the night after The Office .\n\n= = Plot = =\n\n",
+      "token_counts": {
+        "olmoe": 278,
+        "granite": 343
+      }
+    },
+    {
+      "id": "wt-train-13-279-prefix",
+      "cluster": "= Glorious First of June =",
+      "text": "The Glorious First of June ( also known in France as the Bataille du 13 prairial an 2 or Combat de Prairial ) [ Note A ] of 1794 was the first and largest fleet action of the naval conflict between the Kingdom of Great Britain and the First French Republic during the French Revolutionary Wars .\n\nThe action was the culmination of a campaign that had criss @-@ crossed the Bay of Biscay over the previous month in which both sides had captured numerous merchant ships and minor warships and had engaged in two partial , but inconclusive , fleet actions . The British Channel Fleet under Admiral Lord Howe attempted to prevent the passage of a vital French grain convoy from the United States , which was protected by the French Atlantic Fleet , commanded by Rear @-@ Admiral Villaret @-@ Joyeuse . The two forces clashed in the Atlantic Ocean , some 400 nautical miles ( 700 km ) west of the French island of Ushant on 1 June 1794 .\n\nDuring the battle , Howe defied naval convention by ordering his fleet to turn towards the French and for each of his vessels to rake and engage their immediate opponent . This unexpected order was not understood by all of his captains , and as a result his attack w",
+      "token_counts": {
+        "olmoe": 260,
+        "granite": 320
+      }
+    },
+    {
+      "id": "wt-train-14-1338-prefix",
+      "cluster": "= Independence Day ( India ) =",
+      "text": "Independence Day , observed annually on 15 August is a national holiday in India commemorating the nation 's independence from the British Empire on 15 August 1947 . India attained independence following an Independence Movement noted for largely nonviolent resistance and civil disobedience led by the Indian National Congress ( INC ) . Independence coincided with the partition of India , in which the British Indian Empire was divided along religious lines into the Dominions of India and Pakistan ; the partition was accompanied by violent riots and mass casualties , and the displacement of nearly 15 million people due to sectarian violence . On 15 August 1947 , Jawaharlal Nehru , who had become the first Prime Minister of India that day , raised the Indian national flag above the Lahori Gate of the Red Fort in Delhi . On each subsequent Independence Day , the prime minister has raised the flag and given a speech .\n\nThe holiday is observed throughout India with flag @-@ hoisting ceremonies , parades and cultural events . Indians celebrate the day by displaying the national flag on their attire , accessories and homes ; by listening to patriotic songs , watching patriotic movies ; and",
+      "token_counts": {
+        "olmoe": 226,
+        "granite": 310
+      }
+    },
+    {
+      "id": "wt-train-15-1400-prefix",
+      "cluster": "= The Feast of the Goat =",
+      "text": "The Feast of the Goat ( Spanish : La fiesta del chivo , 2000 ) is a novel by the Peruvian Nobel Prize in Literature laureate Mario Vargas Llosa . The book is set in the Dominican Republic and portrays the assassination of Dominican dictator Rafael Trujillo , and its aftermath , from two distinct standpoints a generation apart : during and immediately after the assassination itself , in May 1961 ; and thirty five years later , in 1996 . Throughout , there is also extensive reflection on the heyday of the dictatorship , in the 1950s , and its significance for the island and its inhabitants .\n\nThe novel follows three interwoven storylines . The first concerns a woman , Urania Cabral , who is back in the Dominican Republic , after a long absence , to visit her ailing father ; she ends up recalling incidents from her youth and recounting a long @-@ held secret to her aunt and cousins . The second story line focuses on the last day in Trujillo 's life from the moment he wakes up onwards , and shows us the regime 's inner circle , to which Urania 's father once belonged . The third strand depicts Trujillo 's assassins , many of whom had previously been government loyalists , as they wait ",
+      "token_counts": {
+        "olmoe": 268,
+        "granite": 334
+      }
+    },
+    {
+      "id": "wt-train-16-834-prefix",
+      "cluster": "= Hurricane Flossy ( 1956 ) =",
+      "text": "Hurricane Flossy originated from a tropical disturbance in the eastern Pacific Ocean and moved across Central America into the Gulf of Mexico as a tropical depression on September 21 , 1956 , which became a tropical storm on September 22 and a hurricane on September 23 . The hurricane peaked with maximum sustained winds of 90 mph ( 150 km / h ) before it struck the central Gulf coast of the United States as a Category 1 hurricane on September 24 , and evolved into an extratropical cyclone on September 25 . It was the first hurricane to affect oil refining in the Gulf of Mexico . The tropical cyclone led to flooding in New Orleans , and broke a drought across the eastern United States . The death toll was 15 , and total damages reached $ 24 @.@ 8 million ( 1956 USD ) .\n\n= = Meteorological history = =\n\nA tropical disturbance moved northward , crossing Guatemala from the eastern Pacific ocean into the northwest Caribbean Sea between September 20 and September 21 . It became a tropical cyclone soon after emerging into the Caribbean , and moved across the Yucatán Peninsula as a tropical depression before becoming a tropical storm in the Gulf of Mexico on September 22 and a hurricane on ",
+      "token_counts": {
+        "olmoe": 241,
+        "granite": 364
+      }
+    },
+    {
+      "id": "wt-train-17-1435-prefix",
+      "cluster": "= 1981 European Cup Final =",
+      "text": "The 1981 European Cup Final was an association football match between Liverpool of England and Real Madrid of Spain on 27 May 1981 at the Parc des Princes , Paris , France . It was the final match of the 1980 – 81 season of Europe 's premier cup competition , the European Cup . Liverpool were appearing in their third final , after two appearances in 1977 and 1978 . Real Madrid were appearing in their ninth final , they had previously won the competition six times and lost twice .\n\nEach club needed to progress through four rounds to reach the final . Matches were contested over two legs , with a match at each team 's home ground . All but one of Liverpool 's ties were comfortable victories , they beat Bayern Munich on the away goals rule , while they won all their other ties by at least five goals . Real Madrid 's matches ranged from close affairs to comfortable victories . In the first round they beat Limerick 7 – 2 on aggregate , but their final two ties were won by at least two goals .\n\nWatched by a crowd of 48 @,@ 360 , the first half was goalless . Liverpool took the lead in the second half when Alan Kennedy scored . They held this lead to win the match 1 – 0 , securing Liverpo",
+      "token_counts": {
+        "olmoe": 256,
+        "granite": 331
+      }
+    },
+    {
+      "id": "wt-train-18-130-prefix",
+      "cluster": "= Somerset County Cricket Club in 2009 =",
+      "text": "Somerset County Cricket Club competed in four domestic competitions during the 2009 English cricket season : the first division of the County Championship , the Friends Provident Trophy , the first division of the NatWest Pro40 League and the Twenty20 Cup . Through their performance in the Twenty20 Cup , the team qualified for the Champions League Twenty20 . They enjoyed a successful season , but fell short of winning any competitions , prompting Director of Cricket Brian Rose to say \" We 've had enough of being cricket 's nearly men . \"\n\nConsistent performances in the County Championship helped Somerset remain challengers for the competition until the last few weeks of the season , but the batting @-@ friendly pitch at their home ground , the County Ground , Taunton , meant that the county finished with too many draws to claim their first Championship title . Consistency was also key for Somerset 's success in one @-@ day cricket , where they remained unbeaten in the group stage of the Friends Provident Trophy , but were eliminated in the first knock @-@ out round , and finished runners @-@ up by one point in the NatWest Pro40 . In the Twenty20 Cup , Somerset finished as losing fi",
+      "token_counts": {
+        "olmoe": 243,
+        "granite": 314
+      }
+    },
+    {
+      "id": "wt-train-19-1681-prefix",
+      "cluster": "= Simon de Montfort 's Parliament =",
+      "text": "Simon de Montfort 's Parliament was an English parliament held from 20 January 1265 until mid @-@ March the same year , instigated by Simon de Montfort , a baronial rebel leader .\n\nSimon de Montfort had seized power in England following his victory over Henry III at the Battle of Lewes during the Second Barons ' War , but his grip on the country was under threat . In an attempt to gather more support he summoned representatives from not only the barons and the knights of the shires , as had occurred in previous parliaments , but also burgesses from the major towns . The resulting parliament in London discussed radical reforms and temporarily stabilised Montfort 's political situation . Montfort was killed at the Battle of Evesham later that year , but the idea of inviting both knights and burgesses to parliaments became more popular under the reign of Henry 's son Edward I. By the 14th century this had become the norm , with the gathering becoming known as the House of Commons . This parliament is sometimes referred to as the first English parliament and Montfort himself is often termed the founder of the Commons .\n\n= = Background = =\n\nIn 1258 , King Henry III of England faced a re",
+      "token_counts": {
+        "olmoe": 255,
+        "granite": 300
+      }
+    },
+    {
+      "id": "wt-train-20-455-prefix",
+      "cluster": "= Boy @-@ Scoutz ' n the Hood =",
+      "text": "\" Boy @-@ Scoutz ' n the Hood \" is the eighth episode of The Simpsons ' fifth season . It originally aired on the Fox network in the United States on November 18 , 1993 . In the episode , Bart , intoxicated from an all @-@ syrup squishee , mistakenly joins the Junior Campers , a Boy Scout @-@ style organization that 's not affiliated with the Boy Scouts of America . After finding advantages to being a member , Bart gets taken in by the group and eventually goes rafting on a father @-@ son outing with Homer .\n\nThe episode was written by Dan McGrath and directed by Jeffrey Lynch . Ernest Borgnine guest starred in the episode as himself . He recorded his lines at the Village Recorder in West Los Angeles . The episode makes cultural references to the films My Dinner with Andre , The Terminator , On the Town , Crocodile Dundee , Deliverance , Friday the 13th , and Boyz n the Hood ( in the title ) as well as the song \" Sugar , Sugar \" by The Archies . Since airing , the episode has received mostly positive reviews from television critics . It acquired a Nielsen rating of 13 @.@ 0 , and was the highest @-@ rated show on the Fox network the week it aired .\n\n= = Plot = =\n\nAfter being forced",
+      "token_counts": {
+        "olmoe": 282,
+        "granite": 346
+      }
+    },
+    {
+      "id": "wt-train-21-466-prefix",
+      "cluster": "= Ace Attorney =",
+      "text": "Ace Attorney , known in Japan as Gyakuten Saiban ( Japanese : 逆転裁判 , \" Turnabout Trial \" ) , is a series of visual novel adventure video games developed by Capcom . The first entry in the series , Phoenix Wright : Ace Attorney , was released in 2001 ; since then , nine further games have been released . Additionally , the series has seen adaptations in the form of a live action film and an anime , and has been the base for manga series , drama CDs , musicals and stage plays .\n\nThe player takes the roles of the defense attorneys Phoenix Wright , Mia Fey , Apollo Justice and Athena Cykes , and investigates cases and defends their clients in court ; they find the truth by cross @-@ examining witnesses and finding inconsistencies between the testimonies and the evidence they have collected . The cases all last a maximum of three days , with the judge determining the outcome based on evidence presented by the defense attorney and the prosecutor . In the spin @-@ off series Ace Attorney Investigations , the player takes the role of prosecutor Miles Edgeworth , and in the spin @-@ off Dai Gyakuten Saiban , they play as Phoenix 's ancestor Ryūnosuke Naruhodō .\n\nThe series was created by th",
+      "token_counts": {
+        "olmoe": 268,
+        "granite": 326
+      }
+    },
+    {
+      "id": "wt-train-22-749-prefix",
+      "cluster": "= Snow ( visual novel ) =",
+      "text": "Snow ( スノー , Sunō ) is a Japanese adult visual novel developed by Studio Mebius for Windows PCs on January 31 , 2003 . It was later ported without the erotic content to the Dreamcast , PlayStation 2 , and PlayStation Portable consoles . The story of Snow revolves around the life of Kanata Izumo , who is revisiting a village to help his relative manage a hot spring hotel . The gameplay in Snow follows a branching plot line which offers pre @-@ determined scenarios with courses of interaction , and focuses on the appeal of the female main characters by the player character .\n\nThe game was successful in both sales and popularity , it was ranked as the best @-@ selling PC game sold in Japan at the time of its release , and charted in the national top 50 several more times afterwards . Snow was voted as the twenty @-@ sixth best bishōjo game by the readers of Dengeki G 's Magazine in 2007 . A manga titled Snow : Pure White based on the visual novel was serialized in Comptiq between the September and December 2003 issues . Five light novels and several comic anthologies were also released , as were audio dramas .\n\n= = Gameplay = =\n\nSnow is a romance visual novel in which the player assum",
+      "token_counts": {
+        "olmoe": 266,
+        "granite": 315
+      }
+    },
+    {
+      "id": "wt-train-23-880-prefix",
+      "cluster": "= Parliament Act 1911 =",
+      "text": "The Parliament Act 1911 is an Act of the Parliament of the United Kingdom . It is constitutionally important and partly governs the relationship between the House of Commons and the House of Lords which make up the Houses of Parliament . This Act must be construed as one with the Parliament Act 1949 . The two Acts may be cited together as the Parliament Acts 1911 and 1949 .\n\nFollowing the rejection of the 1909 \" People 's Budget \" , the House of Commons sought to establish its formal dominance over the House of Lords , who had broken convention in opposing the Bill . The budget was eventually passed by the Lords after the Commons ' democratic mandate was confirmed by holding elections in January 1910 . The following Parliament Act , which looked to prevent a recurrence of the budget problems , was also widely opposed in the Lords and cross @-@ party discussion failed , particularly because of the proposed Act 's applicability to passing an Irish home rule bill . After a second general election in December , the Act was passed with the support of the monarch , George V , who threatened to create sufficient Liberal peers to overcome the then Conservative majority .\n\nThe Act effective",
+      "token_counts": {
+        "olmoe": 224,
+        "granite": 286
+      }
+    },
+    {
+      "id": "wt-train-24-1595-prefix",
+      "cluster": "= Politics of Croatia =",
+      "text": "The politics of Croatia are defined by a parliamentary , representative democratic republic framework , where the Prime Minister of Croatia is the head of government in a multi @-@ party system . Executive power is exercised by the Government and the President of Croatia . Legislative power is vested in the Croatian Parliament ( Croatian : Sabor ) . The Judiciary is independent of the executive and the legislature . The parliament adopted the current Constitution of Croatia on 22 December 1990 and decided to declare independence from Yugoslavia . The declaration of independence came into effect on 8 October 1991 . The constitution has since been amended several times . The first modern parties in the country developed in the middle of the 19th century , and their agenda and appeal changed , reflecting major social changes , such as the breakup of Austria @-@ Hungary , the Kingdom of Serbs , Croats and Slovenes , dictatorship and social upheavals in the kingdom , World War II , the establishment of Communist rule and the breakup of the SFR Yugoslavia .\n\nThe President of the Republic ( Croatian : Predsjednik / ica Republike ) is the head of state and the commander in chief of the Cro",
+      "token_counts": {
+        "olmoe": 238,
+        "granite": 325
+      }
+    },
+    {
+      "id": "wt-train-25-387-prefix",
+      "cluster": "= Cater 2 U =",
+      "text": "\" Cater 2 U \" is a song by American recording group Destiny 's Child , taken from their fourth studio album Destiny Fulfilled ( 2004 ) . Columbia Records released it as the album 's fourth and final single on June 14 , 2005 . The song was written by band members Beyoncé , Kelly Rowland and Michelle Williams along with Rodney \" Darkchild \" Jerkins , Ricky \" Ric Rude \" Lewis and Robert Waller , with Beyoncé , Rude and Jerkins handling its production . An R & B ballad talking about a woman 's desire to cater to the male love interest of her life , \" Cater 2 U \" contains synthesizers in its instrumentation . A lawsuit filled by singer @-@ songwriter Rickey Allen in 2006 , claimed the group only recorded a cover of the song which was originally his ; however the case was settled in 2009 .\n\n\" Cater 2 U \" received mixed reviews from music critics who , despite generally praising its composition and the group members ' vocal performances , criticized the lyrical content . The song was nominated in two categories at the 48th Annual Grammy Awards in 2006 and received an award for Best R & B / Soul Single , Group , Band or Duo at the 2006 Soul Train Music Awards . \" Cater 2 U \" was commercial",
+      "token_counts": {
+        "olmoe": 271,
+        "granite": 343
+      }
+    },
+    {
+      "id": "wt-train-26-3722-prefix",
+      "cluster": "= Trees ( poem ) =",
+      "text": "\" Trees \" is a lyric poem by American poet Joyce Kilmer . Written in February 1913 , it was first published in Poetry : A Magazine of Verse that August and included in Kilmer 's 1914 collection Trees and Other Poems . The poem , in twelve lines of rhyming couplets of iambic tetrameter verse , describes what Kilmer perceives as the inability of art created by humankind to replicate the beauty achieved by nature .\n\nKilmer is most remembered for \" Trees \" , which has been the subject of frequent parodies and references in popular culture . Kilmer 's work is often disparaged by critics and dismissed by scholars as being too simple and overly sentimental , and that his style was far too traditional and even archaic . Despite this , the popular appeal of \" Trees \" has contributed to its endurance . Literary critic Guy Davenport considers it \" the one poem known by practically everybody . \" \" Trees \" is frequently included in poetry anthologies and has been set to music several times — including a popular rendition by Oscar Rasbach , performed by singers Nelson Eddy , Robert Merrill , and Paul Robeson .\n\nThe location for a specific tree as the possible inspiration for the poem has been cl",
+      "token_counts": {
+        "olmoe": 260,
+        "granite": 318
+      }
+    },
+    {
+      "id": "wt-train-27-2015-prefix",
+      "cluster": "= Transit of Venus =",
+      "text": "A transit of Venus across the Sun takes place when the planet Venus passes directly between the Sun and a superior planet , becoming visible against ( and hence obscuring a small portion of ) the solar disk . During a transit , Venus can be seen from Earth as a small black disk moving across the face of the Sun . The duration of such transits is usually measured in hours ( the transit of 2012 lasted 6 hours and 40 minutes ) . A transit is similar to a solar eclipse by the Moon . While the diameter of Venus is more than 3 times that of the Moon , Venus appears smaller , and travels more slowly across the face of the Sun , because it is much farther away from Earth .\n\nTransits of Venus are among the rarest of predictable astronomical phenomena . They occur in a pattern that generally repeats every 243 years , with pairs of transits eight years apart separated by long gaps of 121 @.@ 5 years and 105 @.@ 5 years . The periodicity is a reflection of the fact that the orbital periods of Earth and Venus are close to 8 : 13 and 243 : 395 commensurabilities .\n\nThe last transit of Venus was on 5 and 6 June 2012 , and was the last Venus transit of the 21st century ; the prior transit took pla",
+      "token_counts": {
+        "olmoe": 257,
+        "granite": 330
+      }
+    },
+    {
+      "id": "wt-train-28-1064-prefix",
+      "cluster": "= Hurricane Omar ( 2008 ) =",
+      "text": "Hurricane Omar was a strong hurricane that took an unusual southwest to northeast track through the eastern Caribbean Sea during October , 2008 . Forming out of a tropical disturbance on October 13 , Omar initially moved slowly in the eastern Caribbean Sea . By October 15 , Omar began to quickly intensify as deep convection developed around the center of circulation . Later that day , an eye developed and the storm began to accelerate to the northeast . Early on October 16 , Omar reached its peak intensity with winds of 130 mph ( 215 km / h ) and a barometric pressure of 958 mbar ( hPa ; 28 @.@ 29 inHg ) . Shortly after , the hurricane rapidly weakened to Category 1 intensity . After slightly re @-@ strengthening the next day , Omar weakened to a tropical storm before degenerating into a non @-@ convective low pressure area . The remnants of Omar persisted until October 21 at which time it dissipated to the west of the Azores .\n\nThroughout the eastern Caribbean , Omar affected numerous islands , most of which only recorded minor impacts . Large swells and heavy rains impacted the ABC islands . Antigua and Barbuda sustained $ 54 million in damages , mainly on Antigua as nine homes w",
+      "token_counts": {
+        "olmoe": 247,
+        "granite": 348
+      }
+    },
+    {
+      "id": "wt-train-29-1674-prefix",
+      "cluster": "= Yamaha NS @-@ 10 =",
+      "text": "The Yamaha NS @-@ 10 is a loudspeaker that became a standard nearfield studio monitor in the music industry among rock and pop recording engineers . Launched in 1978 , the NS @-@ 10 started life as a bookshelf speaker destined for the domestic environment . It was poorly received but eventually became a valuable tool with which to mix rock recordings . The speaker has a characteristic white @-@ coloured mid – bass drive unit .\n\nTechnically , it is known as a speaker that easily reveals poor quality in recordings . Recording engineers sought to dull its treble response by hanging tissue paper in front of it , resulting in what became known as the \" tissue paper effect \" , a type of comb filtering . The NS @-@ 10 has been used to monitor a large number of successful recordings by numerous artists , leading Gizmodo to refer to it as \" the most important loudspeaker you never heard of \" . Yamaha discontinued the product in 2001 .\n\n= = History = =\n\nOriginally conceived as a domestic hi @-@ fi speaker , the NS @-@ 10 was designed by Akira Nakamura and launched in 1978 . It was sold at the $ 400 price point . The speaker was poorly received and its commercial life was short . However , it",
+      "token_counts": {
+        "olmoe": 264,
+        "granite": 317
+      }
+    },
+    {
+      "id": "wt-train-30-80-prefix",
+      "cluster": "= West Hendford Cricket Ground , Yeovil =",
+      "text": "West Hendford Cricket Ground was a first @-@ class cricket ground located in Yeovil , Somerset . The land for the ground was first leased by Yeovil Cricket Club in 1874 , and was also used for a range of other sports , most significantly hosting Yeovil Rugby Club in the 1890s , and then again from 1935 until the ground was closed . Significant improvements were made to the ground during the 1930s , including the opening of a new pavilion , jointly funded by the Rugby and Cricket clubs . The ground was demolished in 1944 when Westland Aircraft extended their factory , and both Yeovil Cricket Club and Rugby Club moved to Johnson Park .\n\nBetween 1935 and 1939 , the ground hosted five annual Somerset County Cricket Club matches in July or August ; the first of which nearly broke a county record for ticket sales on the gate . Somerset only won one of the five matches , the 1936 contest against Worcestershire .\n\n= = History = =\n\nYeovil and County Cricket Club was formed in 1865 , and was the first attempt at setting up a county cricket team for Somerset . The attempt was unsuccessful , and the club broke up . In 1874 , the club was re @-@ formed with the lesser remit , as Yeovil Cricket ",
+      "token_counts": {
+        "olmoe": 259,
+        "granite": 350
+      }
+    },
+    {
+      "id": "wt-train-31-318-prefix",
+      "cluster": "= John Cullen =",
+      "text": "Barry John Cullen ( born August 2 , 1964 ) is a Canadian former professional ice hockey centre who played in the National Hockey League ( NHL ) for the Pittsburgh Penguins , Hartford Whalers , Toronto Maple Leafs and Tampa Bay Lightning . He was a standout player for Boston University and is the school 's all @-@ time leading scorer . After the Buffalo Sabres selected him in the 1986 NHL Supplemental Draft but chose not to offer him a contract , Cullen signed with the Flint Spirits of the International Hockey League ( IHL ) for the 1987 – 88 season where he was named the IHL 's co @-@ Rookie of the Year and Most Valuable Player after leading the league in scoring .\n\nHis career was halted in 1997 when he was diagnosed with Non @-@ Hodgkin lymphoma . He attempted a brief comeback in 1998 after an 18 @-@ month battle with the disease , for which the NHL awarded him the Bill Masterton Memorial Trophy , before retiring to serve as an assistant coach for a year with the Lightning . Cullen played in two NHL All @-@ Star Games in his career . He joined his brother in the car dealership business after leaving the game , and briefly operated his own dealership until forced to close during th",
+      "token_counts": {
+        "olmoe": 261,
+        "granite": 343
+      }
+    },
+    {
+      "id": "wt-train-32-746-prefix",
+      "cluster": "= Ernie Cooksey =",
+      "text": "Ernest George Cooksey ( 11 June 1980 – 3 July 2008 ) was an English footballer , who was described as a utility player . He could play as a left @-@ sided defender and midfielder as well as in a central @-@ midfield role . He started as a trainee with Colchester United , before joining non @-@ League clubs Heybridge Swifts , Bishop 's Stortford , Chesham United and Bromley . In 2002 , he joined Southern Football League Premier Division side Crawley Town before turning professional with Football League side Oldham Athletic in 2003 .\n\nHe then moved to Rochdale in 2004 and Boston United in 2007 , totalling 140 appearances in the Football League over a four @-@ year period . He dropped down back into non @-@ League football , joining Conference National club Grays Athletic , making 19 league appearances .\n\nCooksey had a form of skin cancer removed from his back in 2006 , but was diagnosed with a recurrence of a malignant melanoma in February 2008 . He died in the early hours of 3 July 2008 , aged 28 .\n\n= = Football career = =\n\n= = = Early career = = =\n\nCooksey had started his career as a trainee with Colchester United , prior to moving onto a number of non @-@ League clubs . His first ",
+      "token_counts": {
+        "olmoe": 274,
+        "granite": 374
+      }
+    },
+    {
+      "id": "wt-train-33-1186-prefix",
+      "cluster": "= Back to Tennessee ( song ) =",
+      "text": "\" Back to Tennessee \" is a country rock song by American singer @-@ songwriter and actor Billy Ray Cyrus . It released as the second single from Cyrus ' eleventh studio album of the same name on February 2 , 2009 by Lyric Street Records . Cyrus drafted the song after learning that Hannah Montana : The Movie , a film he would star in , would be set in Tennessee . The song , developed with the aid of co @-@ songwriters Tamara Dunn and Matthew Wilder , includes country rock elements while describing Cyrus ' longing to return to the South , where he grew up , after spending several years in Los Angeles . \" Back to Tennessee \" was featured in both Hannah Montana : The Movie and its soundtrack .\n\n\" Back to Tennessee \" was well received by critics , though some felt it took the album 's message too literally . It was a moderate commercial achievement for Cyrus and charted within the top fifty of the Billboard magazine chart Hot Country Songs . The song 's music video was directed by Declan Whitebloom and features scenes of Cyrus at a beach inter cut with clips of Hannah Montana : The Movie . The song was performed in several venues .\n\n= = Development = =\n\nCyrus moved to Los Angeles to sta",
+      "token_counts": {
+        "olmoe": 259,
+        "granite": 318
+      }
+    },
+    {
+      "id": "wt-train-34-3037-prefix",
+      "cluster": "= Typhoon Imbudo =",
+      "text": "Typhoon Imbudo , known in the Philippines as Typhoon Harurot , was a powerful typhoon that struck the Philippines and southern China in July 2003 . The seventh named storm and fourth typhoon of the season , Imbudo formed on July 15 to the east of the Philippines . The storm moved generally west @-@ northward for much of its duration due to a ridge to the north . Favorable conditions allowed Imbudo to intensify , gradually at first before undergoing rapid deepening on July 19 . After reaching typhoon status , Imbudo strengthened further to peak 10 – minute sustained winds of 165 km / h ( 105 mph ) on July 20 . The typhoon made landfall on northern Luzon near peak intensity on July 22 , but quickly weakened over land . Once in the South China Sea , Imbudo re @-@ intensified slightly before making its final landfall in southern China near Yangjiang on July 24 , dissipating the next day .\n\nIn the Philippines , Imbudo was the strongest typhoon in five years , causing widespread flooding and power outages in the Cagayan Valley for weeks . Damage was heaviest in Isabela province near where the storm struck . Most of the banana crop was destroyed , and other crops sustained similar but les",
+      "token_counts": {
+        "olmoe": 262,
+        "granite": 338
+      }
+    },
+    {
+      "id": "wt-train-35-2893-prefix",
+      "cluster": "= December 1964 South Vietnamese coup =",
+      "text": "The December 1964 South Vietnamese coup took place before dawn on December 19 , 1964 , when the ruling military junta of South Vietnam led by General Nguyễn Khánh dissolved the High National Council ( HNC ) and arrested some of its members . The HNC was an unelected legislative @-@ style civilian advisory body they had created at the request of the United States — South Vietnam 's main sponsor — to give a veneer of civilian rule . The dissolution dismayed the Americans , particularly the ambassador , Maxwell D. Taylor , who engaged in an angry war of words with various generals including Khánh and threatened aid cuts . They were unable to do anything about the fait accompli that had been handed to them , because they strongly desired to win the Vietnam War and needed to support the Army of the Republic of Vietnam . Instead , Taylor 's searing verbal attacks were counterproductive as they galvanized the Vietnamese officers around the embattled Khánh . At the time , Khánh 's leadership was under threat from his fellow generals , as well as Taylor , who had fallen out with him and was seeking his removal .\n\nThe genesis of the removal of the HNC was a power struggle within the ruling j",
+      "token_counts": {
+        "olmoe": 254,
+        "granite": 328
+      }
+    },
+    {
+      "id": "wt-train-36-754-prefix",
+      "cluster": "= Paul Thomas Anderson =",
+      "text": "Paul Thomas Anderson ( born June 26 , 1970 ) also known as P.T. Anderson , is an American film director , screenwriter and producer . Interested in film @-@ making at a young age , Anderson was encouraged by his father Ernie Anderson ( a disc jockey , and television and radio announcer / voiceover artist ) to become a filmmaker .\n\nIn 1993 , he wrote and directed a short film titled Cigarettes & Coffee on a budget of $ 20 @,@ 000 . After he attended the Sundance Institute , Anderson had a deal with Rysher Entertainment to direct his first feature film , a neo @-@ noir crime thriller titled Hard Eight , in 1996 . Anderson received critical and commercial success for his film Boogie Nights ( 1997 ) , set during the Golden Age of Porn in the 1970s and 1980s . His third feature , Magnolia ( 1999 ) , received wide acclaim despite struggling at the box office .\n\nIn 2002 , the romantic comedy @-@ drama Punch @-@ Drunk Love , Anderson 's fourth feature , was released to generally favorable reviews . After a five @-@ year absence , the epic drama There Will Be Blood was released to critical acclaim in 2007 . In 2012 , Anderson 's sixth film , the drama The Master , was released to critical a",
+      "token_counts": {
+        "olmoe": 276,
+        "granite": 367
+      }
+    },
+    {
+      "id": "wt-train-37-2034-prefix",
+      "cluster": "= Invisible rail =",
+      "text": "The invisible rail , Wallace 's rail , or drummer rail ( Habroptila wallacii ) is a large flightless rail that is endemic to the island of Halmahera in North Maluku , Indonesia , where it inhabits impenetrable sago swamps adjacent to forests . Its plumage is predominantly dark slate @-@ grey , and the bare skin around its eyes , the long , thick bill , and the legs are all bright red . Its call is a low drumming sound which is accompanied by wing @-@ beating . The difficulty of seeing this shy bird in its dense habitat means that information on its behaviour is limited .\n\nRecorded dietary items include sago shoots and insects , and it also swallows small stones to help break up its food . It is apparently monogamous , but little else is known of its courtship behaviour . The only known nest was a shallow bowl in the top of a rotting tree stump that was lined with wood chips and dry leaves . The two young chicks were entirely covered in black down typical of precocial newly hatched rails . The estimated population of 3 @,@ 500 – 15 @,@ 000 birds and the restricted range mean that the invisible rail is classified as vulnerable by the International Union for Conservation of Nature ( I",
+      "token_counts": {
+        "olmoe": 263,
+        "granite": 319
+      }
+    },
+    {
+      "id": "wt-train-38-1355-prefix",
+      "cluster": "= Bath Assembly Rooms =",
+      "text": "The Bath Assembly Rooms , designed by John Wood , the Younger in 1769 , are a set of elegant assembly rooms located in the heart of the World Heritage City of Bath in England which are now open to the public as a visitor attraction . They are designated as a Grade I listed building .\n\nDuring the Georgian era Bath became fashionable . The architects John Wood , the Elder and his son John Wood , the Younger laid out new areas of housing for residents and visitors . Assembly rooms had been built early in the 18th century , but a new venue for balls , concerts and gambling was envisaged in the area between Queen Square , The Circus and the Royal Crescent . Robert Adam submitted a proposal that was rejected as too expensive . John Wood , the Younger raised funding through a Tontine and construction started in 1769 . The New or Upper Assembly Rooms opened with a grand ball in 1771 and became the hub of fashionable society , being frequented by Jane Austen and Charles Dickens , along with the nobility of the time .\n\nThe Bath stone building has rooms arranged in a U shape . There are four main function rooms in the complex : the 100 @-@ foot @-@ long ( 30 m ) ballroom — the largest Georgia",
+      "token_counts": {
+        "olmoe": 258,
+        "granite": 318
+      }
+    },
+    {
+      "id": "wt-train-39-843-prefix",
+      "cluster": "= A4232 road =",
+      "text": "The A4232 , which is also known either as the Peripheral Distributor Road ( PDR ) ( Welsh : Ffordd Ddosbarthu Ymylol ) or the Cardiff Link Road ( Welsh : Ffordd Gyswllt Caerdydd ) , is a distributor road in Cardiff , the capital of Wales .\n\nThe first section of the PDR to be completed was the Southern Way Link Road in 1978 and the last section was the Butetown Link Road in 1995 . Construction of the first phase of the final link road , the Eastern Bay Link Road , started on 17 March 2016 and is due to be completed by April 2017 . When fully completed , the road will form part of the Cardiff ring road system . The PDR runs west , south and east of Cardiff , with the M4 between junction 30 and junction 33 completing the northern section . The PDR is dual carriageway for its entire length except for the East Moors Viaduct , which is a single carriageway .\n\nThe PDR has been constructed in separate link roads of between 1 @.@ 61 km ( 1 @.@ 00 mi ) and 5 @.@ 47 km ( 3 @.@ 40 mi ) around Cardiff and to date 22 kilometres ( 14 mi ) including spurs have been opened to traffic , with plans for a further 5 @.@ 53 km ( 3 @.@ 44 mi ) . It has 4 large viaducts ( Ely Viaduct , Grangetown Viaduct ",
+      "token_counts": {
+        "olmoe": 319,
+        "granite": 385
+      }
+    }
+  ]
+}

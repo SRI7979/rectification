@@ -1,0 +1,5855 @@
+{
+  "scope": "historical OLMoE development intervention replay",
+  "source": "18c56aff9e8939d2d5f3872cff3e85591a5023f554bddac535196908012e2923",
+  "sources": {
+    "evaluate.py": "9ef605d809183c877f710091920ac9714451229e77cc579b2176b7e1b9f82a9e",
+    "layer.py": "125b4cce6c07c59b6ec4d1f81025dcbcca795400eec92929eab50903485bba15",
+    "protocol.py": "9e2dbdd2994affc075923e014bf9edb1e1344ddf34822ac70066d99e554fdc74",
+    "routefit.py": "e6f3e9a9366cf5492ba6a1818e64dd10a105236e8a2f42a76650d5290131ff0e",
+    "shared.py": "2728dc30187242cb4c0db0fec425f3a0ed79b1c821019509078748d5a53acb20",
+    "PROTOCOL.md": "51ac148d6f4839ef2ad5126f024761f7a87f9ca965d7d5fa7cc61032dc47f4d0",
+    "phase6/sideinfo/results/dev-0.json": "8831aeb8d050e26bda8906bd1a88eae433788c9f04b3a581d1b79722d0b12add",
+    "phase6/sideinfo/results/dev-1.json": "a22afbfe31eac17c76c238bcee6d771df4c6a6202fb2b5194788bfd9c4733ef9",
+    "phase6/sideinfo/results/dev-2.json": "c7df0e368be61796026bdcb040b533591780f714d6ffb119cc31a17a847a2e77"
+  },
+  "study_digest": "7307ab221b7347e6b5acd63e5e46d3aa5997a40d338abc376037836939d68a0c",
+  "arms": [
+    "bf16_shared32_single",
+    "bf16_home_injected"
+  ],
+  "articles": [
+    {
+      "id": "wt-train-48-1569",
+      "cluster": "= Curtis Woodhouse =",
+      "layers": [
+        {
+          "expert_input": {
+            "source_sse": 4738.147455779111,
+            "delta_sse": 0.0,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 1.3798436179486848,
+            "delta_sse": 0.003696660257254756,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 2.675139316985099,
+            "delta_sse": 0.0,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 4.663325684073538,
+            "delta_sse": 0.003725620915141059,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 0,
+          "messages": 224.0,
+          "mismatch_sse": 0.003442020677855595,
+          "quantization_sse": 0.0674947384512734,
+          "prediction_signal_sse": 0.34420207215998744
+        },
+        {
+          "expert_input": {
+            "source_sse": 7769.212331025677,
+            "delta_sse": 19.938899172621646,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 42.70041391026975,
+            "delta_sse": 0.2591216592478161,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 4.663325684073538,
+            "delta_sse": 0.003725620915141059,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 50.62541721339275,
+            "delta_sse": 0.279511158300183,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 9,
+          "messages": 228.0,
+          "mismatch_sse": 0.2850901911269901,
+          "quantization_sse": 0.08838746832952893,
+          "prediction_signal_sse": 28.509019079681366
+        },
+        {
+          "expert_input": {
+            "source_sse": 10388.018243590877,
+            "delta_sse": 238.30505641679372,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 2140.616047734694,
+            "delta_sse": 21.969410046944336,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 50.62541721339275,
+            "delta_sse": 0.279511158300183,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 2658.037662792378,
+            "delta_sse": 24.73333788110786,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 18,
+          "messages": 228.0,
+          "mismatch_sse": 21.85376256865611,
+          "quantization_sse": 0.137295902823098,
+          "prediction_signal_sse": 2185.375722871998
+        },
+        {
+          "expert_input": {
+            "source_sse": 12766.047178999903,
+            "delta_sse": 682.9490853425785,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 58.84645783304664,
+            "delta_sse": 0.9854881915849282,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 2658.037662792378,
+            "delta_sse": 24.73333788110786,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 3488.510697475775,
+            "delta_sse": 32.74539199038453,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 23,
+          "messages": 230.0,
+          "mismatch_sse": 0.5310779487029862,
+          "quantization_sse": 0.18822958101600307,
+          "prediction_signal_sse": 53.10779104077574
+        },
+        {
+          "expert_input": {
+            "source_sse": 17351.25323710655,
+            "delta_sse": 1349.4633745194863,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 21.152236434415826,
+            "delta_sse": 1.0133315106623986,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3488.510697475775,
+            "delta_sse": 32.74539199038453,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 3535.986499731974,
+            "delta_sse": 33.9744963496991,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 24,
+          "messages": 232.0,
+          "mismatch_sse": 0.16625422765605435,
+          "quantization_sse": 0.23700112314008948,
+          "prediction_signal_sse": 16.625418892963353
+        },
+        {
+          "expert_input": {
+            "source_sse": 21094.65985356344,
+            "delta_sse": 2158.7628038458583,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 5.499457507740491,
+            "delta_sse": 1.5170106369514942,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3535.986499731974,
+            "delta_sse": 33.9744963496991,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 3542.080221541942,
+            "delta_sse": 34.83650921667464,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 22,
+          "messages": 231.0,
+          "mismatch_sse": 0.007976723385411333,
+          "quantization_sse": 0.3859459716550191,
+          "prediction_signal_sse": 0.7976724361669767
+        },
+        {
+          "expert_input": {
+            "source_sse": 24469.499524433166,
+            "delta_sse": 3164.3525334228616,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 5.664013684039492,
+            "delta_sse": 1.9315192062538582,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3542.080221541942,
+            "delta_sse": 34.83650921667464,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 3579.6043103611914,
+            "delta_sse": 35.479238567896076,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 27,
+          "messages": 248.0,
+          "mismatch_sse": 0.005636522381735176,
+          "quantization_sse": 0.40106383779493626,
+          "prediction_signal_sse": 0.5636522395216161
+        },
+        {
+          "expert_input": {
+            "source_sse": 25680.603995881567,
+            "delta_sse": 3509.8000293355435,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 9.173579755659157,
+            "delta_sse": 3.0557545703613602,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3579.6043103611914,
+            "delta_sse": 35.479238567896076,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 3593.292751062966,
+            "delta_sse": 37.30442124099508,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 31,
+          "messages": 247.0,
+          "mismatch_sse": 0.008198245202947874,
+          "quantization_sse": 0.7164631931955228,
+          "prediction_signal_sse": 0.8198244954037364
+        },
+        {
+          "expert_input": {
+            "source_sse": 28357.959194559055,
+            "delta_sse": 3887.403125460689,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 20.41802107379582,
+            "delta_sse": 3.744793141009506,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3593.292751062966,
+            "delta_sse": 37.30442124099508,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 3984.253942774787,
+            "delta_sse": 35.861212248134784,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 29,
+          "messages": 235.0,
+          "mismatch_sse": 0.10591033283344586,
+          "quantization_sse": 0.8053979487449396,
+          "prediction_signal_sse": 10.59103520734061
+        },
+        {
+          "expert_input": {
+            "source_sse": 33782.30070555506,
+            "delta_sse": 4473.554518293809,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 65.92516529840739,
+            "delta_sse": 7.603191749307967,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3984.253942774787,
+            "delta_sse": 35.861212248134784,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 4858.72657384261,
+            "delta_sse": 35.10259960622534,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 23,
+          "messages": 224.0,
+          "mismatch_sse": 0.40421168871353075,
+          "quantization_sse": 1.7758795949048363,
+          "prediction_signal_sse": 40.42116483481368
+        },
+        {
+          "expert_input": {
+            "source_sse": 40958.528110661064,
+            "delta_sse": 5234.756531037263,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 60.93651356093899,
+            "delta_sse": 14.485394973618755,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 4858.72657384261,
+            "delta_sse": 35.10259960622534,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 5379.710673373681,
+            "delta_sse": 48.13154736421848,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 25,
+          "messages": 236.0,
+          "mismatch_sse": 0.06636860051571603,
+          "quantization_sse": 3.807726101767912,
+          "prediction_signal_sse": 6.6368597572727595
+        },
+        {
+          "expert_input": {
+            "source_sse": 51466.19046555591,
+            "delta_sse": 6939.5524414595875,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 112.51418367440131,
+            "delta_sse": 26.94687505565133,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 5379.710673373681,
+            "delta_sse": 48.13154736421848,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 5084.553934806547,
+            "delta_sse": 67.02077570879646,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 18,
+          "messages": 240.0,
+          "mismatch_sse": 0.2332236257857403,
+          "quantization_sse": 7.28106517764536,
+          "prediction_signal_sse": 23.322360181686236
+        },
+        {
+          "expert_input": {
+            "source_sse": 61542.8473796754,
+            "delta_sse": 8008.939170302732,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 216.11651007040774,
+            "delta_sse": 53.85280415854309,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 5084.553934806547,
+            "delta_sse": 67.02077570879646,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 5488.108238594222,
+            "delta_sse": 114.38501246538453,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 13,
+          "messages": 219.0,
+          "mismatch_sse": 0.18112712281981658,
+          "quantization_sse": 14.86900851174505,
+          "prediction_signal_sse": 18.112711906491313
+        },
+        {
+          "expert_input": {
+            "source_sse": 73483.32180824032,
+            "delta_sse": 9577.450953814065,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 258.4633302207752,
+            "delta_sse": 79.36867300780963,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 5488.108238594222,
+            "delta_sse": 114.38501246538453,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 6021.243090613501,
+            "delta_sse": 180.76018964280615,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 22,
+          "messages": 225.0,
+          "mismatch_sse": 0.18962122592256492,
+          "quantization_sse": 21.782183907274884,
+          "prediction_signal_sse": 18.96212207591452
+        },
+        {
+          "expert_input": {
+            "source_sse": 81624.91926845719,
+            "delta_sse": 11306.233348693682,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 829.4460452006394,
+            "delta_sse": 164.7740764116258,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 6021.243090613501,
+            "delta_sse": 180.76018964280615,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 5249.264389623368,
+            "delta_sse": 336.54096572279377,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 22,
+          "messages": 217.0,
+          "mismatch_sse": 2.105465594712257,
+          "quantization_sse": 40.000868454044394,
+          "prediction_signal_sse": 210.54652986450674
+        },
+        {
+          "expert_input": {
+            "source_sse": 75631.91425435725,
+            "delta_sse": 14295.22343490971,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 1968.3194309634978,
+            "delta_sse": 270.80840843312944,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 5249.264389623368,
+            "delta_sse": 336.54096572279377,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 5901.6889613378735,
+            "delta_sse": 633.4858327313741,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 24,
+          "messages": 209.0,
+          "mismatch_sse": 3.8585073883004952,
+          "quantization_sse": 64.73041018657386,
+          "prediction_signal_sse": 385.8507172688842
+        }
+      ],
+      "ce": {
+        "targets": 47,
+        "loss_original": 149.2491277925845,
+        "loss_injected": 158.8777344783933,
+        "loss_delta": 9.628606685808789,
+        "linear": -0.9846396460101674,
+        "kl": 10.613246331818907,
+        "max_identity_error": 1.8686354547048367e-13,
+        "logit_delta_sse": 2019695.9869119197,
+        "logit_count": 2364288
+      }
+    },
+    {
+      "id": "wt-train-49-2569",
+      "cluster": "= Species of Allosaurus =",
+      "layers": [
+        {
+          "expert_input": {
+            "source_sse": 5748.432381973554,
+            "delta_sse": 0.0,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 1.8016600021705096,
+            "delta_sse": 0.0011635798997850148,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3.9334286456606318,
+            "delta_sse": 0.0,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 5.76547608902607,
+            "delta_sse": 0.0011951472585032263,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 0,
+          "messages": 239.0,
+          "mismatch_sse": 0.0013066767112555056,
+          "quantization_sse": 0.09911522009610962,
+          "prediction_signal_sse": 0.13066767296459147
+        },
+        {
+          "expert_input": {
+            "source_sse": 9109.001676651991,
+            "delta_sse": 5.122102679621847,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 58.482850947673455,
+            "delta_sse": 0.3303064927081283,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 5.76547608902607,
+            "delta_sse": 0.0011951472585032263,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 68.46632480701312,
+            "delta_sse": 0.3468358300248662,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 3,
+          "messages": 231.0,
+          "mismatch_sse": 0.3844162013449619,
+          "quantization_sse": 0.14676813584947013,
+          "prediction_signal_sse": 38.44161155209531
+        },
+        {
+          "expert_input": {
+            "source_sse": 11775.315819469017,
+            "delta_sse": 97.48764753496334,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 1931.0590842409895,
+            "delta_sse": 20.26689648614791,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 68.46632480701312,
+            "delta_sse": 0.3468358300248662,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 2557.7305706089073,
+            "delta_sse": 23.837759937787155,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 11,
+          "messages": 223.0,
+          "mismatch_sse": 19.617148010948796,
+          "quantization_sse": 0.1531350947334431,
+          "prediction_signal_sse": 1961.7143127407878
+        },
+        {
+          "expert_input": {
+            "source_sse": 13917.329008351284,
+            "delta_sse": 407.30200683482883,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 58.87538328444375,
+            "delta_sse": 0.9791263179177061,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 2557.7305706089073,
+            "delta_sse": 23.837759937787155,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 3373.551374891911,
+            "delta_sse": 32.115982747287894,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 20,
+          "messages": 241.0,
+          "mismatch_sse": 0.5392039719750628,
+          "quantization_sse": 0.23075990692154846,
+          "prediction_signal_sse": 53.92040053517803
+        },
+        {
+          "expert_input": {
+            "source_sse": 18128.949378934554,
+            "delta_sse": 997.2305679262992,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 22.788221937509878,
+            "delta_sse": 0.9285055297294916,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3373.551374891911,
+            "delta_sse": 32.115982747287894,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 3418.232045634369,
+            "delta_sse": 33.234702954713,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 24,
+          "messages": 229.0,
+          "mismatch_sse": 0.17793979165753626,
+          "quantization_sse": 0.25797464791048696,
+          "prediction_signal_sse": 17.793980729181385
+        },
+        {
+          "expert_input": {
+            "source_sse": 21606.291099297436,
+            "delta_sse": 1520.1176479258252,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 6.394310720050187,
+            "delta_sse": 1.386852211369903,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3418.232045634369,
+            "delta_sse": 33.234702954713,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 3426.666705538096,
+            "delta_sse": 34.08341600674902,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 24,
+          "messages": 221.0,
+          "mismatch_sse": 0.005848835352196602,
+          "quantization_sse": 0.5006271063666645,
+          "prediction_signal_sse": 0.5848834735370474
+        },
+        {
+          "expert_input": {
+            "source_sse": 24623.001176839818,
+            "delta_sse": 2254.5430840686586,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 18.309408886039588,
+            "delta_sse": 1.9909293248521391,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3426.666705538096,
+            "delta_sse": 34.08341600674902,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 3476.595028654925,
+            "delta_sse": 34.85791841707936,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 28,
+          "messages": 233.0,
+          "mismatch_sse": 0.05954198991733506,
+          "quantization_sse": 0.7076525514494278,
+          "prediction_signal_sse": 5.9541996124826255
+        },
+        {
+          "expert_input": {
+            "source_sse": 25721.995431206167,
+            "delta_sse": 2529.6803039598244,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 8.279622954593318,
+            "delta_sse": 2.395376437371799,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3476.595028654925,
+            "delta_sse": 34.85791841707936,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 3493.2314127723753,
+            "delta_sse": 36.01635541893347,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 22,
+          "messages": 237.0,
+          "mismatch_sse": 0.007327900665814013,
+          "quantization_sse": 0.6188060036802199,
+          "prediction_signal_sse": 0.7327901092139655
+        },
+        {
+          "expert_input": {
+            "source_sse": 27574.0974903321,
+            "delta_sse": 2972.751154738943,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 21.706322359418742,
+            "delta_sse": 3.5565025093049085,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3493.2314127723753,
+            "delta_sse": 36.01635541893347,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 3879.8496610997554,
+            "delta_sse": 34.70165834309546,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 26,
+          "messages": 226.0,
+          "mismatch_sse": 0.1036939371591643,
+          "quantization_sse": 0.8604183243805892,
+          "prediction_signal_sse": 10.369394658366218
+        },
+        {
+          "expert_input": {
+            "source_sse": 32906.44879763943,
+            "delta_sse": 3515.5458304956064,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 67.7884760389938,
+            "delta_sse": 6.833579648838558,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3879.8496610997554,
+            "delta_sse": 34.70165834309546,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 4740.046863691373,
+            "delta_sse": 34.19540141535663,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 14,
+          "messages": 245.0,
+          "mismatch_sse": 0.397745706642354,
+          "quantization_sse": 2.304475778619235,
+          "prediction_signal_sse": 39.77458191930782
+        },
+        {
+          "expert_input": {
+            "source_sse": 39885.4664557752,
+            "delta_sse": 4139.03554748666,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 58.29659623328485,
+            "delta_sse": 11.899236609520663,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 4740.046863691373,
+            "delta_sse": 34.19540141535663,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 5238.298751426842,
+            "delta_sse": 43.170266696238286,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 23,
+          "messages": 239.0,
+          "mismatch_sse": 0.025938015242445545,
+          "quantization_sse": 3.4558485346497037,
+          "prediction_signal_sse": 2.5938015195715707
+        },
+        {
+          "expert_input": {
+            "source_sse": 51005.93517637586,
+            "delta_sse": 5060.059679088111,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 93.71348267397903,
+            "delta_sse": 21.210485910637736,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 5238.298751426842,
+            "delta_sse": 43.170266696238286,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 4998.16065365938,
+            "delta_sse": 57.027555733485315,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 25,
+          "messages": 247.0,
+          "mismatch_sse": 0.15260530504383496,
+          "quantization_sse": 6.622901040598663,
+          "prediction_signal_sse": 15.260527512524277
+        },
+        {
+          "expert_input": {
+            "source_sse": 61980.10240218119,
+            "delta_sse": 6302.368489678218,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 208.0173297953063,
+            "delta_sse": 52.195458758300205,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 4998.16065365938,
+            "delta_sse": 57.027555733485315,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 5369.967738774536,
+            "delta_sse": 104.39857096136711,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 19,
+          "messages": 218.0,
+          "mismatch_sse": 0.09150714325915033,
+          "quantization_sse": 16.263113966884703,
+          "prediction_signal_sse": 9.15071442941553
+        },
+        {
+          "expert_input": {
+            "source_sse": 74441.15371905708,
+            "delta_sse": 8993.278434046675,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 270.0534990145376,
+            "delta_sse": 93.50197790272375,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 5369.967738774536,
+            "delta_sse": 104.39857096136711,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 5833.4647503011765,
+            "delta_sse": 173.67913797003075,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 17,
+          "messages": 228.0,
+          "mismatch_sse": 0.16546798045135347,
+          "quantization_sse": 24.252215728207375,
+          "prediction_signal_sse": 16.546797281029285
+        },
+        {
+          "expert_input": {
+            "source_sse": 84280.28275607634,
+            "delta_sse": 11720.380163644095,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 709.580575225986,
+            "delta_sse": 177.38774066565978,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 5833.4647503011765,
+            "delta_sse": 173.67913797003075,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 4833.385969313874,
+            "delta_sse": 323.96874926223336,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 22,
+          "messages": 232.0,
+          "mismatch_sse": 1.8271523728594161,
+          "quantization_sse": 37.18183508078073,
+          "prediction_signal_sse": 182.71523141095167
+        },
+        {
+          "expert_input": {
+            "source_sse": 80595.39538128134,
+            "delta_sse": 17012.662611420612,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 1479.3629494564234,
+            "delta_sse": 335.8456602661702,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 4833.385969313874,
+            "delta_sse": 323.96874926223336,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 4399.839038981598,
+            "delta_sse": 648.1395563771621,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 21,
+          "messages": 236.0,
+          "mismatch_sse": 2.615423213901522,
+          "quantization_sse": 69.00186465331353,
+          "prediction_signal_sse": 261.5423146478133
+        }
+      ],
+      "ce": {
+        "targets": 47,
+        "loss_original": 137.79134857977172,
+        "loss_injected": 150.7244295992995,
+        "loss_delta": 12.933081019527764,
+        "linear": -4.701855412267857,
+        "kl": 17.63493643179583,
+        "max_identity_error": 1.4880327872668353e-13,
+        "logit_delta_sse": 2494516.11484406,
+        "logit_count": 2364288
+      }
+    },
+    {
+      "id": "wt-train-50-6909",
+      "cluster": "= Crazy in Love =",
+      "layers": [
+        {
+          "expert_input": {
+            "source_sse": 5404.431502178998,
+            "delta_sse": 0.0,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 1.3427008733824848,
+            "delta_sse": 0.0015782206672964494,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3.435722938107178,
+            "delta_sse": 0.0,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 5.07556157673107,
+            "delta_sse": 0.0016073892400338963,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 0,
+          "messages": 230.0,
+          "mismatch_sse": 0.0017123393818447852,
+          "quantization_sse": 0.07515076767367646,
+          "prediction_signal_sse": 0.17123394437930983
+        },
+        {
+          "expert_input": {
+            "source_sse": 8517.64874624179,
+            "delta_sse": 8.552592289063114,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 33.96736577877784,
+            "delta_sse": 0.3783113869315318,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 5.07556157673107,
+            "delta_sse": 0.0016073892400338963,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 40.68694148568184,
+            "delta_sse": 0.3946577201074817,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 2,
+          "messages": 221.0,
+          "mismatch_sse": 0.41088891520401205,
+          "quantization_sse": 0.12730491093225282,
+          "prediction_signal_sse": 41.08888341574402
+        },
+        {
+          "expert_input": {
+            "source_sse": 11156.617158061283,
+            "delta_sse": 168.75264487062844,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 1867.0288147813767,
+            "delta_sse": 20.54643565055231,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 40.68694148568184,
+            "delta_sse": 0.3946577201074817,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 2297.828952314306,
+            "delta_sse": 24.948391393737147,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 12,
+          "messages": 230.0,
+          "mismatch_sse": 18.7813889121751,
+          "quantization_sse": 0.13986412681833826,
+          "prediction_signal_sse": 1878.138647071914
+        },
+        {
+          "expert_input": {
+            "source_sse": 13307.624036122874,
+            "delta_sse": 573.9919164932179,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 57.15726187932458,
+            "delta_sse": 0.9566982942769174,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 2297.828952314306,
+            "delta_sse": 24.948391393737147,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 3047.7136712121633,
+            "delta_sse": 32.61491991757221,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 30,
+          "messages": 243.0,
+          "mismatch_sse": 0.5253301013086684,
+          "quantization_sse": 0.17152304147430186,
+          "prediction_signal_sse": 52.533000576154336
+        },
+        {
+          "expert_input": {
+            "source_sse": 17766.007800877887,
+            "delta_sse": 1311.1846142007323,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 17.057922798914074,
+            "delta_sse": 0.9452456738693292,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3047.7136712121633,
+            "delta_sse": 32.61491991757221,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 3096.0335543602164,
+            "delta_sse": 33.86225194253569,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 19,
+          "messages": 225.0,
+          "mismatch_sse": 0.16953860633982742,
+          "quantization_sse": 0.23032844953240783,
+          "prediction_signal_sse": 16.95386126546964
+        },
+        {
+          "expert_input": {
+            "source_sse": 21652.10378628238,
+            "delta_sse": 2020.3264909740076,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 5.3470927032017,
+            "delta_sse": 1.4517785612135383,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3096.0335543602164,
+            "delta_sse": 33.86225194253569,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 3102.0494052985755,
+            "delta_sse": 34.7242997201418,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 23,
+          "messages": 241.0,
+          "mismatch_sse": 0.005851787538944109,
+          "quantization_sse": 0.387134228618379,
+          "prediction_signal_sse": 0.5851787298925046
+        },
+        {
+          "expert_input": {
+            "source_sse": 24642.290462587815,
+            "delta_sse": 2967.1417504059923,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 6.0134170194552,
+            "delta_sse": 2.084977490969183,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3102.0494052985755,
+            "delta_sse": 34.7242997201418,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 3136.196470190054,
+            "delta_sse": 35.50323970309829,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 31,
+          "messages": 229.0,
+          "mismatch_sse": 0.0046411881516519315,
+          "quantization_sse": 0.4713121006061556,
+          "prediction_signal_sse": 0.4641187914603506
+        },
+        {
+          "expert_input": {
+            "source_sse": 25788.678688790715,
+            "delta_sse": 3542.2487420249918,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 7.552474647594024,
+            "delta_sse": 2.7335167121158794,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3136.196470190054,
+            "delta_sse": 35.50323970309829,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 3146.695694767471,
+            "delta_sse": 36.873517302994,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 24,
+          "messages": 233.0,
+          "mismatch_sse": 0.005361401144341471,
+          "quantization_sse": 0.5703960269165691,
+          "prediction_signal_sse": 0.5361401017726166
+        },
+        {
+          "expert_input": {
+            "source_sse": 28269.434074777026,
+            "delta_sse": 4080.8411848519813,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 21.694859106963946,
+            "delta_sse": 4.223159091500605,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3146.695694767471,
+            "delta_sse": 36.873517302994,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 3514.1364205346267,
+            "delta_sse": 36.24799000625764,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 28,
+          "messages": 243.0,
+          "mismatch_sse": 0.10270662863206326,
+          "quantization_sse": 0.8350761234760284,
+          "prediction_signal_sse": 10.270662853872636
+        },
+        {
+          "expert_input": {
+            "source_sse": 33933.57189729577,
+            "delta_sse": 5128.826086387798,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 61.78218151792066,
+            "delta_sse": 7.587184512251287,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3514.1364205346267,
+            "delta_sse": 36.24799000625764,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 4331.096600115335,
+            "delta_sse": 35.95062501271309,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 24,
+          "messages": 238.0,
+          "mismatch_sse": 0.3971269105747979,
+          "quantization_sse": 1.5830523067343165,
+          "prediction_signal_sse": 39.712691952096066
+        },
+        {
+          "expert_input": {
+            "source_sse": 40210.35691218042,
+            "delta_sse": 6153.1202245012955,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 57.27644229347886,
+            "delta_sse": 14.616305322981182,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 4331.096600115335,
+            "delta_sse": 35.95062501271309,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 4846.036861345137,
+            "delta_sse": 48.85153614953924,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 21,
+          "messages": 243.0,
+          "mismatch_sse": 0.035890248787836754,
+          "quantization_sse": 3.764292808227765,
+          "prediction_signal_sse": 3.589024777407758
+        },
+        {
+          "expert_input": {
+            "source_sse": 51206.081213113495,
+            "delta_sse": 7689.998633851886,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 90.13083833876928,
+            "delta_sse": 24.16752806837603,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 4846.036861345137,
+            "delta_sse": 48.85153614953924,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 4666.12000752082,
+            "delta_sse": 67.73285745562998,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 23,
+          "messages": 242.0,
+          "mismatch_sse": 0.17370560818426384,
+          "quantization_sse": 6.0453511271953175,
+          "prediction_signal_sse": 17.370561416260898
+        },
+        {
+          "expert_input": {
+            "source_sse": 60726.004647779075,
+            "delta_sse": 9127.41768108802,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 153.45432143197053,
+            "delta_sse": 48.607128251155416,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 4666.12000752082,
+            "delta_sse": 67.73285745562998,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 4958.617354252984,
+            "delta_sse": 110.83537965937012,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 30,
+          "messages": 212.0,
+          "mismatch_sse": 0.11397866099287057,
+          "quantization_sse": 11.829434240338742,
+          "prediction_signal_sse": 11.397866032843012
+        },
+        {
+          "expert_input": {
+            "source_sse": 72758.09461818608,
+            "delta_sse": 11352.940046630509,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 205.85415397586735,
+            "delta_sse": 73.30624074598751,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 4958.617354252984,
+            "delta_sse": 110.83537965937012,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 5352.392113432739,
+            "delta_sse": 173.9475859626673,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 25,
+          "messages": 234.0,
+          "mismatch_sse": 0.14240209179581598,
+          "quantization_sse": 15.948986011026136,
+          "prediction_signal_sse": 14.240208474147948
+        },
+        {
+          "expert_input": {
+            "source_sse": 81139.17549695016,
+            "delta_sse": 13158.936149350444,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 582.9176456043733,
+            "delta_sse": 157.94672246902647,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 5352.392113432739,
+            "delta_sse": 173.9475859626673,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 4725.505114316173,
+            "delta_sse": 321.0633951717973,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 21,
+          "messages": 228.0,
+          "mismatch_sse": 1.861310173814104,
+          "quantization_sse": 29.40899609821645,
+          "prediction_signal_sse": 186.1309867896889
+        },
+        {
+          "expert_input": {
+            "source_sse": 74931.6125396328,
+            "delta_sse": 16461.735527486704,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 1501.3806908920676,
+            "delta_sse": 298.8168657869239,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 4725.505114316173,
+            "delta_sse": 321.0633951717973,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 4924.297817479368,
+            "delta_sse": 666.9610096008373,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 24,
+          "messages": 229.0,
+          "mismatch_sse": 2.884747567877639,
+          "quantization_sse": 56.369349321350455,
+          "prediction_signal_sse": 288.4747389233671
+        }
+      ],
+      "ce": {
+        "targets": 47,
+        "loss_original": 173.17396282736888,
+        "loss_injected": 180.13358972504142,
+        "loss_delta": 6.959626897672539,
+        "linear": -8.98370441425722,
+        "kl": 15.943331311929393,
+        "max_identity_error": 1.9617640845126516e-13,
+        "logit_delta_sse": 2210036.467986596,
+        "logit_count": 2364288
+      }
+    },
+    {
+      "id": "wt-train-51-386",
+      "cluster": "= Nebraska Highway 88 =",
+      "layers": [
+        {
+          "expert_input": {
+            "source_sse": 5179.535724428636,
+            "delta_sse": 0.0,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 1.7027250920473422,
+            "delta_sse": 0.005699783072082741,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3.2847457592370484,
+            "delta_sse": 0.0,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 5.740105216102496,
+            "delta_sse": 0.005740707114777088,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 0,
+          "messages": 235.0,
+          "mismatch_sse": 0.006440853096510324,
+          "quantization_sse": 0.0788665471521881,
+          "prediction_signal_sse": 0.6440852976320457
+        },
+        {
+          "expert_input": {
+            "source_sse": 8351.125067236095,
+            "delta_sse": 20.5098689891595,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 42.910475449689066,
+            "delta_sse": 0.25261243583921317,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 5.740105216102496,
+            "delta_sse": 0.005740707114777088,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 52.6562262276055,
+            "delta_sse": 0.28997174486794464,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 5,
+          "messages": 232.0,
+          "mismatch_sse": 0.3135695052666492,
+          "quantization_sse": 0.09033237449739318,
+          "prediction_signal_sse": 31.356949102719227
+        },
+        {
+          "expert_input": {
+            "source_sse": 10843.790720318164,
+            "delta_sse": 178.64659638282924,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 2361.2579530376224,
+            "delta_sse": 22.502795268522434,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 52.6562262276055,
+            "delta_sse": 0.28997174486794464,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 2827.969918608386,
+            "delta_sse": 23.68285967104775,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 17,
+          "messages": 218.0,
+          "mismatch_sse": 22.29958860321718,
+          "quantization_sse": 0.11816520651700557,
+          "prediction_signal_sse": 2229.958417833369
+        },
+        {
+          "expert_input": {
+            "source_sse": 13025.331273935722,
+            "delta_sse": 569.1050470409823,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 57.632872506209154,
+            "delta_sse": 0.9173189968319214,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 2827.969918608386,
+            "delta_sse": 23.68285967104775,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 3651.9455660367457,
+            "delta_sse": 31.462102595703925,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 18,
+          "messages": 223.0,
+          "mismatch_sse": 0.5394192322837768,
+          "quantization_sse": 0.15754745675758386,
+          "prediction_signal_sse": 53.941926794371284
+        },
+        {
+          "expert_input": {
+            "source_sse": 17576.8344692912,
+            "delta_sse": 1181.1706541668227,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 27.24680060430512,
+            "delta_sse": 1.034402565404159,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3651.9455660367457,
+            "delta_sse": 31.462102595703925,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 3693.3561102506483,
+            "delta_sse": 32.60885203470605,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 23,
+          "messages": 228.0,
+          "mismatch_sse": 0.2516707886323033,
+          "quantization_sse": 0.2503989014462604,
+          "prediction_signal_sse": 25.167078535092514
+        },
+        {
+          "expert_input": {
+            "source_sse": 21654.553516952063,
+            "delta_sse": 1990.3008864258995,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 4.559742522564411,
+            "delta_sse": 1.129933912674464,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3693.3561102506483,
+            "delta_sse": 32.60885203470605,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 3698.467373653327,
+            "delta_sse": 33.215712027763026,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 30,
+          "messages": 228.0,
+          "mismatch_sse": 0.0041051121402517765,
+          "quantization_sse": 0.2810324104557367,
+          "prediction_signal_sse": 0.41051117454480845
+        },
+        {
+          "expert_input": {
+            "source_sse": 24453.67532426966,
+            "delta_sse": 2713.724921456913,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 7.0715239720580225,
+            "delta_sse": 2.6160232103646837,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3698.467373653327,
+            "delta_sse": 33.215712027763026,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 3737.075132000988,
+            "delta_sse": 34.69878733027875,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 21,
+          "messages": 247.0,
+          "mismatch_sse": 0.006881179376364344,
+          "quantization_sse": 0.4700312142340408,
+          "prediction_signal_sse": 0.6881179400952533
+        },
+        {
+          "expert_input": {
+            "source_sse": 25868.4077291528,
+            "delta_sse": 3721.3458433913247,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 7.590563215708026,
+            "delta_sse": 2.7192188236569477,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3737.075132000988,
+            "delta_sse": 34.69878733027875,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 3748.9263725292817,
+            "delta_sse": 37.204606086916115,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 26,
+          "messages": 239.0,
+          "mismatch_sse": 0.008148932657377372,
+          "quantization_sse": 0.5360518370434875,
+          "prediction_signal_sse": 0.8148932180047268
+        },
+        {
+          "expert_input": {
+            "source_sse": 28190.866066014634,
+            "delta_sse": 4229.154266764036,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 19.613647306283653,
+            "delta_sse": 3.7198785113746085,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3748.9263725292817,
+            "delta_sse": 37.204606086916115,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 4143.799804808986,
+            "delta_sse": 36.443645201269035,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 26,
+          "messages": 240.0,
+          "mismatch_sse": 0.10360381884834169,
+          "quantization_sse": 0.7520559978947858,
+          "prediction_signal_sse": 10.360380909340165
+        },
+        {
+          "expert_input": {
+            "source_sse": 33358.219682978626,
+            "delta_sse": 5145.185670566795,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 63.52900623928129,
+            "delta_sse": 7.575398475759352,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 4143.799804808986,
+            "delta_sse": 36.443645201269035,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 5064.010508955558,
+            "delta_sse": 37.405229487693816,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 34,
+          "messages": 223.0,
+          "mismatch_sse": 0.4045204305214156,
+          "quantization_sse": 1.693234850994486,
+          "prediction_signal_sse": 40.45203888515243
+        },
+        {
+          "expert_input": {
+            "source_sse": 39894.4678524966,
+            "delta_sse": 5622.658975814425,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 50.448886867807175,
+            "delta_sse": 12.43592688813036,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 5064.010508955558,
+            "delta_sse": 37.405229487693816,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 5565.038697804504,
+            "delta_sse": 44.503017357844385,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 30,
+          "messages": 227.0,
+          "mismatch_sse": 0.05232812339954762,
+          "quantization_sse": 3.0066845581750385,
+          "prediction_signal_sse": 5.232812016445678
+        },
+        {
+          "expert_input": {
+            "source_sse": 50342.598428583595,
+            "delta_sse": 7116.079481422206,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 91.58189626354711,
+            "delta_sse": 22.640839000906368,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 5565.038697804504,
+            "delta_sse": 44.503017357844385,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 5282.953540691137,
+            "delta_sse": 61.333721698808404,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 23,
+          "messages": 244.0,
+          "mismatch_sse": 0.2324477072695572,
+          "quantization_sse": 5.801314063264726,
+          "prediction_signal_sse": 23.244774103164673
+        },
+        {
+          "expert_input": {
+            "source_sse": 60824.11675087584,
+            "delta_sse": 8421.514735056731,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 133.52031152645952,
+            "delta_sse": 39.73810792105729,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 5282.953540691137,
+            "delta_sse": 61.333721698808404,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 5557.443067188795,
+            "delta_sse": 97.95821691382207,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 18,
+          "messages": 219.0,
+          "mismatch_sse": 0.12910526965652025,
+          "quantization_sse": 10.923037576474599,
+          "prediction_signal_sse": 12.910526520921849
+        },
+        {
+          "expert_input": {
+            "source_sse": 71576.44849049044,
+            "delta_sse": 10493.090842092244,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 246.58200658757931,
+            "delta_sse": 83.42449673727128,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 5557.443067188795,
+            "delta_sse": 97.95821691382207,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 6013.8492916638825,
+            "delta_sse": 174.6050852920501,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 21,
+          "messages": 239.0,
+          "mismatch_sse": 0.24739083079794,
+          "quantization_sse": 20.89241015618245,
+          "prediction_signal_sse": 24.7390818833519
+        },
+        {
+          "expert_input": {
+            "source_sse": 80651.97303141432,
+            "delta_sse": 13177.240108240885,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 722.7710305774826,
+            "delta_sse": 163.41265261119963,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 6013.8492916638825,
+            "delta_sse": 174.6050852920501,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 4793.115844416689,
+            "delta_sse": 322.0911829995214,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 18,
+          "messages": 230.0,
+          "mismatch_sse": 2.0565712067251525,
+          "quantization_sse": 34.60313013619816,
+          "prediction_signal_sse": 205.65708274331337
+        },
+        {
+          "expert_input": {
+            "source_sse": 74813.61540278478,
+            "delta_sse": 16377.780992805438,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 1835.1417243538172,
+            "delta_sse": 306.15333053579127,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 4793.115844416689,
+            "delta_sse": 322.0911829995214,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 5318.694241788209,
+            "delta_sse": 674.6327022131336,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 32,
+          "messages": 203.0,
+          "mismatch_sse": 3.459137624609866,
+          "quantization_sse": 69.74188970029354,
+          "prediction_signal_sse": 345.91374717466533
+        }
+      ],
+      "ce": {
+        "targets": 47,
+        "loss_original": 159.59740989759905,
+        "loss_injected": 171.50687024458801,
+        "loss_delta": 11.90946034698897,
+        "linear": -1.372824804789699,
+        "kl": 13.282285151778481,
+        "max_identity_error": 1.0591527654923993e-13,
+        "logit_delta_sse": 2482240.3563222494,
+        "logit_count": 2364288
+      }
+    },
+    {
+      "id": "wt-train-52-203",
+      "cluster": "= Thom Darden =",
+      "layers": [
+        {
+          "expert_input": {
+            "source_sse": 5211.595207202437,
+            "delta_sse": 0.0,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 1.3223657253612702,
+            "delta_sse": 0.0029720487022525093,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3.2881264927132654,
+            "delta_sse": 0.0,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 5.02672610538605,
+            "delta_sse": 0.002999943897993518,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 0,
+          "messages": 238.0,
+          "mismatch_sse": 0.003043928715438682,
+          "quantization_sse": 0.07571137545392048,
+          "prediction_signal_sse": 0.3043928616980338
+        },
+        {
+          "expert_input": {
+            "source_sse": 8237.239774512198,
+            "delta_sse": 12.183003656606957,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 29.49701304915665,
+            "delta_sse": 0.2159309492441901,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 5.02672610538605,
+            "delta_sse": 0.002999943897993518,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 34.44257003978076,
+            "delta_sse": 0.23145500584579182,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 9,
+          "messages": 232.0,
+          "mismatch_sse": 0.329806382146252,
+          "quantization_sse": 0.08959314306957822,
+          "prediction_signal_sse": 32.98063178565053
+        },
+        {
+          "expert_input": {
+            "source_sse": 10795.165166045685,
+            "delta_sse": 217.7955805070864,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 2000.9605556323543,
+            "delta_sse": 20.150649217857367,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 34.44257003978076,
+            "delta_sse": 0.23145500584579182,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 2509.0465238056663,
+            "delta_sse": 24.12739459329837,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 19,
+          "messages": 237.0,
+          "mismatch_sse": 19.74021166200221,
+          "quantization_sse": 0.15903751553105394,
+          "prediction_signal_sse": 1974.02081527997
+        },
+        {
+          "expert_input": {
+            "source_sse": 13096.66672263421,
+            "delta_sse": 711.9884465945123,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 56.69412111239282,
+            "delta_sse": 0.9619685917838198,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 2509.0465238056663,
+            "delta_sse": 24.12739459329837,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 3292.024312496998,
+            "delta_sse": 31.888585622206904,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 17,
+          "messages": 244.0,
+          "mismatch_sse": 0.5262051586967971,
+          "quantization_sse": 0.1690341310322765,
+          "prediction_signal_sse": 52.6204913093743
+        },
+        {
+          "expert_input": {
+            "source_sse": 17622.02101786783,
+            "delta_sse": 1453.5631386605578,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 3.492924939362126,
+            "delta_sse": 0.8637560119139475,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3292.024312496998,
+            "delta_sse": 31.888585622206904,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 3356.3795984643957,
+            "delta_sse": 33.28291342732797,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 31,
+          "messages": 231.0,
+          "mismatch_sse": 0.006269972770809318,
+          "quantization_sse": 0.24837402405137254,
+          "prediction_signal_sse": 0.6269973667986051
+        },
+        {
+          "expert_input": {
+            "source_sse": 21067.309910019445,
+            "delta_sse": 2255.321978527105,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 5.47198809690604,
+            "delta_sse": 1.645585856262022,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3356.3795984643957,
+            "delta_sse": 33.28291342732797,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 3362.5739351990896,
+            "delta_sse": 34.24978088946473,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 20,
+          "messages": 239.0,
+          "mismatch_sse": 0.0035651445583653185,
+          "quantization_sse": 0.44315187429128855,
+          "prediction_signal_sse": 0.3565144517851877
+        },
+        {
+          "expert_input": {
+            "source_sse": 24384.23360686421,
+            "delta_sse": 3184.200517055265,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 5.192044414166532,
+            "delta_sse": 1.8092627875165186,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3362.5739351990896,
+            "delta_sse": 34.24978088946473,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 3399.0649259424645,
+            "delta_sse": 34.60038436996652,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 23,
+          "messages": 234.0,
+          "mismatch_sse": 0.003510758522111246,
+          "quantization_sse": 0.37046347336581675,
+          "prediction_signal_sse": 0.3510758480479126
+        },
+        {
+          "expert_input": {
+            "source_sse": 25737.534899156974,
+            "delta_sse": 3360.4825720553727,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 10.571569589491297,
+            "delta_sse": 3.4765785086102348,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3399.0649259424645,
+            "delta_sse": 34.60038436996652,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 3412.440541340957,
+            "delta_sse": 36.82766686488759,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 31,
+          "messages": 229.0,
+          "mismatch_sse": 0.007382106102113539,
+          "quantization_sse": 0.8589940251185908,
+          "prediction_signal_sse": 0.7382105298456736
+        },
+        {
+          "expert_input": {
+            "source_sse": 28798.060262925148,
+            "delta_sse": 4288.783969144713,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 19.80054448543299,
+            "delta_sse": 3.9390895291971697,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3412.440541340957,
+            "delta_sse": 36.82766686488759,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 3790.3620662936646,
+            "delta_sse": 35.81390408045627,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 24,
+          "messages": 237.0,
+          "mismatch_sse": 0.10264135455190626,
+          "quantization_sse": 0.7793962301147985,
+          "prediction_signal_sse": 10.264133651580778
+        },
+        {
+          "expert_input": {
+            "source_sse": 33976.81285473075,
+            "delta_sse": 5011.307595683316,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 64.4426135752271,
+            "delta_sse": 7.664552625936062,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3790.3620662936646,
+            "delta_sse": 35.81390408045627,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 4642.313638836975,
+            "delta_sse": 34.82102220938151,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 20,
+          "messages": 228.0,
+          "mismatch_sse": 0.39992579508088966,
+          "quantization_sse": 1.7829224566557969,
+          "prediction_signal_sse": 39.992581244470784
+        },
+        {
+          "expert_input": {
+            "source_sse": 40650.78285338126,
+            "delta_sse": 5534.281740038584,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 55.187102100797745,
+            "delta_sse": 13.110878189482115,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 4642.313638836975,
+            "delta_sse": 34.82102220938151,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 5143.183263886906,
+            "delta_sse": 45.749361757035004,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 23,
+          "messages": 249.0,
+          "mismatch_sse": 0.03822499941315982,
+          "quantization_sse": 3.1621045999927446,
+          "prediction_signal_sse": 3.8224999853409827
+        },
+        {
+          "expert_input": {
+            "source_sse": 51241.77062222302,
+            "delta_sse": 6500.671625485362,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 94.8570577761104,
+            "delta_sse": 23.138124382661744,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 5143.183263886906,
+            "delta_sse": 45.749361757035004,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 4903.327945704084,
+            "delta_sse": 60.17477947027237,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 19,
+          "messages": 240.0,
+          "mismatch_sse": 0.19479845299611043,
+          "quantization_sse": 6.609422808382078,
+          "prediction_signal_sse": 19.47984534362331
+        },
+        {
+          "expert_input": {
+            "source_sse": 61159.714110443696,
+            "delta_sse": 7397.74256543954,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 203.27409199685894,
+            "delta_sse": 51.40580652141695,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 4903.327945704084,
+            "delta_sse": 60.17477947027237,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 5293.840103491618,
+            "delta_sse": 104.42351160040403,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 14,
+          "messages": 218.0,
+          "mismatch_sse": 0.1387487664751461,
+          "quantization_sse": 15.168272676924971,
+          "prediction_signal_sse": 13.874876198591664
+        },
+        {
+          "expert_input": {
+            "source_sse": 73725.13075952686,
+            "delta_sse": 9161.662067513933,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 324.86764694528864,
+            "delta_sse": 95.83030677674722,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 5293.840103491618,
+            "delta_sse": 104.42351160040403,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 5882.341644010075,
+            "delta_sse": 184.29172450226633,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 32,
+          "messages": 234.0,
+          "mismatch_sse": 0.20043742254188146,
+          "quantization_sse": 26.851303365157946,
+          "prediction_signal_sse": 20.04374162905151
+        },
+        {
+          "expert_input": {
+            "source_sse": 83280.59023005622,
+            "delta_sse": 11276.028897493394,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 804.0884166634614,
+            "delta_sse": 178.6030394939217,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 5882.341644010075,
+            "delta_sse": 184.29172450226633,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 5293.156451509732,
+            "delta_sse": 338.5386230443828,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 20,
+          "messages": 221.0,
+          "mismatch_sse": 2.040005185479913,
+          "quantization_sse": 43.51755785106798,
+          "prediction_signal_sse": 204.00053470773855
+        },
+        {
+          "expert_input": {
+            "source_sse": 78574.16980109226,
+            "delta_sse": 14276.27729409268,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 1940.5054937709644,
+            "delta_sse": 324.243932365715,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 5293.156451509732,
+            "delta_sse": 338.5386230443828,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 6294.579256028959,
+            "delta_sse": 683.265649191465,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 24,
+          "messages": 197.0,
+          "mismatch_sse": 3.2500279702071566,
+          "quantization_sse": 70.98814455932006,
+          "prediction_signal_sse": 325.0027904319577
+        }
+      ],
+      "ce": {
+        "targets": 47,
+        "loss_original": 160.88377093224594,
+        "loss_injected": 163.57810510205218,
+        "loss_delta": 2.694334169806243,
+        "linear": -12.29632351270029,
+        "kl": 14.990657682506692,
+        "max_identity_error": 4.3173797870110775e-14,
+        "logit_delta_sse": 2167320.592427464,
+        "logit_count": 2364288
+      }
+    },
+    {
+      "id": "wt-train-53-5908",
+      "cluster": "= Stuart McCall =",
+      "layers": [
+        {
+          "expert_input": {
+            "source_sse": 4903.622865172225,
+            "delta_sse": 0.0,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 1.5548750531868822,
+            "delta_sse": 0.002823421687718387,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 2.9880388440526318,
+            "delta_sse": 0.0,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 5.118871195533235,
+            "delta_sse": 0.002848205892138189,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 0,
+          "messages": 242.0,
+          "mismatch_sse": 0.0026379202731448004,
+          "quantization_sse": 0.06986043197821346,
+          "prediction_signal_sse": 0.26379201879808534
+        },
+        {
+          "expert_input": {
+            "source_sse": 7516.2449886603345,
+            "delta_sse": 13.61145150878815,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 52.884789313075274,
+            "delta_sse": 0.27350327940857044,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 5.118871195533235,
+            "delta_sse": 0.002848205892138189,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 62.891942961035774,
+            "delta_sse": 0.3021529734015651,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 7,
+          "messages": 230.0,
+          "mismatch_sse": 0.3381214639161243,
+          "quantization_sse": 0.08861476546053382,
+          "prediction_signal_sse": 33.81214967106371
+        },
+        {
+          "expert_input": {
+            "source_sse": 10174.770468887757,
+            "delta_sse": 234.9776352820242,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 1843.5575865407652,
+            "delta_sse": 20.358741739888732,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 62.891942961035774,
+            "delta_sse": 0.3021529734015651,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 2405.249494661511,
+            "delta_sse": 23.611042835781483,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 14,
+          "messages": 233.0,
+          "mismatch_sse": 19.175048411651574,
+          "quantization_sse": 0.16086565295017863,
+          "prediction_signal_sse": 1917.50435263094
+        },
+        {
+          "expert_input": {
+            "source_sse": 12473.25137013711,
+            "delta_sse": 697.1344924258306,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 57.66274501912227,
+            "delta_sse": 0.970056265727145,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 2405.249494661511,
+            "delta_sse": 23.611042835781483,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 3169.743613350113,
+            "delta_sse": 31.196918751111046,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 16,
+          "messages": 224.0,
+          "mismatch_sse": 0.5265183715555679,
+          "quantization_sse": 0.2087815754739495,
+          "prediction_signal_sse": 52.65182237393037
+        },
+        {
+          "expert_input": {
+            "source_sse": 16927.306114482533,
+            "delta_sse": 1397.8338812352006,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 21.99574583929455,
+            "delta_sse": 0.984555735165858,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3169.743613350113,
+            "delta_sse": 31.196918751111046,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 3212.3363162465794,
+            "delta_sse": 32.34023093063452,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 22,
+          "messages": 230.0,
+          "mismatch_sse": 0.16346671199960383,
+          "quantization_sse": 0.24601239221328797,
+          "prediction_signal_sse": 16.346670713735875
+        },
+        {
+          "expert_input": {
+            "source_sse": 20815.652579507605,
+            "delta_sse": 2055.1229948578766,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 5.960924238110716,
+            "delta_sse": 1.492924050648993,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3212.3363162465794,
+            "delta_sse": 32.34023093063452,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 3218.9148421871773,
+            "delta_sse": 33.300025190940005,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 28,
+          "messages": 226.0,
+          "mismatch_sse": 0.008826636537065724,
+          "quantization_sse": 0.4730188217617979,
+          "prediction_signal_sse": 0.8826635899822577
+        },
+        {
+          "expert_input": {
+            "source_sse": 23939.34966119663,
+            "delta_sse": 2991.814450104779,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 5.954357624650837,
+            "delta_sse": 2.026194214695816,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3218.9148421871773,
+            "delta_sse": 33.300025190940005,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 3254.417605881423,
+            "delta_sse": 33.8343485647473,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 23,
+          "messages": 240.0,
+          "mismatch_sse": 0.00885560679157038,
+          "quantization_sse": 0.4986433424928691,
+          "prediction_signal_sse": 0.885560591090325
+        },
+        {
+          "expert_input": {
+            "source_sse": 24892.38654813406,
+            "delta_sse": 3195.771070663476,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 9.183924689141437,
+            "delta_sse": 2.9067821202536837,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3254.417605881423,
+            "delta_sse": 33.8343485647473,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 3267.595606207618,
+            "delta_sse": 35.34179378511983,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 26,
+          "messages": 240.0,
+          "mismatch_sse": 0.006992739619136046,
+          "quantization_sse": 0.7103377550156438,
+          "prediction_signal_sse": 0.6992739898851141
+        },
+        {
+          "expert_input": {
+            "source_sse": 27514.581011464157,
+            "delta_sse": 3625.335652305478,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 20.862863580995782,
+            "delta_sse": 3.644610298039546,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3267.595606207618,
+            "delta_sse": 35.34179378511983,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 3641.9672844984693,
+            "delta_sse": 34.02336872097763,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 24,
+          "messages": 238.0,
+          "mismatch_sse": 0.10443972049972672,
+          "quantization_sse": 0.8291875308896124,
+          "prediction_signal_sse": 10.443972202396253
+        },
+        {
+          "expert_input": {
+            "source_sse": 32583.697232907376,
+            "delta_sse": 4096.713325549084,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 63.26256272268318,
+            "delta_sse": 6.653915873475586,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3641.9672844984693,
+            "delta_sse": 34.02336872097763,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 4510.521151932335,
+            "delta_sse": 33.21501675804143,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 16,
+          "messages": 225.0,
+          "mismatch_sse": 0.39321277711769653,
+          "quantization_sse": 1.6801697220325877,
+          "prediction_signal_sse": 39.32126815177617
+        },
+        {
+          "expert_input": {
+            "source_sse": 39549.04334366024,
+            "delta_sse": 4518.3195504419655,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 53.573418585644546,
+            "delta_sse": 10.921148723061755,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 4510.521151932335,
+            "delta_sse": 33.21501675804143,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 5004.39667505859,
+            "delta_sse": 41.187456403986985,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 14,
+          "messages": 224.0,
+          "mismatch_sse": 0.03504872096004874,
+          "quantization_sse": 3.008377269958146,
+          "prediction_signal_sse": 3.504871896468103
+        },
+        {
+          "expert_input": {
+            "source_sse": 50012.98905787706,
+            "delta_sse": 5516.034653138017,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 93.634598716895,
+            "delta_sse": 22.140637453475325,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 5004.39667505859,
+            "delta_sse": 41.187456403986985,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 4838.937600874844,
+            "delta_sse": 56.16697903593399,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 14,
+          "messages": 244.0,
+          "mismatch_sse": 0.1690280025584343,
+          "quantization_sse": 6.556235735071823,
+          "prediction_signal_sse": 16.902801030984847
+        },
+        {
+          "expert_input": {
+            "source_sse": 60399.19842870445,
+            "delta_sse": 6573.077914176508,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 218.6856969734045,
+            "delta_sse": 54.48603166207784,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 4838.937600874844,
+            "delta_sse": 56.16697903593399,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 5246.292395535483,
+            "delta_sse": 105.60227937373384,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 14,
+          "messages": 201.0,
+          "mismatch_sse": 0.19150030611126567,
+          "quantization_sse": 17.177613523854234,
+          "prediction_signal_sse": 19.150030180142494
+        },
+        {
+          "expert_input": {
+            "source_sse": 73310.9218192357,
+            "delta_sse": 8567.799805707984,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 424.9567478886916,
+            "delta_sse": 111.68915556503332,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 5246.292395535483,
+            "delta_sse": 105.60227937373384,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 6024.2232048247615,
+            "delta_sse": 201.24160453794775,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 24,
+          "messages": 232.0,
+          "mismatch_sse": 0.22878414156116378,
+          "quantization_sse": 35.76899948805658,
+          "prediction_signal_sse": 22.878413095197175
+        },
+        {
+          "expert_input": {
+            "source_sse": 83343.50905619416,
+            "delta_sse": 10709.081545995788,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 864.4023413986562,
+            "delta_sse": 209.06942082923018,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 6024.2232048247615,
+            "delta_sse": 201.24160453794775,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 5487.348651107706,
+            "delta_sse": 371.2079490656797,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 21,
+          "messages": 226.0,
+          "mismatch_sse": 2.0728503115457784,
+          "quantization_sse": 53.60536924205371,
+          "prediction_signal_sse": 207.28505101676274
+        },
+        {
+          "expert_input": {
+            "source_sse": 78400.58478733519,
+            "delta_sse": 13651.734134328199,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 2155.0493315488784,
+            "delta_sse": 397.9763350445364,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 5487.348651107706,
+            "delta_sse": 371.2079490656797,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 6534.44376228904,
+            "delta_sse": 754.2428969849716,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 22,
+          "messages": 203.0,
+          "mismatch_sse": 3.8307169849576894,
+          "quantization_sse": 70.92402618192136,
+          "prediction_signal_sse": 383.071681316942
+        }
+      ],
+      "ce": {
+        "targets": 47,
+        "loss_original": 126.63480348697249,
+        "loss_injected": 136.03151658613737,
+        "loss_delta": 9.396713099164852,
+        "linear": 1.1504592776412275,
+        "kl": 8.246253821523077,
+        "max_identity_error": 2.1788126858268697e-13,
+        "logit_delta_sse": 1780410.8378731122,
+        "logit_count": 2364288
+      }
+    },
+    {
+      "id": "wt-train-54-1478",
+      "cluster": "= Sorraia =",
+      "layers": [
+        {
+          "expert_input": {
+            "source_sse": 5259.49785196009,
+            "delta_sse": 0.0,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 1.5246792394306143,
+            "delta_sse": 0.0029825838628677694,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3.2088643072455922,
+            "delta_sse": 0.0,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 4.978739919427312,
+            "delta_sse": 0.003009103644385114,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 0,
+          "messages": 243.0,
+          "mismatch_sse": 0.0027239673433534506,
+          "quantization_sse": 0.06784658205333471,
+          "prediction_signal_sse": 0.2723967258141329
+        },
+        {
+          "expert_input": {
+            "source_sse": 8293.395209464972,
+            "delta_sse": 16.89062212909272,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 77.00991079310907,
+            "delta_sse": 0.34230690094849,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 4.978739919427312,
+            "delta_sse": 0.003009103644385114,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 85.92016546753736,
+            "delta_sse": 0.3590793377497832,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 5,
+          "messages": 224.0,
+          "mismatch_sse": 0.42435109320085473,
+          "quantization_sse": 0.08300107828017644,
+          "prediction_signal_sse": 42.43510501018409
+        },
+        {
+          "expert_input": {
+            "source_sse": 10685.590047415444,
+            "delta_sse": 176.7946519746838,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 1842.5605186010837,
+            "delta_sse": 19.792585679405843,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 85.92016546753736,
+            "delta_sse": 0.3590793377497832,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 2473.1835101758275,
+            "delta_sse": 22.79008446620451,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 11,
+          "messages": 233.0,
+          "mismatch_sse": 19.68242906835257,
+          "quantization_sse": 0.11118692160789578,
+          "prediction_signal_sse": 1968.2428991983054
+        },
+        {
+          "expert_input": {
+            "source_sse": 12671.904507838015,
+            "delta_sse": 466.6619478965356,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 58.39257279597509,
+            "delta_sse": 0.8781391021541016,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 2473.1835101758275,
+            "delta_sse": 22.79008446620451,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 3272.4680605329904,
+            "delta_sse": 30.509722751677117,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 27,
+          "messages": 236.0,
+          "mismatch_sse": 0.5394640653458112,
+          "quantization_sse": 0.1655204548214897,
+          "prediction_signal_sse": 53.94639938276396
+        },
+        {
+          "expert_input": {
+            "source_sse": 17215.042522485204,
+            "delta_sse": 1037.9309264508317,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 32.26844754158627,
+            "delta_sse": 1.022095187666002,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3272.4680605329904,
+            "delta_sse": 30.509722751677117,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 3302.263452939651,
+            "delta_sse": 31.65221308695955,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 19,
+          "messages": 238.0,
+          "mismatch_sse": 0.2730518678750258,
+          "quantization_sse": 0.2711284760152921,
+          "prediction_signal_sse": 27.305186086300637
+        },
+        {
+          "expert_input": {
+            "source_sse": 21116.896398117133,
+            "delta_sse": 1733.8176881975744,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 5.04201513197131,
+            "delta_sse": 1.157555512176163,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3302.263452939651,
+            "delta_sse": 31.65221308695955,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 3307.5796141694673,
+            "delta_sse": 32.24000779980673,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 24,
+          "messages": 242.0,
+          "mismatch_sse": 0.0056858430394868265,
+          "quantization_sse": 0.3236925375313149,
+          "prediction_signal_sse": 0.5685842894417874
+        },
+        {
+          "expert_input": {
+            "source_sse": 23955.649274703068,
+            "delta_sse": 2322.7821106085917,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 5.804064697549492,
+            "delta_sse": 1.6627540757035673,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3307.5796141694673,
+            "delta_sse": 32.24000779980673,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 3344.1116016673286,
+            "delta_sse": 32.87490111877017,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 28,
+          "messages": 234.0,
+          "mismatch_sse": 0.005230338051376293,
+          "quantization_sse": 0.41692860189505154,
+          "prediction_signal_sse": 0.5230337811735808
+        },
+        {
+          "expert_input": {
+            "source_sse": 25206.026278930178,
+            "delta_sse": 2779.725102343817,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 7.371468315628559,
+            "delta_sse": 2.242337431809017,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3344.1116016673286,
+            "delta_sse": 32.87490111877017,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 3355.816212751476,
+            "delta_sse": 34.03585176077917,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 29,
+          "messages": 237.0,
+          "mismatch_sse": 0.006459035698924254,
+          "quantization_sse": 0.5397877783543663,
+          "prediction_signal_sse": 0.6459035696025239
+        },
+        {
+          "expert_input": {
+            "source_sse": 27479.950596664705,
+            "delta_sse": 3206.714165072748,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 20.43982194405836,
+            "delta_sse": 3.407879548105114,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3355.816212751476,
+            "delta_sse": 34.03585176077917,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 3735.1874660635767,
+            "delta_sse": 32.72962702532375,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 25,
+          "messages": 233.0,
+          "mismatch_sse": 0.10336138109016701,
+          "quantization_sse": 0.7722382774809375,
+          "prediction_signal_sse": 10.336139497158001
+        },
+        {
+          "expert_input": {
+            "source_sse": 32436.728254444,
+            "delta_sse": 3823.522649909183,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 64.47058326462111,
+            "delta_sse": 6.585766938446334,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3735.1874660635767,
+            "delta_sse": 32.72962702532375,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 4584.7067580351295,
+            "delta_sse": 31.127740451058116,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 16,
+          "messages": 237.0,
+          "mismatch_sse": 0.4005829247394104,
+          "quantization_sse": 1.6865111970400903,
+          "prediction_signal_sse": 40.0582937313593
+        },
+        {
+          "expert_input": {
+            "source_sse": 38939.05681351632,
+            "delta_sse": 4268.978581859505,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 62.64474405313892,
+            "delta_sse": 12.17381043930747,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 4584.7067580351295,
+            "delta_sse": 31.127740451058116,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 5097.11860082506,
+            "delta_sse": 41.22453817382325,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 22,
+          "messages": 233.0,
+          "mismatch_sse": 0.03709117040057208,
+          "quantization_sse": 3.6248873074000585,
+          "prediction_signal_sse": 3.70911694780807
+        },
+        {
+          "expert_input": {
+            "source_sse": 50050.97497260032,
+            "delta_sse": 5230.637565419682,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 100.61422270964451,
+            "delta_sse": 20.98420860568024,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 5097.11860082506,
+            "delta_sse": 41.22453817382325,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 4883.0188849737615,
+            "delta_sse": 55.075492727072856,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 18,
+          "messages": 242.0,
+          "mismatch_sse": 0.20186621602351806,
+          "quantization_sse": 6.6671752594120335,
+          "prediction_signal_sse": 20.186623052388313
+        },
+        {
+          "expert_input": {
+            "source_sse": 59514.5655442551,
+            "delta_sse": 5895.462617782257,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 168.80243459740333,
+            "delta_sse": 39.53155339156372,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 4883.0188849737615,
+            "delta_sse": 55.075492727072856,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 5267.548502660965,
+            "delta_sse": 88.0837181977895,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 20,
+          "messages": 225.0,
+          "mismatch_sse": 0.12841526532065473,
+          "quantization_sse": 11.96389108015137,
+          "prediction_signal_sse": 12.841525829659076
+        },
+        {
+          "expert_input": {
+            "source_sse": 69582.48259460405,
+            "delta_sse": 7003.161981241016,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 240.600726660121,
+            "delta_sse": 64.03638165198714,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 5267.548502660965,
+            "delta_sse": 88.0837181977895,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 5874.303317073907,
+            "delta_sse": 144.88011911845115,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 21,
+          "messages": 224.0,
+          "mismatch_sse": 0.21557157652534897,
+          "quantization_sse": 18.230539797168603,
+          "prediction_signal_sse": 21.55715676366526
+        },
+        {
+          "expert_input": {
+            "source_sse": 76392.49897829625,
+            "delta_sse": 8191.53187238459,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 651.1139121799177,
+            "delta_sse": 116.24156990755725,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 5874.303317073907,
+            "delta_sse": 144.88011911845115,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 5298.102266690541,
+            "delta_sse": 248.1002755138552,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 16,
+          "messages": 225.0,
+          "mismatch_sse": 2.0787009821349898,
+          "quantization_sse": 29.93924120405427,
+          "prediction_signal_sse": 207.87007507399176
+        },
+        {
+          "expert_input": {
+            "source_sse": 69418.42792776055,
+            "delta_sse": 10658.12988445352,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 1702.3959380402825,
+            "delta_sse": 237.63275175150957,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 5298.102266690541,
+            "delta_sse": 248.1002755138552,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 6034.236351290522,
+            "delta_sse": 508.54039062131505,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 23,
+          "messages": 234.0,
+          "mismatch_sse": 2.9886578358346014,
+          "quantization_sse": 53.31505788653158,
+          "prediction_signal_sse": 298.86576654948294
+        }
+      ],
+      "ce": {
+        "targets": 47,
+        "loss_original": 194.62266237574983,
+        "loss_injected": 203.01229975064584,
+        "loss_delta": 8.38963737489602,
+        "linear": -0.5395923975807004,
+        "kl": 8.929229772476791,
+        "max_identity_error": 2.6756374893466273e-14,
+        "logit_delta_sse": 1480703.6929791744,
+        "logit_count": 2364288
+      }
+    },
+    {
+      "id": "wt-train-55-1909",
+      "cluster": "= Magadheera =",
+      "layers": [
+        {
+          "expert_input": {
+            "source_sse": 5009.206869581072,
+            "delta_sse": 0.0,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 1.4544545187047804,
+            "delta_sse": 0.002796432531632962,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3.2958523478604103,
+            "delta_sse": 0.0,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 5.06191118026398,
+            "delta_sse": 0.0028212567091436824,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 0,
+          "messages": 219.0,
+          "mismatch_sse": 0.0025749089592430607,
+          "quantization_sse": 0.06430928781247758,
+          "prediction_signal_sse": 0.25749089998817
+        },
+        {
+          "expert_input": {
+            "source_sse": 8401.557009442138,
+            "delta_sse": 13.36732990034102,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 49.76599675406879,
+            "delta_sse": 0.2791700015448483,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 5.06191118026398,
+            "delta_sse": 0.0028212567091436824,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 57.96690435696586,
+            "delta_sse": 0.3056367546715686,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 5,
+          "messages": 225.0,
+          "mismatch_sse": 0.3229784587053217,
+          "quantization_sse": 0.14661889868875733,
+          "prediction_signal_sse": 32.29784284949028
+        },
+        {
+          "expert_input": {
+            "source_sse": 11167.747987136829,
+            "delta_sse": 152.1880307332873,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 2022.6816864240466,
+            "delta_sse": 20.10967320299522,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 57.96690435696586,
+            "delta_sse": 0.3056367546715686,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 2604.823713943471,
+            "delta_sse": 23.342676641670554,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 13,
+          "messages": 240.0,
+          "mismatch_sse": 19.929566461017284,
+          "quantization_sse": 0.14243792442175618,
+          "prediction_signal_sse": 1992.956554547236
+        },
+        {
+          "expert_input": {
+            "source_sse": 13292.547692453645,
+            "delta_sse": 513.4815039393866,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 57.62136375807063,
+            "delta_sse": 0.9993852213869121,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 2604.823713943471,
+            "delta_sse": 23.342676641670554,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 3399.065244303885,
+            "delta_sse": 31.124476860097978,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 23,
+          "messages": 234.0,
+          "mismatch_sse": 0.5302206742453706,
+          "quantization_sse": 0.20952099777355215,
+          "prediction_signal_sse": 53.02205788397532
+        },
+        {
+          "expert_input": {
+            "source_sse": 17935.991524618505,
+            "delta_sse": 1235.5577613672635,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 19.377818221853236,
+            "delta_sse": 1.0194811822117602,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3399.065244303885,
+            "delta_sse": 31.124476860097978,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 3447.347188766853,
+            "delta_sse": 32.37137467739066,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 15,
+          "messages": 220.0,
+          "mismatch_sse": 0.16451429328023437,
+          "quantization_sse": 0.2665598086596219,
+          "prediction_signal_sse": 16.45142669307461
+        },
+        {
+          "expert_input": {
+            "source_sse": 21519.171123079715,
+            "delta_sse": 1995.1768996766725,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 4.213823223067106,
+            "delta_sse": 1.2004450156251325,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3447.347188766853,
+            "delta_sse": 32.37137467739066,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 3451.993753761854,
+            "delta_sse": 32.908050383908,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 25,
+          "messages": 238.0,
+          "mismatch_sse": 0.005698187164966839,
+          "quantization_sse": 0.31505792384268716,
+          "prediction_signal_sse": 0.5698186904446629
+        },
+        {
+          "expert_input": {
+            "source_sse": 23948.849209938042,
+            "delta_sse": 2537.922303486658,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 9.74448759710641,
+            "delta_sse": 2.2012020149143066,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3451.993753761854,
+            "delta_sse": 32.908050383908,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 3493.1737419258698,
+            "delta_sse": 33.932272197362536,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 20,
+          "messages": 223.0,
+          "mismatch_sse": 0.01316090925053004,
+          "quantization_sse": 0.5731129378982587,
+          "prediction_signal_sse": 1.3160907690398744
+        },
+        {
+          "expert_input": {
+            "source_sse": 24912.137386771974,
+            "delta_sse": 3101.289921389428,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 8.343711855795037,
+            "delta_sse": 2.6544717295116804,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3493.1737419258698,
+            "delta_sse": 33.932272197362536,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 3506.5299799915665,
+            "delta_sse": 35.271350780004184,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 23,
+          "messages": 239.0,
+          "mismatch_sse": 0.008680225592627266,
+          "quantization_sse": 0.612282908106863,
+          "prediction_signal_sse": 0.8680225299249287
+        },
+        {
+          "expert_input": {
+            "source_sse": 26952.395684768748,
+            "delta_sse": 3573.053838206318,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 21.062541386422257,
+            "delta_sse": 3.976968366839714,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3506.5299799915665,
+            "delta_sse": 35.271350780004184,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 3892.1933546065166,
+            "delta_sse": 34.19527153122836,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 26,
+          "messages": 240.0,
+          "mismatch_sse": 0.10421586704990204,
+          "quantization_sse": 0.8932477102353005,
+          "prediction_signal_sse": 10.42158766369539
+        },
+        {
+          "expert_input": {
+            "source_sse": 32862.79936899105,
+            "delta_sse": 4304.0087616992,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 68.99478134399477,
+            "delta_sse": 8.688270205254042,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3892.1933546065166,
+            "delta_sse": 34.19527153122836,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 4728.701421039352,
+            "delta_sse": 33.942397065551205,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 14,
+          "messages": 241.0,
+          "mismatch_sse": 0.39985078497579707,
+          "quantization_sse": 2.1792420924975886,
+          "prediction_signal_sse": 39.98508149012923
+        },
+        {
+          "expert_input": {
+            "source_sse": 39394.15168262704,
+            "delta_sse": 5127.911305178635,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 70.27385123313378,
+            "delta_sse": 15.643499503170762,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 4728.701421039352,
+            "delta_sse": 33.942397065551205,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 5246.750853244378,
+            "delta_sse": 47.15419772512388,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 20,
+          "messages": 246.0,
+          "mismatch_sse": 0.04407859432831174,
+          "quantization_sse": 4.418339721865777,
+          "prediction_signal_sse": 4.40785954578314
+        },
+        {
+          "expert_input": {
+            "source_sse": 49628.955975894794,
+            "delta_sse": 6500.407591492127,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 87.57701721952854,
+            "delta_sse": 23.83527937488164,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 5246.750853244378,
+            "delta_sse": 47.15419772512388,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 4988.98229091105,
+            "delta_sse": 61.434324290406096,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 24,
+          "messages": 261.0,
+          "mismatch_sse": 0.1783192626581922,
+          "quantization_sse": 6.042938127538946,
+          "prediction_signal_sse": 17.83192518867145
+        },
+        {
+          "expert_input": {
+            "source_sse": 57766.12860983691,
+            "delta_sse": 7322.957411483041,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 175.125279281046,
+            "delta_sse": 49.352564806379355,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 4988.98229091105,
+            "delta_sse": 61.434324290406096,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 5347.713272556797,
+            "delta_sse": 105.18949429107056,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 12,
+          "messages": 229.0,
+          "mismatch_sse": 0.13746810850261681,
+          "quantization_sse": 13.167505715675361,
+          "prediction_signal_sse": 13.746810732176527
+        },
+        {
+          "expert_input": {
+            "source_sse": 67707.91786065648,
+            "delta_sse": 9244.581754122184,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 217.53515717618194,
+            "delta_sse": 67.03567957988133,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 5347.713272556797,
+            "delta_sse": 105.18949429107056,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 5853.052320741484,
+            "delta_sse": 162.3270745111049,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 25,
+          "messages": 219.0,
+          "mismatch_sse": 0.1843252778663782,
+          "quantization_sse": 17.79961858705792,
+          "prediction_signal_sse": 18.432527620811015
+        },
+        {
+          "expert_input": {
+            "source_sse": 74831.51793749134,
+            "delta_sse": 10434.023462474304,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 658.3077953478323,
+            "delta_sse": 126.84289941422281,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 5853.052320741484,
+            "delta_sse": 162.3270745111049,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 5041.258655903069,
+            "delta_sse": 278.1051913237434,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 22,
+          "messages": 235.0,
+          "mismatch_sse": 1.994123724340966,
+          "quantization_sse": 28.67212613852098,
+          "prediction_signal_sse": 199.41240666429076
+        },
+        {
+          "expert_input": {
+            "source_sse": 68268.64629425283,
+            "delta_sse": 12592.416306512463,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 2060.6700335327473,
+            "delta_sse": 265.6377298460004,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 5041.258655903069,
+            "delta_sse": 278.1051913237434,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 6253.990349182517,
+            "delta_sse": 566.437749422239,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 22,
+          "messages": 233.0,
+          "mismatch_sse": 3.429779155017968,
+          "quantization_sse": 66.06764374743216,
+          "prediction_signal_sse": 342.9779001704883
+        }
+      ],
+      "ce": {
+        "targets": 47,
+        "loss_original": 170.8100297866572,
+        "loss_injected": 173.06968900252792,
+        "loss_delta": 2.259659215870749,
+        "linear": -7.896413730815244,
+        "kl": 10.156072946686203,
+        "max_identity_error": 1.447071629190333e-13,
+        "logit_delta_sse": 1618015.1537827605,
+        "logit_count": 2364288
+      }
+    },
+    {
+      "id": "wt-train-56-2313",
+      "cluster": "= 2010 Haiti earthquake =",
+      "layers": [
+        {
+          "expert_input": {
+            "source_sse": 5372.286198322187,
+            "delta_sse": 0.0,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 1.8285939300087766,
+            "delta_sse": 0.0027642151455832924,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3.562570869092105,
+            "delta_sse": 0.0,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 5.337334418535322,
+            "delta_sse": 0.002791175435852944,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 0,
+          "messages": 236.0,
+          "mismatch_sse": 0.002905288970477926,
+          "quantization_sse": 0.07300958889129561,
+          "prediction_signal_sse": 0.29052889345121
+        },
+        {
+          "expert_input": {
+            "source_sse": 8060.713688189035,
+            "delta_sse": 14.715857018316228,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 68.38958427972915,
+            "delta_sse": 0.41357737798049415,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 5.337334418535322,
+            "delta_sse": 0.002791175435852944,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 79.31467589248508,
+            "delta_sse": 0.4408801696054581,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 7,
+          "messages": 233.0,
+          "mismatch_sse": 0.5300541395505789,
+          "quantization_sse": 0.09217231677848758,
+          "prediction_signal_sse": 53.005411999567514
+        },
+        {
+          "expert_input": {
+            "source_sse": 10633.07513781203,
+            "delta_sse": 164.90579018425893,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 1863.8941919271497,
+            "delta_sse": 20.80924075954494,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 79.31467589248508,
+            "delta_sse": 0.4408801696054581,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 2560.0414663713746,
+            "delta_sse": 25.453719181079492,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 11,
+          "messages": 221.0,
+          "mismatch_sse": 19.102097493995895,
+          "quantization_sse": 0.13184905256548518,
+          "prediction_signal_sse": 1910.2096959852415
+        },
+        {
+          "expert_input": {
+            "source_sse": 12894.257865865897,
+            "delta_sse": 501.3169637307072,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 57.2769385442278,
+            "delta_sse": 0.9079059521914548,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 2560.0414663713746,
+            "delta_sse": 25.453719181079492,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 3346.70911861073,
+            "delta_sse": 33.212151298181055,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 17,
+          "messages": 238.0,
+          "mismatch_sse": 0.5260063914853745,
+          "quantization_sse": 0.17741015451019848,
+          "prediction_signal_sse": 52.60063724115025
+        },
+        {
+          "expert_input": {
+            "source_sse": 17586.02079388162,
+            "delta_sse": 1052.1367134449129,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 22.41424651199763,
+            "delta_sse": 0.8737386113289783,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3346.70911861073,
+            "delta_sse": 33.212151298181055,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 3389.9363195927917,
+            "delta_sse": 34.33802934225584,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 22,
+          "messages": 226.0,
+          "mismatch_sse": 0.17980392897283082,
+          "quantization_sse": 0.23034006424313702,
+          "prediction_signal_sse": 17.98039227191839
+        },
+        {
+          "expert_input": {
+            "source_sse": 21074.691492841972,
+            "delta_sse": 1648.0483361550246,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 4.030103767243839,
+            "delta_sse": 1.0246993135274656,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3389.9363195927917,
+            "delta_sse": 34.33802934225584,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 3395.1305835610165,
+            "delta_sse": 34.881465262667845,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 28,
+          "messages": 234.0,
+          "mismatch_sse": 0.006024657966975155,
+          "quantization_sse": 0.28951279165266897,
+          "prediction_signal_sse": 0.6024656371228048
+        },
+        {
+          "expert_input": {
+            "source_sse": 23775.57704829394,
+            "delta_sse": 2236.5994181274345,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 13.942633448870044,
+            "delta_sse": 1.9301458289665252,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3395.1305835610165,
+            "delta_sse": 34.881465262667845,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 3441.369138442783,
+            "delta_sse": 35.78643798168537,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 21,
+          "messages": 241.0,
+          "mismatch_sse": 0.020336879118872275,
+          "quantization_sse": 0.6932256788131781,
+          "prediction_signal_sse": 2.0336876266956097
+        },
+        {
+          "expert_input": {
+            "source_sse": 25364.363233386823,
+            "delta_sse": 2701.93780936689,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 7.037111930308818,
+            "delta_sse": 2.142314200809856,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3441.369138442783,
+            "delta_sse": 35.78643798168537,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 3455.17813629635,
+            "delta_sse": 36.756686548477,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 30,
+          "messages": 230.0,
+          "mismatch_sse": 0.00717003559418572,
+          "quantization_sse": 0.4805296392296441,
+          "prediction_signal_sse": 0.7170035354356514
+        },
+        {
+          "expert_input": {
+            "source_sse": 27552.34399964724,
+            "delta_sse": 2943.1649439891466,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 22.432363995393672,
+            "delta_sse": 3.5175239766056112,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3455.17813629635,
+            "delta_sse": 36.756686548477,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 3842.6325158226573,
+            "delta_sse": 35.56713353963249,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 19,
+          "messages": 235.0,
+          "mismatch_sse": 0.10464381555777891,
+          "quantization_sse": 0.8835061277313798,
+          "prediction_signal_sse": 10.464380855017225
+        },
+        {
+          "expert_input": {
+            "source_sse": 32900.03893126246,
+            "delta_sse": 3469.5244974494744,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 62.36953045242611,
+            "delta_sse": 6.17073703666798,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3842.6325158226573,
+            "delta_sse": 35.56713353963249,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 4665.820502797116,
+            "delta_sse": 32.69742238291252,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 13,
+          "messages": 237.0,
+          "mismatch_sse": 0.39789082686093025,
+          "quantization_sse": 1.7190509498104802,
+          "prediction_signal_sse": 39.78907691180939
+        },
+        {
+          "expert_input": {
+            "source_sse": 39079.344289694374,
+            "delta_sse": 3994.2133593096664,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 58.25957101042995,
+            "delta_sse": 11.233332602408364,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 4665.820502797116,
+            "delta_sse": 32.69742238291252,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 5170.895455288037,
+            "delta_sse": 42.30817525912994,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 17,
+          "messages": 224.0,
+          "mismatch_sse": 0.031785933956598456,
+          "quantization_sse": 3.6001800786034437,
+          "prediction_signal_sse": 3.1785933627106715
+        },
+        {
+          "expert_input": {
+            "source_sse": 49951.530176559696,
+            "delta_sse": 4968.983411142063,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 93.11990118488737,
+            "delta_sse": 19.92705909627605,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 5170.895455288037,
+            "delta_sse": 42.30817525912994,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 4942.166500777848,
+            "delta_sse": 55.15044341630028,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 21,
+          "messages": 243.0,
+          "mismatch_sse": 0.18818147927868267,
+          "quantization_sse": 6.048433658634167,
+          "prediction_signal_sse": 18.81814818654675
+        },
+        {
+          "expert_input": {
+            "source_sse": 58244.52190628268,
+            "delta_sse": 5755.129653493795,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 143.47460928471276,
+            "delta_sse": 36.02857293683431,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 4942.166500777848,
+            "delta_sse": 55.15044341630028,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 5280.903116416601,
+            "delta_sse": 85.75151982759144,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 23,
+          "messages": 220.0,
+          "mismatch_sse": 0.13490125963198807,
+          "quantization_sse": 10.908556459988176,
+          "prediction_signal_sse": 13.490125113981776
+        },
+        {
+          "expert_input": {
+            "source_sse": 68302.99602641125,
+            "delta_sse": 6927.668013735921,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 277.83928772006755,
+            "delta_sse": 73.91547945440486,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 5280.903116416601,
+            "delta_sse": 85.75151982759144,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 5906.1436287517,
+            "delta_sse": 150.10817554190453,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 28,
+          "messages": 225.0,
+          "mismatch_sse": 0.22803702964768036,
+          "quantization_sse": 23.407159387043066,
+          "prediction_signal_sse": 22.803702686418546
+        },
+        {
+          "expert_input": {
+            "source_sse": 76066.98968914524,
+            "delta_sse": 8583.70086798292,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 656.2443517366196,
+            "delta_sse": 121.7776252818683,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 5906.1436287517,
+            "delta_sse": 150.10817554190453,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 5219.112364494383,
+            "delta_sse": 263.6040358435348,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 18,
+          "messages": 224.0,
+          "mismatch_sse": 2.03763813394346,
+          "quantization_sse": 29.895067762146937,
+          "prediction_signal_sse": 203.76378931831277
+        },
+        {
+          "expert_input": {
+            "source_sse": 69696.12975489395,
+            "delta_sse": 11111.15213704883,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 2489.436032708997,
+            "delta_sse": 365.52707246518355,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 5219.112364494383,
+            "delta_sse": 263.6040358435348,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 6893.8361168152405,
+            "delta_sse": 646.8900631018405,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 25,
+          "messages": 215.0,
+          "mismatch_sse": 4.051675989467185,
+          "quantization_sse": 81.28672985872254,
+          "prediction_signal_sse": 405.1675933524966
+        }
+      ],
+      "ce": {
+        "targets": 47,
+        "loss_original": 142.07123007649543,
+        "loss_injected": 155.00207142878642,
+        "loss_delta": 12.93084135229099,
+        "linear": 5.831814341612311,
+        "kl": 7.099027010678277,
+        "max_identity_error": 2.077227279073668e-13,
+        "logit_delta_sse": 1884715.055757113,
+        "logit_count": 2364288
+      }
+    },
+    {
+      "id": "wt-train-57-1244",
+      "cluster": "= Corpus Christi Bay =",
+      "layers": [
+        {
+          "expert_input": {
+            "source_sse": 5134.019863252082,
+            "delta_sse": 0.0,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 1.2908188466986759,
+            "delta_sse": 0.003399691326042287,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3.4464732426614617,
+            "delta_sse": 0.0,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 4.834860559151904,
+            "delta_sse": 0.003425198769763549,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 0,
+          "messages": 232.0,
+          "mismatch_sse": 0.0031287700240270055,
+          "quantization_sse": 0.0657999199599999,
+          "prediction_signal_sse": 0.3128769834463583
+        },
+        {
+          "expert_input": {
+            "source_sse": 8124.041717881881,
+            "delta_sse": 19.288141098391456,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 32.20052946776939,
+            "delta_sse": 0.2544243950077473,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 4.834860559151904,
+            "delta_sse": 0.003425198769763549,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 38.76038074002375,
+            "delta_sse": 0.2653636388637928,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 8,
+          "messages": 223.0,
+          "mismatch_sse": 0.29672665355299443,
+          "quantization_sse": 0.11069188696728816,
+          "prediction_signal_sse": 29.67267138044008
+        },
+        {
+          "expert_input": {
+            "source_sse": 10899.763375282637,
+            "delta_sse": 175.384000636927,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 1885.8863664406013,
+            "delta_sse": 20.577667606336696,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 38.76038074002375,
+            "delta_sse": 0.2653636388637928,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 2293.2808554542266,
+            "delta_sse": 23.627261229843768,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 18,
+          "messages": 219.0,
+          "mismatch_sse": 19.89788865429834,
+          "quantization_sse": 0.1612126555469331,
+          "prediction_signal_sse": 1989.7888654309445
+        },
+        {
+          "expert_input": {
+            "source_sse": 13041.124957063423,
+            "delta_sse": 558.0361648820254,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 56.458892232747374,
+            "delta_sse": 0.8854991582222115,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 2293.2808554542266,
+            "delta_sse": 23.627261229843768,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 3042.551154940388,
+            "delta_sse": 31.239649151239686,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 23,
+          "messages": 226.0,
+          "mismatch_sse": 0.5293821878761662,
+          "quantization_sse": 0.15088681031238593,
+          "prediction_signal_sse": 52.93821139256124
+        },
+        {
+          "expert_input": {
+            "source_sse": 17424.066306935274,
+            "delta_sse": 1148.6778868868096,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 17.48229256776292,
+            "delta_sse": 1.02877723264801,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3042.551154940388,
+            "delta_sse": 31.239649151239686,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 3091.189435295665,
+            "delta_sse": 32.61093256339714,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 25,
+          "messages": 236.0,
+          "mismatch_sse": 0.1687303165504801,
+          "quantization_sse": 0.2876568747728925,
+          "prediction_signal_sse": 16.87303364111267
+        },
+        {
+          "expert_input": {
+            "source_sse": 21026.85362986319,
+            "delta_sse": 1867.9411165329993,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 4.046180225782257,
+            "delta_sse": 1.0687460052419124,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3091.189435295665,
+            "delta_sse": 32.61093256339714,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 3096.425115207095,
+            "delta_sse": 33.04223686479713,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 24,
+          "messages": 235.0,
+          "mismatch_sse": 0.005899610559907842,
+          "quantization_sse": 0.27683507336405455,
+          "prediction_signal_sse": 0.5899609349307866
+        },
+        {
+          "expert_input": {
+            "source_sse": 23563.069196048935,
+            "delta_sse": 2322.991016856108,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 5.229641372525567,
+            "delta_sse": 1.6315485431701569,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3096.425115207095,
+            "delta_sse": 33.04223686479713,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 3131.820687552417,
+            "delta_sse": 33.7791658770341,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 32,
+          "messages": 237.0,
+          "mismatch_sse": 0.004436225895631196,
+          "quantization_sse": 0.41420748679956887,
+          "prediction_signal_sse": 0.443622587245045
+        },
+        {
+          "expert_input": {
+            "source_sse": 24830.902852420884,
+            "delta_sse": 2809.3963905146547,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 7.7767495251621295,
+            "delta_sse": 2.377780883527861,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3131.820687552417,
+            "delta_sse": 33.7791658770341,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 3144.2018085026225,
+            "delta_sse": 35.06107768643757,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 21,
+          "messages": 229.0,
+          "mismatch_sse": 0.007673470602014731,
+          "quantization_sse": 0.5835777794272872,
+          "prediction_signal_sse": 0.7673470532645297
+        },
+        {
+          "expert_input": {
+            "source_sse": 27438.163537562734,
+            "delta_sse": 3301.6992275639495,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 19.899673047071467,
+            "delta_sse": 3.52238632537306,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3144.2018085026225,
+            "delta_sse": 35.06107768643757,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 3510.185056740309,
+            "delta_sse": 33.84735159302659,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 19,
+          "messages": 229.0,
+          "mismatch_sse": 0.10322054429093441,
+          "quantization_sse": 0.7813000712812936,
+          "prediction_signal_sse": 10.322055833923514
+        },
+        {
+          "expert_input": {
+            "source_sse": 32680.59002204313,
+            "delta_sse": 4110.185978937952,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 65.37825774919449,
+            "delta_sse": 7.18495663541425,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3510.185056740309,
+            "delta_sse": 33.84735159302659,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 4335.279050278934,
+            "delta_sse": 33.102930002567405,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 24,
+          "messages": 221.0,
+          "mismatch_sse": 0.39574644852018537,
+          "quantization_sse": 1.6358642263076035,
+          "prediction_signal_sse": 39.57464479934424
+        },
+        {
+          "expert_input": {
+            "source_sse": 39620.69389682461,
+            "delta_sse": 4844.270729402063,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 66.11295600749662,
+            "delta_sse": 13.706232750444705,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 4335.279050278934,
+            "delta_sse": 33.102930002567405,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 4934.161944751931,
+            "delta_sse": 45.2188185670837,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 22,
+          "messages": 236.0,
+          "mismatch_sse": 0.04147853760309772,
+          "quantization_sse": 3.796270082864794,
+          "prediction_signal_sse": 4.147853669128381
+        },
+        {
+          "expert_input": {
+            "source_sse": 51077.70486458324,
+            "delta_sse": 6203.873068731122,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 85.1422631640918,
+            "delta_sse": 21.969451097459803,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 4934.161944751931,
+            "delta_sse": 45.2188185670837,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 4827.4462600887355,
+            "delta_sse": 58.85382429011133,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 22,
+          "messages": 247.0,
+          "mismatch_sse": 0.1788923584740587,
+          "quantization_sse": 6.037015984911704,
+          "prediction_signal_sse": 17.889236061892007
+        },
+        {
+          "expert_input": {
+            "source_sse": 59794.490069678955,
+            "delta_sse": 7154.031532379347,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 154.86408825592542,
+            "delta_sse": 42.392541439116684,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 4827.4462600887355,
+            "delta_sse": 58.85382429011133,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 5141.208341948592,
+            "delta_sse": 95.54639215538106,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 22,
+          "messages": 217.0,
+          "mismatch_sse": 0.12351556440899003,
+          "quantization_sse": 12.172636028466513,
+          "prediction_signal_sse": 12.35155622457387
+        },
+        {
+          "expert_input": {
+            "source_sse": 70845.65395832395,
+            "delta_sse": 8972.973225473455,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 259.51898242559497,
+            "delta_sse": 75.56893862514946,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 5141.208341948592,
+            "delta_sse": 95.54639215538106,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 5640.038017316838,
+            "delta_sse": 161.89338186720147,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 20,
+          "messages": 215.0,
+          "mismatch_sse": 0.1954278683085704,
+          "quantization_sse": 20.57253364463395,
+          "prediction_signal_sse": 19.542786974314367
+        },
+        {
+          "expert_input": {
+            "source_sse": 80460.71258823312,
+            "delta_sse": 10955.750302745722,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 561.4229400447293,
+            "delta_sse": 131.6900384029857,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 5640.038017316838,
+            "delta_sse": 161.89338186720147,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 4831.325429364271,
+            "delta_sse": 273.47480414056554,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 22,
+          "messages": 239.0,
+          "mismatch_sse": 1.957981071583589,
+          "quantization_sse": 29.673329656518035,
+          "prediction_signal_sse": 195.7981016763406
+        },
+        {
+          "expert_input": {
+            "source_sse": 76218.90229889724,
+            "delta_sse": 14038.502627887498,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 1435.970541941123,
+            "delta_sse": 285.03006937835687,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 4831.325429364271,
+            "delta_sse": 273.47480414056554,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 4679.235919776929,
+            "delta_sse": 583.0903297382501,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 27,
+          "messages": 229.0,
+          "mismatch_sse": 2.4184130832436495,
+          "quantization_sse": 54.321569454390556,
+          "prediction_signal_sse": 241.8413029331714
+        }
+      ],
+      "ce": {
+        "targets": 47,
+        "loss_original": 146.9056895338799,
+        "loss_injected": 158.22467406449167,
+        "loss_delta": 11.318984530611775,
+        "linear": -0.3630570617908766,
+        "kl": 11.682041592402651,
+        "max_identity_error": 1.0902390101819037e-13,
+        "logit_delta_sse": 2009120.294275353,
+        "logit_count": 2364288
+      }
+    },
+    {
+      "id": "wt-train-58-755",
+      "cluster": "= Battle of Tellicherry =",
+      "layers": [
+        {
+          "expert_input": {
+            "source_sse": 5207.243633341812,
+            "delta_sse": 0.0,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 1.3774816247886443,
+            "delta_sse": 0.002453235322352316,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3.298546391263811,
+            "delta_sse": 0.0,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 4.76191064303713,
+            "delta_sse": 0.0024748080370295966,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 0,
+          "messages": 237.0,
+          "mismatch_sse": 0.0027221014757259354,
+          "quantization_sse": 0.06652395420019275,
+          "prediction_signal_sse": 0.27221012518339194
+        },
+        {
+          "expert_input": {
+            "source_sse": 8098.650817577862,
+            "delta_sse": 14.701609477920215,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 58.153318054945814,
+            "delta_sse": 0.22177584725602636,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 4.76191064303713,
+            "delta_sse": 0.0024748080370295966,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 65.96494932652392,
+            "delta_sse": 0.23570627490333074,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 3,
+          "messages": 225.0,
+          "mismatch_sse": 0.2431269441358026,
+          "quantization_sse": 0.11439861788858252,
+          "prediction_signal_sse": 24.312694605273464
+        },
+        {
+          "expert_input": {
+            "source_sse": 10836.684319210162,
+            "delta_sse": 137.62270952675144,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 1932.3415641435947,
+            "delta_sse": 20.755078649268267,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 65.96494932652392,
+            "delta_sse": 0.23570627490333074,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 2509.797104808443,
+            "delta_sse": 23.349613091443103,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 8,
+          "messages": 233.0,
+          "mismatch_sse": 20.050300325585876,
+          "quantization_sse": 0.14184269177349051,
+          "prediction_signal_sse": 2005.030764977093
+        },
+        {
+          "expert_input": {
+            "source_sse": 12978.236126945478,
+            "delta_sse": 491.7552259278897,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 57.610435298632694,
+            "delta_sse": 0.9266862714975226,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 2509.797104808443,
+            "delta_sse": 23.349613091443103,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 3289.221433928957,
+            "delta_sse": 30.98458837970729,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 15,
+          "messages": 223.0,
+          "mismatch_sse": 0.530826415416378,
+          "quantization_sse": 0.17053141756537116,
+          "prediction_signal_sse": 53.082645110177964
+        },
+        {
+          "expert_input": {
+            "source_sse": 17749.60569761794,
+            "delta_sse": 1144.5831851630994,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 23.180259934147223,
+            "delta_sse": 0.9351026806644605,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3289.221433928957,
+            "delta_sse": 30.98458837970729,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 3329.5514739689415,
+            "delta_sse": 32.17515639461175,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 21,
+          "messages": 223.0,
+          "mismatch_sse": 0.18272220609206613,
+          "quantization_sse": 0.234453977767771,
+          "prediction_signal_sse": 18.272221454594728
+        },
+        {
+          "expert_input": {
+            "source_sse": 21380.261341784484,
+            "delta_sse": 1867.0014176109942,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 3.830049027645383,
+            "delta_sse": 1.1020989705668716,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3329.5514739689415,
+            "delta_sse": 32.17515639461175,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 3334.260721486256,
+            "delta_sse": 32.7591105586927,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 33,
+          "messages": 245.0,
+          "mismatch_sse": 0.005000528770921164,
+          "quantization_sse": 0.2652504783764016,
+          "prediction_signal_sse": 0.5000527821539436
+        },
+        {
+          "expert_input": {
+            "source_sse": 24108.41222269692,
+            "delta_sse": 2533.9753522770084,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 5.541733983290424,
+            "delta_sse": 1.7183280863128583,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3334.260721486256,
+            "delta_sse": 32.7591105586927,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 3371.2621815611124,
+            "delta_sse": 33.52530440004147,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 26,
+          "messages": 220.0,
+          "mismatch_sse": 0.0037517129627531176,
+          "quantization_sse": 0.42152325563074555,
+          "prediction_signal_sse": 0.3751712815646897
+        },
+        {
+          "expert_input": {
+            "source_sse": 24986.195742472057,
+            "delta_sse": 2996.7489952034084,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 6.849271966221157,
+            "delta_sse": 2.228814482813388,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3371.2621815611124,
+            "delta_sse": 33.52530440004147,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 3383.3133465569244,
+            "delta_sse": 34.69209529311655,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 27,
+          "messages": 233.0,
+          "mismatch_sse": 0.004995358020721596,
+          "quantization_sse": 0.5014143941589282,
+          "prediction_signal_sse": 0.4995358000523993
+        },
+        {
+          "expert_input": {
+            "source_sse": 27089.520311731645,
+            "delta_sse": 3324.974293452652,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 20.545409129747537,
+            "delta_sse": 3.4395311111970757,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3383.3133465569244,
+            "delta_sse": 34.69209529311655,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 3763.9512162635256,
+            "delta_sse": 33.60491054342344,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 29,
+          "messages": 233.0,
+          "mismatch_sse": 0.10125459797382064,
+          "quantization_sse": 0.6998045688160346,
+          "prediction_signal_sse": 10.125458617767435
+        },
+        {
+          "expert_input": {
+            "source_sse": 32464.380731426812,
+            "delta_sse": 4015.679621660114,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 63.617682351575425,
+            "delta_sse": 6.830687232436954,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3763.9512162635256,
+            "delta_sse": 33.60491054342344,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 4649.318089606257,
+            "delta_sse": 33.94135365332876,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 15,
+          "messages": 244.0,
+          "mismatch_sse": 0.390124773234902,
+          "quantization_sse": 1.740833426174504,
+          "prediction_signal_sse": 39.01247527170926
+        },
+        {
+          "expert_input": {
+            "source_sse": 39289.62448126807,
+            "delta_sse": 4711.50595070915,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 61.56263503217345,
+            "delta_sse": 12.81553038018264,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 4649.318089606257,
+            "delta_sse": 33.94135365332876,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 5163.861662873168,
+            "delta_sse": 45.81512729010048,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 15,
+          "messages": 235.0,
+          "mismatch_sse": 0.026829292696220364,
+          "quantization_sse": 3.799292825300654,
+          "prediction_signal_sse": 2.6829292079492006
+        },
+        {
+          "expert_input": {
+            "source_sse": 49860.53102698198,
+            "delta_sse": 5905.3104900588405,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 93.9177189901748,
+            "delta_sse": 23.88580482514577,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 5163.861662873168,
+            "delta_sse": 45.81512729010048,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 4931.454944111609,
+            "delta_sse": 62.69029012115743,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 17,
+          "messages": 252.0,
+          "mismatch_sse": 0.17450366899015535,
+          "quantization_sse": 6.9801812245859765,
+          "prediction_signal_sse": 17.45036448771134
+        },
+        {
+          "expert_input": {
+            "source_sse": 59341.839405914834,
+            "delta_sse": 6925.551844188778,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 170.75305879807854,
+            "delta_sse": 48.2594524698629,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 4931.454944111609,
+            "delta_sse": 62.69029012115743,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 5311.477458358176,
+            "delta_sse": 105.37864998655323,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 20,
+          "messages": 226.0,
+          "mismatch_sse": 0.12406749026263242,
+          "quantization_sse": 13.776466626142792,
+          "prediction_signal_sse": 12.406748474721098
+        },
+        {
+          "expert_input": {
+            "source_sse": 69246.38130293775,
+            "delta_sse": 8452.681317964783,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 250.87933534986124,
+            "delta_sse": 80.97649584177992,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 5311.477458358176,
+            "delta_sse": 105.37864998655323,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 5895.643064244592,
+            "delta_sse": 174.84453634856982,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 24,
+          "messages": 239.0,
+          "mismatch_sse": 0.22659161769342973,
+          "quantization_sse": 19.577960795864783,
+          "prediction_signal_sse": 22.65916101151379
+        },
+        {
+          "expert_input": {
+            "source_sse": 75611.13947044103,
+            "delta_sse": 9819.412484756442,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 677.6669865414985,
+            "delta_sse": 140.64941064293865,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 5895.643064244592,
+            "delta_sse": 174.84453634856982,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 5228.927855380083,
+            "delta_sse": 296.84811095650366,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 21,
+          "messages": 228.0,
+          "mismatch_sse": 1.9668403603275237,
+          "quantization_sse": 30.216488019832468,
+          "prediction_signal_sse": 196.68402790491746
+        },
+        {
+          "expert_input": {
+            "source_sse": 66912.1031519639,
+            "delta_sse": 11854.4581370694,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 1691.0560064436304,
+            "delta_sse": 216.16982074598724,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 5228.927855380083,
+            "delta_sse": 296.84811095650366,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 6069.244345741714,
+            "delta_sse": 537.7858015649035,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 26,
+          "messages": 221.0,
+          "mismatch_sse": 3.171959075581981,
+          "quantization_sse": 47.98596476204693,
+          "prediction_signal_sse": 317.19589099287987
+        }
+      ],
+      "ce": {
+        "targets": 47,
+        "loss_original": 174.83355882015422,
+        "loss_injected": 180.19226613186976,
+        "loss_delta": 5.358707311715535,
+        "linear": -5.4741122698219815,
+        "kl": 10.832819581537372,
+        "max_identity_error": 1.3701539902655213e-13,
+        "logit_delta_sse": 1402590.7767843672,
+        "logit_count": 2364288
+      }
+    },
+    {
+      "id": "wt-train-59-1332",
+      "cluster": "= Katherine Pulaski =",
+      "layers": [
+        {
+          "expert_input": {
+            "source_sse": 4746.78407320271,
+            "delta_sse": 0.0,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 1.4778245091472915,
+            "delta_sse": 0.002538511722043368,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 2.7958434586106966,
+            "delta_sse": 0.0,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 4.4692224563509235,
+            "delta_sse": 0.002561006200367366,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 0,
+          "messages": 238.0,
+          "mismatch_sse": 0.0023611955193310052,
+          "quantization_sse": 0.06644336357749125,
+          "prediction_signal_sse": 0.23611954947773484
+        },
+        {
+          "expert_input": {
+            "source_sse": 7602.546595765809,
+            "delta_sse": 17.318282174179345,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 58.12523861517635,
+            "delta_sse": 0.2469534263716868,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 4.4692224563509235,
+            "delta_sse": 0.002561006200367366,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 64.81810369728312,
+            "delta_sse": 0.2542553781230552,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 7,
+          "messages": 229.0,
+          "mismatch_sse": 0.3104412822306202,
+          "quantization_sse": 0.10076038569059165,
+          "prediction_signal_sse": 31.044123041198873
+        },
+        {
+          "expert_input": {
+            "source_sse": 10370.518623705902,
+            "delta_sse": 166.66910125423846,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 1821.7092829054313,
+            "delta_sse": 19.909604216155177,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 64.81810369728312,
+            "delta_sse": 0.2542553781230552,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 2405.875807784975,
+            "delta_sse": 23.16816175599882,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 10,
+          "messages": 240.0,
+          "mismatch_sse": 19.52174358613942,
+          "quantization_sse": 0.1526819919972695,
+          "prediction_signal_sse": 1952.1744043644915
+        },
+        {
+          "expert_input": {
+            "source_sse": 12900.930320612624,
+            "delta_sse": 555.4463926124154,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 58.305853389578026,
+            "delta_sse": 0.9143721222299062,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 2405.875807784975,
+            "delta_sse": 23.16816175599882,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 3197.3149356965196,
+            "delta_sse": 31.099960011554376,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 17,
+          "messages": 230.0,
+          "mismatch_sse": 0.5263166070147491,
+          "quantization_sse": 0.15230779309536047,
+          "prediction_signal_sse": 52.63164544407027
+        },
+        {
+          "expert_input": {
+            "source_sse": 17386.59789641772,
+            "delta_sse": 1187.6793988295406,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 19.636175981036637,
+            "delta_sse": 0.9145523575025895,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3197.3149356965196,
+            "delta_sse": 31.099960011554376,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 3241.4255392601835,
+            "delta_sse": 32.38257180052116,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 22,
+          "messages": 228.0,
+          "mismatch_sse": 0.15050899173381538,
+          "quantization_sse": 0.24380715985421375,
+          "prediction_signal_sse": 15.050899015463074
+        },
+        {
+          "expert_input": {
+            "source_sse": 21170.364174942835,
+            "delta_sse": 1928.1338679248165,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 5.328143558237837,
+            "delta_sse": 1.4509459421185715,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3241.4255392601835,
+            "delta_sse": 32.38257180052116,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 3247.194020153268,
+            "delta_sse": 33.25250701761357,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 24,
+          "messages": 236.0,
+          "mismatch_sse": 0.0038925516407744,
+          "quantization_sse": 0.4023665282584261,
+          "prediction_signal_sse": 0.3892551105673192
+        },
+        {
+          "expert_input": {
+            "source_sse": 24254.570248755197,
+            "delta_sse": 2789.7704782741857,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 6.019310686831727,
+            "delta_sse": 1.9269080692364202,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3247.194020153268,
+            "delta_sse": 33.25250701761357,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 3283.5959168597,
+            "delta_sse": 33.96686812907484,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 28,
+          "messages": 237.0,
+          "mismatch_sse": 0.005555389652784015,
+          "quantization_sse": 0.4438248706210288,
+          "prediction_signal_sse": 0.5555389791552443
+        },
+        {
+          "expert_input": {
+            "source_sse": 25408.736297599928,
+            "delta_sse": 3226.0902465143613,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 6.7459261558249946,
+            "delta_sse": 2.4469305420235905,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3283.5959168597,
+            "delta_sse": 33.96686812907484,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 3293.475111633789,
+            "delta_sse": 35.26279325350066,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 31,
+          "messages": 233.0,
+          "mismatch_sse": 0.006103836279294228,
+          "quantization_sse": 0.5253093599094427,
+          "prediction_signal_sse": 0.6103835948597407
+        },
+        {
+          "expert_input": {
+            "source_sse": 27487.045107609287,
+            "delta_sse": 3927.754440962505,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 20.178259743367217,
+            "delta_sse": 4.0509369050814446,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3293.475111633789,
+            "delta_sse": 35.26279325350066,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 3666.8123751255603,
+            "delta_sse": 34.38905938781642,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 24,
+          "messages": 239.0,
+          "mismatch_sse": 0.10489712232276815,
+          "quantization_sse": 0.771933560641628,
+          "prediction_signal_sse": 10.489712672570022
+        },
+        {
+          "expert_input": {
+            "source_sse": 32802.17145552655,
+            "delta_sse": 4969.0388011523855,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 66.55669940829321,
+            "delta_sse": 8.576455742570344,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 3666.8123751255603,
+            "delta_sse": 34.38905938781642,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 4507.628858635732,
+            "delta_sse": 34.73787156796284,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 15,
+          "messages": 241.0,
+          "mismatch_sse": 0.40047533342044517,
+          "quantization_sse": 2.0791593540270696,
+          "prediction_signal_sse": 40.04753358162998
+        },
+        {
+          "expert_input": {
+            "source_sse": 40077.94666599564,
+            "delta_sse": 6170.662797196054,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 58.16691863038036,
+            "delta_sse": 14.452436946329183,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 4507.628858635732,
+            "delta_sse": 34.73787156796284,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 4996.474182611386,
+            "delta_sse": 46.711133662232896,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 17,
+          "messages": 238.0,
+          "mismatch_sse": 0.04034116101956897,
+          "quantization_sse": 3.3472479472256964,
+          "prediction_signal_sse": 4.034115993446903
+        },
+        {
+          "expert_input": {
+            "source_sse": 51450.49529146012,
+            "delta_sse": 8101.109923926523,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 97.33253847645888,
+            "delta_sse": 26.830823522305675,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 4996.474182611386,
+            "delta_sse": 46.711133662232896,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 4743.274584851882,
+            "delta_sse": 66.04882713255574,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 25,
+          "messages": 241.0,
+          "mismatch_sse": 0.18481338482069987,
+          "quantization_sse": 6.443994260451291,
+          "prediction_signal_sse": 18.481339226593263
+        },
+        {
+          "expert_input": {
+            "source_sse": 60955.20999259646,
+            "delta_sse": 9928.864988292691,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 157.58434939112277,
+            "delta_sse": 53.40809432467252,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 4743.274584851882,
+            "delta_sse": 66.04882713255574,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 5044.452368148092,
+            "delta_sse": 112.88481079638905,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 20,
+          "messages": 227.0,
+          "mismatch_sse": 0.15189409753929795,
+          "quantization_sse": 12.617155169777106,
+          "prediction_signal_sse": 15.189409116865136
+        },
+        {
+          "expert_input": {
+            "source_sse": 71961.4453550741,
+            "delta_sse": 12986.039703858889,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 262.45348721065204,
+            "delta_sse": 93.22881093714977,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 5044.452368148092,
+            "delta_sse": 112.88481079638905,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 5513.748728419181,
+            "delta_sse": 197.24974345616374,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 24,
+          "messages": 215.0,
+          "mismatch_sse": 0.22924055210842198,
+          "quantization_sse": 21.28033521152247,
+          "prediction_signal_sse": 22.924054731891374
+        },
+        {
+          "expert_input": {
+            "source_sse": 80744.33546346938,
+            "delta_sse": 16206.938034299365,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 631.3936614926718,
+            "delta_sse": 173.97176240277153,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 5513.748728419181,
+            "delta_sse": 197.24974345616374,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 4742.849227224928,
+            "delta_sse": 352.29853765634834,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 26,
+          "messages": 236.0,
+          "mismatch_sse": 2.1018835548969435,
+          "quantization_sse": 33.550525591967016,
+          "prediction_signal_sse": 210.18832791916066
+        },
+        {
+          "expert_input": {
+            "source_sse": 72823.52992928021,
+            "delta_sse": 18667.012836174843,
+            "elements": 98304
+          },
+          "expert_output": {
+            "source_sse": 1445.3444227189195,
+            "delta_sse": 279.23531418806357,
+            "elements": 98304
+          },
+          "block_input": {
+            "source_sse": 4742.849227224928,
+            "delta_sse": 352.29853765634834,
+            "elements": 98304
+          },
+          "block_output": {
+            "source_sse": 4697.456588210061,
+            "delta_sse": 675.8327870532712,
+            "elements": 98304
+          },
+          "route_sets": 48,
+          "route_changed": 25,
+          "messages": 220.0,
+          "mismatch_sse": 3.149890851607779,
+          "quantization_sse": 50.99209674540907,
+          "prediction_signal_sse": 314.98907578457147
+        }
+      ],
+      "ce": {
+        "targets": 47,
+        "loss_original": 168.87538135268062,
+        "loss_injected": 165.57404569030356,
+        "loss_delta": -3.301335662377082,
+        "linear": -16.991854588832233,
+        "kl": 13.690518926455248,
+        "max_identity_error": 8.634759574022155e-14,
+        "logit_delta_sse": 2453312.0515767867,
+        "logit_count": 2364288
+      }
+    }
+  ],
+  "summary": {
+    "layers": [
+      {
+        "layer": 0,
+        "block_input_relative_rms": 0.0,
+        "block_input_absolute_rms": 0.0,
+        "expert_input_relative_rms": 0.0,
+        "expert_input_absolute_rms": 0.0,
+        "expert_output_relative_rms": 0.04394210019301905,
+        "expert_output_absolute_rms": 0.00017192526144469585,
+        "block_output_relative_rms": 0.02405444212376501,
+        "block_output_absolute_rms": 0.00017273980250749523,
+        "changed_topk_fraction": 0.0,
+        "mismatch_to_predictor_rms": 0.10000000099754021,
+        "mismatch_to_innovation_rms": 0.20055861805377817
+      },
+      {
+        "layer": 1,
+        "block_input_relative_rms": 0.02405444212376501,
+        "block_input_absolute_rms": 0.00017273980250749523,
+        "expert_input_relative_rms": 0.04238472578712185,
+        "expert_input_absolute_rms": 0.01222155421135365,
+        "expert_output_relative_rms": 0.07576859926659071,
+        "expert_output_absolute_rms": 0.0017146005567026258,
+        "block_output_relative_rms": 0.07262666162550305,
+        "block_output_absolute_rms": 0.0017723420509047983,
+        "changed_topk_fraction": 0.12152777777777778,
+        "mismatch_to_predictor_rms": 0.10000000352601826,
+        "mismatch_to_innovation_rms": 1.810130848573206
+      },
+      {
+        "layer": 2,
+        "block_input_relative_rms": 0.07262666162550305,
+        "block_input_absolute_rms": 0.0017723420509047983,
+        "expert_input_relative_rms": 0.12751976769254877,
+        "expert_input_absolute_rms": 0.0422879447144045,
+        "expert_output_relative_rms": 0.10264708626529939,
+        "expert_output_absolute_rms": 0.014492040635358616,
+        "block_output_relative_rms": 0.09758632152693564,
+        "block_output_absolute_rms": 0.015588942300090676,
+        "changed_topk_fraction": 0.28125,
+        "mismatch_to_predictor_rms": 0.10000000401181398,
+        "mismatch_to_innovation_rms": 11.839837299052615
+      },
+      {
+        "layer": 3,
+        "block_input_relative_rms": 0.09758632152693564,
+        "block_input_absolute_rms": 0.015588942300090676,
+        "expert_input_relative_rms": 0.20744864418904777,
+        "expert_input_absolute_rms": 0.07552739506403568,
+        "expert_output_relative_rms": 0.12763936074554283,
+        "expert_output_absolute_rms": 0.003092639040942131,
+        "block_output_relative_rms": 0.09802015071913642,
+        "block_output_absolute_rms": 0.017952571645641312,
+        "changed_topk_fraction": 0.4270833333333333,
+        "mismatch_to_predictor_rms": 0.10000000655467618,
+        "mismatch_to_innovation_rms": 1.720450643815749
+      },
+      {
+        "layer": 4,
+        "block_input_relative_rms": 0.09802015071913642,
+        "block_input_absolute_rms": 0.017952571645641312,
+        "expert_input_relative_rms": 0.26232411458440674,
+        "expert_input_absolute_rms": 0.11085697735619167,
+        "expert_output_relative_rms": 0.21589279399322453,
+        "expert_output_absolute_rms": 0.0031309005002517877,
+        "block_output_relative_rms": 0.09921079564692313,
+        "block_output_absolute_rms": 0.01829493635505319,
+        "changed_topk_fraction": 0.4635416666666667,
+        "mismatch_to_predictor_rms": 0.10000000089812706,
+        "mismatch_to_innovation_rms": 0.8269847915368398
+      },
+      {
+        "layer": 5,
+        "block_input_relative_rms": 0.09921079564692313,
+        "block_input_absolute_rms": 0.01829493635505319,
+        "expert_input_relative_rms": 0.3004827977086252,
+        "expert_input_absolute_rms": 0.1397544673497708,
+        "expert_output_relative_rms": 0.5115473938324372,
+        "expert_output_absolute_rms": 0.0036398499996099496,
+        "block_output_relative_rms": 0.10020631035308002,
+        "block_output_absolute_rms": 0.01849446827294485,
+        "changed_topk_fraction": 0.5295138888888888,
+        "mismatch_to_predictor_rms": 0.10000000413127272,
+        "mismatch_to_innovation_rms": 0.12546553275720482
+      },
+      {
+        "layer": 6,
+        "block_input_relative_rms": 0.10020631035308002,
+        "block_input_absolute_rms": 0.01849446827294485,
+        "expert_input_relative_rms": 0.33221708191357235,
+        "expert_input_absolute_rms": 0.1647529544006356,
+        "expert_output_relative_rms": 0.49902678315846277,
+        "expert_output_absolute_rms": 0.0044661451550499845,
+        "block_output_relative_rms": 0.10077879606019033,
+        "block_output_absolute_rms": 0.018707427495696368,
+        "changed_topk_fraction": 0.5347222222222222,
+        "mismatch_to_predictor_rms": 0.09999999985763391,
+        "mismatch_to_innovation_rms": 0.15512274609474586
+      },
+      {
+        "layer": 7,
+        "block_input_relative_rms": 0.10077879606019033,
+        "block_input_absolute_rms": 0.018707427495696368,
+        "expert_input_relative_rms": 0.3508707352330235,
+        "expert_input_absolute_rms": 0.17823451320138786,
+        "expert_output_relative_rms": 0.5703166193557515,
+        "expert_output_absolute_rms": 0.005157620658625202,
+        "block_output_relative_rms": 0.10273715504737004,
+        "block_output_absolute_rms": 0.01910667464588123,
+        "changed_topk_fraction": 0.5572916666666666,
+        "mismatch_to_predictor_rms": 0.10000000112839856,
+        "mismatch_to_innovation_rms": 0.10792543391521957
+      },
+      {
+        "layer": 8,
+        "block_input_relative_rms": 0.10273715504737004,
+        "block_input_absolute_rms": 0.01910667464588123,
+        "expert_input_relative_rms": 0.3610135622758718,
+        "expert_input_absolute_rms": 0.19172404497404955,
+        "expert_output_relative_rms": 0.42419524677991677,
+        "expert_output_absolute_rms": 0.0061586793129488485,
+        "block_output_relative_rms": 0.09592399415041253,
+        "block_output_absolute_rms": 0.01881105177805641,
+        "changed_topk_fraction": 0.5190972222222222,
+        "mismatch_to_predictor_rms": 0.09999999897876888,
+        "mismatch_to_innovation_rms": 0.3588759630341754
+      },
+      {
+        "layer": 9,
+        "block_input_relative_rms": 0.09592399415041253,
+        "block_input_absolute_rms": 0.01881105177805641,
+        "expert_input_relative_rms": 0.36227685091781786,
+        "expert_input_absolute_rms": 0.21008196273286953,
+        "expert_output_relative_rms": 0.3362071266795094,
+        "expert_output_absolute_rms": 0.008634820218294221,
+        "block_output_relative_rms": 0.08588364091236159,
+        "block_output_absolute_rms": 0.018648442991550485,
+        "changed_topk_fraction": 0.3958333333333333,
+        "mismatch_to_predictor_rms": 0.10000000075988365,
+        "mismatch_to_innovation_rms": 0.4676804119786713
+      },
+      {
+        "layer": 10,
+        "block_input_relative_rms": 0.08588364091236159,
+        "block_input_absolute_rms": 0.018648442991550485,
+        "expert_input_relative_rms": 0.355402485592298,
+        "expert_input_absolute_rms": 0.22612752203194808,
+        "expert_output_relative_rms": 0.47007394888773857,
+        "expert_output_absolute_rms": 0.01155461344977579,
+        "block_output_relative_rms": 0.09348936674116595,
+        "block_output_absolute_rms": 0.02139591115561822,
+        "changed_topk_fraction": 0.4322916666666667,
+        "mismatch_to_predictor_rms": 0.10000000121263246,
+        "mismatch_to_innovation_rms": 0.10540316334765222
+      },
+      {
+        "layer": 11,
+        "block_input_relative_rms": 0.09348936674116595,
+        "block_input_absolute_rms": 0.02139591115561822,
+        "expert_input_relative_rms": 0.3531357207036103,
+        "expert_input_absolute_rms": 0.2533760465873579,
+        "expert_output_relative_rms": 0.49480893241749996,
+        "expert_output_absolute_rms": 0.015342418588365162,
+        "block_output_relative_rms": 0.11105007899079056,
+        "block_output_absolute_rms": 0.024854275521504432,
+        "changed_topk_fraction": 0.4322916666666667,
+        "mismatch_to_predictor_rms": 0.10000000031300539,
+        "mismatch_to_innovation_rms": 0.17125948198029997
+      },
+      {
+        "layer": 12,
+        "block_input_relative_rms": 0.11105007899079056,
+        "block_input_absolute_rms": 0.024854275521504432,
+        "expert_input_relative_rms": 0.3506670963177726,
+        "expert_input_absolute_rms": 0.27438615603481836,
+        "expert_output_relative_rms": 0.5201943060247551,
+        "expert_output_absolute_rms": 0.021967386841938538,
+        "block_output_relative_rms": 0.13941257877050844,
+        "block_output_absolute_rms": 0.03229635955153297,
+        "changed_topk_fraction": 0.390625,
+        "mismatch_to_predictor_rms": 0.10000000143895883,
+        "mismatch_to_innovation_rms": 0.10117019002251283
+      },
+      {
+        "layer": 13,
+        "block_input_relative_rms": 0.13941257877050844,
+        "block_input_absolute_rms": 0.03229635955153297,
+        "expert_input_relative_rms": 0.36109017042626873,
+        "expert_input_absolute_rms": 0.3077621091970934,
+        "expert_output_relative_rms": 0.5533299227775373,
+        "expert_output_absolute_rms": 0.02899705725498814,
+        "block_output_relative_rms": 0.17260507079751777,
+        "block_output_absolute_rms": 0.04198919319459181,
+        "changed_topk_fraction": 0.4913194444444444,
+        "mismatch_to_predictor_rms": 0.10000000148672308,
+        "mismatch_to_innovation_rms": 0.09597036657797527
+      },
+      {
+        "layer": 14,
+        "block_input_relative_rms": 0.17260507079751777,
+        "block_input_absolute_rms": 0.04198919319459181,
+        "expert_input_relative_rms": 0.3760563139843484,
+        "expert_input_absolute_rms": 0.3389661516929504,
+        "expert_output_relative_rms": 0.47228716938202175,
+        "expert_output_absolute_rms": 0.03973346237201142,
+        "block_output_relative_rms": 0.24766396916460684,
+        "block_output_absolute_rms": 0.05619995770180144,
+        "changed_topk_fraction": 0.4322916666666667,
+        "mismatch_to_predictor_rms": 0.1000000025341035,
+        "mismatch_to_innovation_rms": 0.23947041080870043
+      },
+      {
+        "layer": 15,
+        "block_input_relative_rms": 0.24766396916460684,
+        "block_input_absolute_rms": 0.05619995770180144,
+        "expert_input_relative_rms": 0.43924583020438973,
+        "expert_input_absolute_rms": 0.38073090996276865,
+        "expert_output_relative_rms": 0.40630472126097755,
+        "expert_output_absolute_rms": 0.05511272316053889,
+        "block_output_relative_rms": 0.33385301488267527,
+        "block_output_absolute_rms": 0.08015644865735987,
+        "changed_topk_fraction": 0.5121527777777778,
+        "mismatch_to_predictor_rms": 0.10000000197543132,
+        "mismatch_to_innovation_rms": 0.22748678997156838
+      }
+    ],
+    "targets": 564,
+    "articles": 12,
+    "ce": {
+      "loss_delta": {
+        "point": 0.16042254670563325,
+        "paired_bootstrap95": [
+          0.09957585760167752,
+          0.2143009675736256
+        ]
+      },
+      "linear": {
+        "point": -0.09330160322626371,
+        "paired_bootstrap95": [
+          -0.16791790954645458,
+          -0.02170970542470937
+        ]
+      },
+      "kl": {
+        "point": 0.25372414993189524,
+        "paired_bootstrap95": [
+          0.21713166361369302,
+          0.2910653818094675
+        ]
+      }
+    }
+  }
+}

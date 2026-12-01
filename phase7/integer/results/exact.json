@@ -1,0 +1,1905 @@
+{
+  "system": "macOS-26.3-arm64-arm-64bit",
+  "torch_version": "2.7.1",
+  "hardware": "Apple M4",
+  "rows": [
+    {
+      "model": "olmoe",
+      "layer": 0,
+      "trace": "a883ab6af7d64ff3b166d436bf4ef843dcd8f8fd9e66d759964097e4c246c7d6",
+      "weight_file": "f46418cf0837e5d5e3c2f2b3bbafe7b2606c1808246e268e6380ab3cd519dfc4",
+      "real_rows": 17,
+      "width": 2048,
+      "nonfinite_real_outputs": 0,
+      "installed_quantized_parameters": {
+        "C": "2297cc4eeacd8c6d766ad0c5bf8098fb352339494e62a1350c1862bead0d2f5e",
+        "U": "9b68cd5c5b98d8220adf33c02435cb8210423a846066caa40113044a72d07e9a",
+        "V": "7744dadccc8ad3da14717630f6bf43864ce6d226bde5661c0c732d940563c3b7",
+        "b": "f9d9eca2eb135646227b780167d85ccf63b2dc1dfe52d6d9b29725c75a9a9128"
+      },
+      "tests": {
+        "independent_home": {
+          "elements": 34816,
+          "different": 0
+        },
+        "reverse_CPU_dot_slot_order": {
+          "elements": 34816,
+          "different": 0
+        },
+        "normal_Metal_sender": {
+          "elements": 34816,
+          "different": 0
+        },
+        "reverse_Metal_home": {
+          "elements": 34816,
+          "different": 0
+        },
+        "shuffled_Metal_contraction_order": {
+          "elements": 34816,
+          "different": 0
+        },
+        "shuffled_CPU_contraction_order": {
+          "elements": 34816,
+          "different": 0
+        },
+        "shuffled_rebatched_Metal_home": {
+          "elements": 34816,
+          "different": 0
+        }
+      },
+      "edges": {
+        "independent_home": {
+          "elements": 18432,
+          "different": 0
+        },
+        "reverse_CPU_dot_slot_order": {
+          "elements": 18432,
+          "different": 0
+        },
+        "normal_Metal_sender": {
+          "elements": 18432,
+          "different": 0
+        },
+        "reverse_Metal_home": {
+          "elements": 18432,
+          "different": 0
+        },
+        "shuffled_Metal_contraction_order": {
+          "elements": 18432,
+          "different": 0
+        },
+        "shuffled_CPU_contraction_order": {
+          "elements": 18432,
+          "different": 0
+        },
+        "shuffled_rebatched_Metal_home": {
+          "elements": 18432,
+          "different": 0
+        }
+      },
+      "injected_bit_error": {
+        "elements": 18432,
+        "different": 1,
+        "first": [
+          0,
+          0
+        ],
+        "wanted": -142151680,
+        "found": -142151679
+      }
+    },
+    {
+      "model": "olmoe",
+      "layer": 1,
+      "trace": "61287027a371875dcab6ef5b1153ef67956d02dd81a04da87673fb4a5e72a23a",
+      "weight_file": "093d819d50083e8096a22193a4aa8e64a215495b6709b8417f4bc9c4b8ef805c",
+      "real_rows": 17,
+      "width": 2048,
+      "nonfinite_real_outputs": 0,
+      "installed_quantized_parameters": {
+        "C": "0f3262db2807e690d0a1f63a80fe45f095c5c47a3513e04cfa40fccc9cb7cd62",
+        "U": "4d784a1d0370abcf7db16d7e51f01213217fce8f35de5e33a4a083f6590c7e68",
+        "V": "6c9850b59fa6a4a6e7f74e8e20be378a9f44e7470a571d517a4abde78560957f",
+        "b": "3c66d5d744a590888f254333ce81967d903172b2eff7bf33e336588ddc4d2c36"
+      },
+      "tests": {
+        "independent_home": {
+          "elements": 34816,
+          "different": 0
+        },
+        "reverse_CPU_dot_slot_order": {
+          "elements": 34816,
+          "different": 0
+        },
+        "normal_Metal_sender": {
+          "elements": 34816,
+          "different": 0
+        },
+        "reverse_Metal_home": {
+          "elements": 34816,
+          "different": 0
+        },
+        "shuffled_Metal_contraction_order": {
+          "elements": 34816,
+          "different": 0
+        },
+        "shuffled_CPU_contraction_order": {
+          "elements": 34816,
+          "different": 0
+        },
+        "shuffled_rebatched_Metal_home": {
+          "elements": 34816,
+          "different": 0
+        }
+      }
+    },
+    {
+      "model": "olmoe",
+      "layer": 2,
+      "trace": "527e76e2ea27ed4e038c248591ca99dffc50eac116bd222db881121796dfc0a8",
+      "weight_file": "b9570065caca5d2f41cb3c476fc37e5d8b90962d5187560ff3c8500ae91acb26",
+      "real_rows": 17,
+      "width": 2048,
+      "nonfinite_real_outputs": 0,
+      "installed_quantized_parameters": {
+        "C": "1e53ab972d22a1c309b554d560258bdea0dd9cf5221efdf9d6c482a04fbe681f",
+        "U": "d5b72c325be4100f027bd0cdec75f9d60832d2f905fd23243b98af848769a7a3",
+        "V": "84ec8dd18304b65618db7fc79475fa3f8c4d199b8dca6f75c5a6454c2d408925",
+        "b": "c99ec06395099a05fab5b627817c90d2a12ad29584d2852533247b2fcdba8cc2"
+      },
+      "tests": {
+        "independent_home": {
+          "elements": 34816,
+          "different": 0
+        },
+        "reverse_CPU_dot_slot_order": {
+          "elements": 34816,
+          "different": 0
+        },
+        "normal_Metal_sender": {
+          "elements": 34816,
+          "different": 0
+        },
+        "reverse_Metal_home": {
+          "elements": 34816,
+          "different": 0
+        },
+        "shuffled_Metal_contraction_order": {
+          "elements": 34816,
+          "different": 0
+        },
+        "shuffled_CPU_contraction_order": {
+          "elements": 34816,
+          "different": 0
+        },
+        "shuffled_rebatched_Metal_home": {
+          "elements": 34816,
+          "different": 0
+        }
+      }
+    },
+    {
+      "model": "olmoe",
+      "layer": 3,
+      "trace": "3a6d710aa649070732d0b8a4c092cbcffa23d22c58d275e3a7392ac82e19bffd",
+      "weight_file": "68b006076aaeb77173055cc196336f3f7518df023fb9131184c46e97298f9e2e",
+      "real_rows": 17,
+      "width": 2048,
+      "nonfinite_real_outputs": 0,
+      "installed_quantized_parameters": {
+        "C": "510ab8c64793e76759f284770f22054bce86d3db1f8d32cff56574f80e6ac555",
+        "U": "3e0c0d0437fb75ec234b15ed184298245a0b5febb0adf5af3c4284e658c183f1",
+        "V": "af158d0a4842d471bea66bcd35b221bce0b4191676219fadd12b4ce4cc9303c1",
+        "b": "f831d6bb757f227f3e2917193fb0dcbc5422927451ab7fddb9c50ec90986ba1d"
+      },
+      "tests": {
+        "independent_home": {
+          "elements": 34816,
+          "different": 0
+        },
+        "reverse_CPU_dot_slot_order": {
+          "elements": 34816,
+          "different": 0
+        },
+        "normal_Metal_sender": {
+          "elements": 34816,
+          "different": 0
+        },
+        "reverse_Metal_home": {
+          "elements": 34816,
+          "different": 0
+        },
+        "shuffled_Metal_contraction_order": {
+          "elements": 34816,
+          "different": 0
+        },
+        "shuffled_CPU_contraction_order": {
+          "elements": 34816,
+          "different": 0
+        },
+        "shuffled_rebatched_Metal_home": {
+          "elements": 34816,
+          "different": 0
+        }
+      }
+    },
+    {
+      "model": "olmoe",
+      "layer": 4,
+      "trace": "4832e8c10689cf3fe014e0a4c6957556bd4661c3e7de16e1bc83deb337eec639",
+      "weight_file": "d706cd264a53741c9db641ddffabb16d65c4673eae708c8753c2c52734e81cc3",
+      "real_rows": 17,
+      "width": 2048,
+      "nonfinite_real_outputs": 0,
+      "installed_quantized_parameters": {
+        "C": "fce5b65fde411402b2ba42793a3c779dbbac1679da41441bfc3ab3ea7d69de1c",
+        "U": "2dbb2a9b82da23b198400b49345cf5a5eb1853492d4eb84841f765866218f93e",
+        "V": "cf5b3cca16183893a6c8d84330bb87c37b05b4d0b8f1cf395eae0740c86bd3c2",
+        "b": "f1b32ca3394a5fda40c8b10331b048ab9867851ef326ccd16efb1a38eefa2ec4"
+      },
+      "tests": {
+        "independent_home": {
+          "elements": 34816,
+          "different": 0
+        },
+        "reverse_CPU_dot_slot_order": {
+          "elements": 34816,
+          "different": 0
+        },
+        "normal_Metal_sender": {
+          "elements": 34816,
+          "different": 0
+        },
+        "reverse_Metal_home": {
+          "elements": 34816,
+          "different": 0
+        },
+        "shuffled_Metal_contraction_order": {
+          "elements": 34816,
+          "different": 0
+        },
+        "shuffled_CPU_contraction_order": {
+          "elements": 34816,
+          "different": 0
+        },
+        "shuffled_rebatched_Metal_home": {
+          "elements": 34816,
+          "different": 0
+        }
+      }
+    },
+    {
+      "model": "olmoe",
+      "layer": 5,
+      "trace": "43524345b8399f304de8339512adbdd67f096e2c25f578041f5cb16db0464b2f",
+      "weight_file": "2d211bb8889a0fe9ff9bbe20465f6bf1c9c88c72e8b276d9fc4d1ba11b11d885",
+      "real_rows": 17,
+      "width": 2048,
+      "nonfinite_real_outputs": 0,
+      "installed_quantized_parameters": {
+        "C": "21d5d164602e655e481954e78840ed160a1c32650b1476499abedbd8d928c2b3",
+        "U": "5e92d5d5147c91bc5e00ba7b24d9dd49eb3eb796102b43337d45afbf726616ff",
+        "V": "c27db930f1b3cb4ef9b90e754e4ff1f988e70945c900e8e4e3be6443ae95a0a9",
+        "b": "80d54aaaeb541a1ca038cb7b5f1dba009ba55ed8050c285b80f79ec5256012e5"
+      },
+      "tests": {
+        "independent_home": {
+          "elements": 34816,
+          "different": 0
+        },
+        "reverse_CPU_dot_slot_order": {
+          "elements": 34816,
+          "different": 0
+        },
+        "normal_Metal_sender": {
+          "elements": 34816,
+          "different": 0
+        },
+        "reverse_Metal_home": {
+          "elements": 34816,
+          "different": 0
+        },
+        "shuffled_Metal_contraction_order": {
+          "elements": 34816,
+          "different": 0
+        },
+        "shuffled_CPU_contraction_order": {
+          "elements": 34816,
+          "different": 0
+        },
+        "shuffled_rebatched_Metal_home": {
+          "elements": 34816,
+          "different": 0
+        }
+      }
+    },
+    {
+      "model": "olmoe",
+      "layer": 6,
+      "trace": "8a2647f57d6f40dc0fccf852cebc13b74b3524ba5a1b504a3283e69241d81f1f",
+      "weight_file": "a1d8aee97f062f242045ec54572add219cb97e15e6f16c423149371c7cdf4f91",
+      "real_rows": 17,
+      "width": 2048,
+      "nonfinite_real_outputs": 0,
+      "installed_quantized_parameters": {
+        "C": "335d1dcdacb8d5b754211a06c2acd8d8b0901ddfaf4dfba7f92847e56e06e710",
+        "U": "45040bac73336b1a81e9938aabf5318201a97b7a3038e339185004d8eea67532",
+        "V": "59bb8acb3a50a9c57ae915c7a27c1a1002ebffcd6536590016a231388c6d4fb9",
+        "b": "7c697788590fbb8ece7a43806aa691c9d7eb728e0eede8d4e8e7019f263f5c5a"
+      },
+      "tests": {
+        "independent_home": {
+          "elements": 34816,
+          "different": 0
+        },
+        "reverse_CPU_dot_slot_order": {
+          "elements": 34816,
+          "different": 0
+        },
+        "normal_Metal_sender": {
+          "elements": 34816,
+          "different": 0
+        },
+        "reverse_Metal_home": {
+          "elements": 34816,
+          "different": 0
+        },
+        "shuffled_Metal_contraction_order": {
+          "elements": 34816,
+          "different": 0
+        },
+        "shuffled_CPU_contraction_order": {
+          "elements": 34816,
+          "different": 0
+        },
+        "shuffled_rebatched_Metal_home": {
+          "elements": 34816,
+          "different": 0
+        }
+      }
+    },
+    {
+      "model": "olmoe",
+      "layer": 7,
+      "trace": "5d19d9e378cd1549b7a4b8cc2e297f6108fbdee1c198b638f62081fa40996a2f",
+      "weight_file": "1633c2f5681b02c626858e74a5a08e5b7b4a212cd2a4e8c06758bde1ff1f0660",
+      "real_rows": 17,
+      "width": 2048,
+      "nonfinite_real_outputs": 0,
+      "installed_quantized_parameters": {
+        "C": "b535f29ad079bba843bcc975b274b20fd7bca072423d57fc02b34f51da0b80d3",
+        "U": "f09d5858a4f446edb7281a6ac3467337f3e69129b93e57dabf369bc423fceed6",
+        "V": "955b492a60f4d6bf3f98f62d43d0ba4d491fe7ce8755f56601f97de0ece395c9",
+        "b": "7f141222ee7dac7e207487f943aef657c650c6ff45d1d54b1ab74cc06847b5d2"
+      },
+      "tests": {
+        "independent_home": {
+          "elements": 34816,
+          "different": 0
+        },
+        "reverse_CPU_dot_slot_order": {
+          "elements": 34816,
+          "different": 0
+        },
+        "normal_Metal_sender": {
+          "elements": 34816,
+          "different": 0
+        },
+        "reverse_Metal_home": {
+          "elements": 34816,
+          "different": 0
+        },
+        "shuffled_Metal_contraction_order": {
+          "elements": 34816,
+          "different": 0
+        },
+        "shuffled_CPU_contraction_order": {
+          "elements": 34816,
+          "different": 0
+        },
+        "shuffled_rebatched_Metal_home": {
+          "elements": 34816,
+          "different": 0
+        }
+      }
+    },
+    {
+      "model": "olmoe",
+      "layer": 8,
+      "trace": "36c02d395b07219f7aaaa279fcb628c1e80bebebf3bba319b466376e77b979eb",
+      "weight_file": "29e98f9ae1f779f843ed91bc85df606babb29623f36f054f6a7a107a892c1601",
+      "real_rows": 17,
+      "width": 2048,
+      "nonfinite_real_outputs": 0,
+      "installed_quantized_parameters": {
+        "C": "f4efd27e73e6026dc07dd3425ca5a235b8c498228cd409f177f3a84d07811fae",
+        "U": "d42e2efad31a17825434f23d18d3725f9ffedcf2cd0489fd7cd4b5755a256465",
+        "V": "6e4bd8215c25bd886198efd2144a2dacbd4bec343ac87bda66f1e81c2f0f2bff",
+        "b": "140aa3b06309f10a5fa8e886a47d6581b089dcbcae3f2ecf58647dbadfe39d7b"
+      },
+      "tests": {
+        "independent_home": {
+          "elements": 34816,
+          "different": 0
+        },
+        "reverse_CPU_dot_slot_order": {
+          "elements": 34816,
+          "different": 0
+        },
+        "normal_Metal_sender": {
+          "elements": 34816,
+          "different": 0
+        },
+        "reverse_Metal_home": {
+          "elements": 34816,
+          "different": 0
+        },
+        "shuffled_Metal_contraction_order": {
+          "elements": 34816,
+          "different": 0
+        },
+        "shuffled_CPU_contraction_order": {
+          "elements": 34816,
+          "different": 0
+        },
+        "shuffled_rebatched_Metal_home": {
+          "elements": 34816,
+          "different": 0
+        }
+      }
+    },
+    {
+      "model": "olmoe",
+      "layer": 9,
+      "trace": "40f24f0b9b54445e30927a5c85cb47a7b4c2a60e9007ae0d8ca9479b12abecfd",
+      "weight_file": "c30dcaab6a67d2ca4d3d5d92e130c157701beb4f0c9c46a7803acbd94afc9fe0",
+      "real_rows": 17,
+      "width": 2048,
+      "nonfinite_real_outputs": 0,
+      "installed_quantized_parameters": {
+        "C": "74dc7d131ee3359779d4c131da43db2de4b591cbeac3b9e50c6d892dcb42f587",
+        "U": "10e208c5a090bf172d8e2f4b9f90642d89a0682b1838175783c4430be9969ef6",
+        "V": "f18caff0be50636fae6222d67c4f962b9abf58281980b7d4f8cf28f08e65cd67",
+        "b": "bd14779ff1ad6fe3a6192114bf2ebdb0af0d087f08eac84be37c7d7d090c06a0"
+      },
+      "tests": {
+        "independent_home": {
+          "elements": 34816,
+          "different": 0
+        },
+        "reverse_CPU_dot_slot_order": {
+          "elements": 34816,
+          "different": 0
+        },
+        "normal_Metal_sender": {
+          "elements": 34816,
+          "different": 0
+        },
+        "reverse_Metal_home": {
+          "elements": 34816,
+          "different": 0
+        },
+        "shuffled_Metal_contraction_order": {
+          "elements": 34816,
+          "different": 0
+        },
+        "shuffled_CPU_contraction_order": {
+          "elements": 34816,
+          "different": 0
+        },
+        "shuffled_rebatched_Metal_home": {
+          "elements": 34816,
+          "different": 0
+        }
+      }
+    },
+    {
+      "model": "olmoe",
+      "layer": 10,
+      "trace": "8306b81e67013138831c2c05b68f3647b996e8a9f0bb24d0404c085a75c0b760",
+      "weight_file": "ff0e12fb6fb34184876355045d224122bc627c07e18343c6c0f7ac268f4db2f4",
+      "real_rows": 17,
+      "width": 2048,
+      "nonfinite_real_outputs": 0,
+      "installed_quantized_parameters": {
+        "C": "43e480c014550b5aaaa2b1b1c2aae5793ae09cc37521171ac139fcd850ece23d",
+        "U": "de3e57eb3c4d09ce330663a598193197b89d9f946c7489c9d03d8b8a23831f4c",
+        "V": "ab3b75b8780b3cd2790c9a83cef4fe1e1d087276f4aa3277feed1e0ddf85fceb",
+        "b": "2fe0e925f3269b97e77d430bceaeeb91e4a1554cb02ae02ad101cc58c37b367a"
+      },
+      "tests": {
+        "independent_home": {
+          "elements": 34816,
+          "different": 0
+        },
+        "reverse_CPU_dot_slot_order": {
+          "elements": 34816,
+          "different": 0
+        },
+        "normal_Metal_sender": {
+          "elements": 34816,
+          "different": 0
+        },
+        "reverse_Metal_home": {
+          "elements": 34816,
+          "different": 0
+        },
+        "shuffled_Metal_contraction_order": {
+          "elements": 34816,
+          "different": 0
+        },
+        "shuffled_CPU_contraction_order": {
+          "elements": 34816,
+          "different": 0
+        },
+        "shuffled_rebatched_Metal_home": {
+          "elements": 34816,
+          "different": 0
+        }
+      }
+    },
+    {
+      "model": "olmoe",
+      "layer": 11,
+      "trace": "df28eadca9451ae9ad04690db9733a0023cfe7c582966af28ed61c59d98f00f2",
+      "weight_file": "cbeadd46263f26286882e0136b93cd5afb22a13adfcfe803aa85e15c9eecf13a",
+      "real_rows": 17,
+      "width": 2048,
+      "nonfinite_real_outputs": 0,
+      "installed_quantized_parameters": {
+        "C": "101440e84246dfdd4251beac02127a7f06b505c39db496d35dfb5dde830bad71",
+        "U": "870ea53c954af20fc125bce8873a07a5e29df3660bab5acda014ab100505fcb7",
+        "V": "11f13d3b5da1e452b20ebcd7333c1b8c1b27e980808b52c35004bee0efa0c0b5",
+        "b": "fe3d4714244a9643bfc2c3dfc5b5200b15152f001767c4e57e8bacc55dd78c1f"
+      },
+      "tests": {
+        "independent_home": {
+          "elements": 34816,
+          "different": 0
+        },
+        "reverse_CPU_dot_slot_order": {
+          "elements": 34816,
+          "different": 0
+        },
+        "normal_Metal_sender": {
+          "elements": 34816,
+          "different": 0
+        },
+        "reverse_Metal_home": {
+          "elements": 34816,
+          "different": 0
+        },
+        "shuffled_Metal_contraction_order": {
+          "elements": 34816,
+          "different": 0
+        },
+        "shuffled_CPU_contraction_order": {
+          "elements": 34816,
+          "different": 0
+        },
+        "shuffled_rebatched_Metal_home": {
+          "elements": 34816,
+          "different": 0
+        }
+      }
+    },
+    {
+      "model": "olmoe",
+      "layer": 12,
+      "trace": "d7b9b169e7ab104cb5a4b3120ca2dd472f6f3546b0817acb149a6477cad4bb16",
+      "weight_file": "e958623f4841cae16cc37a4a4584c62185fcac6460ab29b25113316ec313d998",
+      "real_rows": 17,
+      "width": 2048,
+      "nonfinite_real_outputs": 0,
+      "installed_quantized_parameters": {
+        "C": "b0c94446ca39a4581c6a91088da4672166c5ab032cb8d9989057c508b2fa1539",
+        "U": "86abfeab733f5e1b139c77df5015c3f7a9727459a1db550ae775e214980f9b90",
+        "V": "478a2c876da335cd311ce41a9fa0f0ce35bd86789102743aac4fc71def20d996",
+        "b": "e49b22c612ddf9ac9555b3a2b8680ac22f385d412be1a285fee95b1761842551"
+      },
+      "tests": {
+        "independent_home": {
+          "elements": 34816,
+          "different": 0
+        },
+        "reverse_CPU_dot_slot_order": {
+          "elements": 34816,
+          "different": 0
+        },
+        "normal_Metal_sender": {
+          "elements": 34816,
+          "different": 0
+        },
+        "reverse_Metal_home": {
+          "elements": 34816,
+          "different": 0
+        },
+        "shuffled_Metal_contraction_order": {
+          "elements": 34816,
+          "different": 0
+        },
+        "shuffled_CPU_contraction_order": {
+          "elements": 34816,
+          "different": 0
+        },
+        "shuffled_rebatched_Metal_home": {
+          "elements": 34816,
+          "different": 0
+        }
+      }
+    },
+    {
+      "model": "olmoe",
+      "layer": 13,
+      "trace": "6ff2e6582a2ab6d65da13a9b4b32b243e3cf0a42291b5bdc93844617e6987c66",
+      "weight_file": "a80f1d634a763877b000a4f98c5d31f807f397e73864bd78ddd2f9701a19f920",
+      "real_rows": 17,
+      "width": 2048,
+      "nonfinite_real_outputs": 0,
+      "installed_quantized_parameters": {
+        "C": "2344d624f2caff1680dd8692d1eca7be9f4b4412fc8c8e830693df8ad166853a",
+        "U": "af66f8cc74c559715a7ff323289059d38a2eb5e25f9af123fd4de808a2ea66e2",
+        "V": "96925986455f4240dc797f6dbc3855cbc7a4dd7e37aee43f650343a020667082",
+        "b": "9c69a4d92445849da7ab057c42da827b94d5e19b12f30923d568f8531b8e61e3"
+      },
+      "tests": {
+        "independent_home": {
+          "elements": 34816,
+          "different": 0
+        },
+        "reverse_CPU_dot_slot_order": {
+          "elements": 34816,
+          "different": 0
+        },
+        "normal_Metal_sender": {
+          "elements": 34816,
+          "different": 0
+        },
+        "reverse_Metal_home": {
+          "elements": 34816,
+          "different": 0
+        },
+        "shuffled_Metal_contraction_order": {
+          "elements": 34816,
+          "different": 0
+        },
+        "shuffled_CPU_contraction_order": {
+          "elements": 34816,
+          "different": 0
+        },
+        "shuffled_rebatched_Metal_home": {
+          "elements": 34816,
+          "different": 0
+        }
+      }
+    },
+    {
+      "model": "olmoe",
+      "layer": 14,
+      "trace": "66cd1f232ab9a699f530df45c4c0a2128e72d1c57e7ed555f8344b095b58b9d5",
+      "weight_file": "db36f7de58bf313aef0030a4424f8f92dcbdf601114329cb6d05a9cf3f392db9",
+      "real_rows": 17,
+      "width": 2048,
+      "nonfinite_real_outputs": 0,
+      "installed_quantized_parameters": {
+        "C": "109e00c3d79157e4b2a2d3ef9f73a1164f56c16c23241b834610645258c00fa6",
+        "U": "4130c445c930212b34c2c3b8260e7e12a9bccdf636c9ffc4a15b87b536919f49",
+        "V": "f2f69a808bac171dabc0397e5e34cbd53402608c94f4109da1652556c5716ae9",
+        "b": "8777bf227de5d7f1d77f2a6080d2b21e71f9106fc4768899e09341de05165fac"
+      },
+      "tests": {
+        "independent_home": {
+          "elements": 34816,
+          "different": 0
+        },
+        "reverse_CPU_dot_slot_order": {
+          "elements": 34816,
+          "different": 0
+        },
+        "normal_Metal_sender": {
+          "elements": 34816,
+          "different": 0
+        },
+        "reverse_Metal_home": {
+          "elements": 34816,
+          "different": 0
+        },
+        "shuffled_Metal_contraction_order": {
+          "elements": 34816,
+          "different": 0
+        },
+        "shuffled_CPU_contraction_order": {
+          "elements": 34816,
+          "different": 0
+        },
+        "shuffled_rebatched_Metal_home": {
+          "elements": 34816,
+          "different": 0
+        }
+      }
+    },
+    {
+      "model": "olmoe",
+      "layer": 15,
+      "trace": "ed0adde4c96b49a0691e142a9f5b2e278303b5e4fb4d7d0c8af43f822a50ca87",
+      "weight_file": "dc62a79402c33abf95f3be50caf72d0530f6f3d607207eb3082c7d262023dafa",
+      "real_rows": 17,
+      "width": 2048,
+      "nonfinite_real_outputs": 0,
+      "installed_quantized_parameters": {
+        "C": "7df19ffeab887697f20b0cace6fba6d0d1497f21d4b72b61026ea5a09b297ab4",
+        "U": "d45bd9ac09bc4add39aff83f831cd469ebdf0547b46b4d4b72669f5248df7a60",
+        "V": "4a75b6453b356f24bdb98cc38d48da53d49159060419f7feeaf17c3f2f173954",
+        "b": "7cbdb6d58710feecb7311b6a260a6d8892bc139cfec220c48ae5a4f259eba7cc"
+      },
+      "tests": {
+        "independent_home": {
+          "elements": 34816,
+          "different": 0
+        },
+        "reverse_CPU_dot_slot_order": {
+          "elements": 34816,
+          "different": 0
+        },
+        "normal_Metal_sender": {
+          "elements": 34816,
+          "different": 0
+        },
+        "reverse_Metal_home": {
+          "elements": 34816,
+          "different": 0
+        },
+        "shuffled_Metal_contraction_order": {
+          "elements": 34816,
+          "different": 0
+        },
+        "shuffled_CPU_contraction_order": {
+          "elements": 34816,
+          "different": 0
+        },
+        "shuffled_rebatched_Metal_home": {
+          "elements": 34816,
+          "different": 0
+        }
+      }
+    },
+    {
+      "model": "granite",
+      "layer": 0,
+      "trace": "beab577669510cc2feccbece20946855092695db6f83a36209f64c2496a01cce",
+      "weight_file": "2c36e23e6f3bb215460ba1ce34938c22eb67d64bde15d295056a4f4eb22ab89c",
+      "real_rows": 17,
+      "width": 1024,
+      "nonfinite_real_outputs": 0,
+      "installed_quantized_parameters": {
+        "C": "91f179e797c9eed9030ad55441066b3f83e72e9f3fd4def6817f0ee814578a7f",
+        "U": "7bb6cfb3b290ed5f46d543e687dfc05eee337669f017c42fef7d239a914d9e40",
+        "V": "0247d5f79788776df31fed07e1ac215bfba4a17bde620c15fc252cc4aaae7075",
+        "b": "38a491568df654f3e22270692582474612317de6b33c7564185dc6626ccde00a"
+      },
+      "tests": {
+        "independent_home": {
+          "elements": 17408,
+          "different": 0
+        },
+        "reverse_CPU_dot_slot_order": {
+          "elements": 17408,
+          "different": 0
+        },
+        "normal_Metal_sender": {
+          "elements": 17408,
+          "different": 0
+        },
+        "reverse_Metal_home": {
+          "elements": 17408,
+          "different": 0
+        },
+        "shuffled_Metal_contraction_order": {
+          "elements": 17408,
+          "different": 0
+        },
+        "shuffled_CPU_contraction_order": {
+          "elements": 17408,
+          "different": 0
+        },
+        "shuffled_rebatched_Metal_home": {
+          "elements": 17408,
+          "different": 0
+        }
+      },
+      "edges": {
+        "independent_home": {
+          "elements": 9216,
+          "different": 0
+        },
+        "reverse_CPU_dot_slot_order": {
+          "elements": 9216,
+          "different": 0
+        },
+        "normal_Metal_sender": {
+          "elements": 9216,
+          "different": 0
+        },
+        "reverse_Metal_home": {
+          "elements": 9216,
+          "different": 0
+        },
+        "shuffled_Metal_contraction_order": {
+          "elements": 9216,
+          "different": 0
+        },
+        "shuffled_CPU_contraction_order": {
+          "elements": 9216,
+          "different": 0
+        },
+        "shuffled_rebatched_Metal_home": {
+          "elements": 9216,
+          "different": 0
+        }
+      },
+      "injected_bit_error": {
+        "elements": 9216,
+        "different": 1,
+        "first": [
+          0,
+          0
+        ],
+        "wanted": 2077444096,
+        "found": 2077444097
+      }
+    },
+    {
+      "model": "granite",
+      "layer": 1,
+      "trace": "88f2fd446bee03f37a0be5e25fa1dd679feaa2bd7db73d67d2bacd8b9dd21b9c",
+      "weight_file": "a1d1be38a75242fe419dbfe937a58f74e2333ba7ca0dfc54eefd31affc2e879b",
+      "real_rows": 17,
+      "width": 1024,
+      "nonfinite_real_outputs": 0,
+      "installed_quantized_parameters": {
+        "C": "52efbbb492e0a2c37655d72571f013e53ccee37392bdc8009d6bbb9e78dfc2b3",
+        "U": "8fcc95ba02d960283bebd6df70c2716e62baff271c7fbdac63899e7b850ad3fc",
+        "V": "e699e4a6f39c8bd3cf1ebd8fabd97f852380a77c09abacdccfdecdedf9f57fad",
+        "b": "e2237187cff8f396a09aa6bb1c2aaf3825531f9560136eacca1c2c2e53bdade7"
+      },
+      "tests": {
+        "independent_home": {
+          "elements": 17408,
+          "different": 0
+        },
+        "reverse_CPU_dot_slot_order": {
+          "elements": 17408,
+          "different": 0
+        },
+        "normal_Metal_sender": {
+          "elements": 17408,
+          "different": 0
+        },
+        "reverse_Metal_home": {
+          "elements": 17408,
+          "different": 0
+        },
+        "shuffled_Metal_contraction_order": {
+          "elements": 17408,
+          "different": 0
+        },
+        "shuffled_CPU_contraction_order": {
+          "elements": 17408,
+          "different": 0
+        },
+        "shuffled_rebatched_Metal_home": {
+          "elements": 17408,
+          "different": 0
+        }
+      }
+    },
+    {
+      "model": "granite",
+      "layer": 2,
+      "trace": "4d3c582991a4587214257839002bf7dee64f4d66e830120ad4a037fd287a3a50",
+      "weight_file": "af08b97d2f1e67d29c82b3668a58bb3b96726c195745256d8e64a0475887333f",
+      "real_rows": 17,
+      "width": 1024,
+      "nonfinite_real_outputs": 0,
+      "installed_quantized_parameters": {
+        "C": "4909db646e2d623677ae576ea478912b5689f29951b4e0332f5f14401de7d141",
+        "U": "54417247613e08d43698354099607a11e6eb490b924a2793314f62bb6d231c88",
+        "V": "93ee29e62f17c5a1e5c75ca9ed9242f370927f38a76f9a8a594a77981ddabd22",
+        "b": "80c691dd50d7ed89019116776416d8ffeefa4ae3295769e7b7990b4f2612ffdc"
+      },
+      "tests": {
+        "independent_home": {
+          "elements": 17408,
+          "different": 0
+        },
+        "reverse_CPU_dot_slot_order": {
+          "elements": 17408,
+          "different": 0
+        },
+        "normal_Metal_sender": {
+          "elements": 17408,
+          "different": 0
+        },
+        "reverse_Metal_home": {
+          "elements": 17408,
+          "different": 0
+        },
+        "shuffled_Metal_contraction_order": {
+          "elements": 17408,
+          "different": 0
+        },
+        "shuffled_CPU_contraction_order": {
+          "elements": 17408,
+          "different": 0
+        },
+        "shuffled_rebatched_Metal_home": {
+          "elements": 17408,
+          "different": 0
+        }
+      }
+    },
+    {
+      "model": "granite",
+      "layer": 3,
+      "trace": "07e044ecfacc5177039f232a8874d1d44011dd3fdeba3c04fd997f56d91800d4",
+      "weight_file": "f5812f24850eaff017de58c5a1cb5826d1ff3df79382ae25933ce6ac906be72c",
+      "real_rows": 17,
+      "width": 1024,
+      "nonfinite_real_outputs": 0,
+      "installed_quantized_parameters": {
+        "C": "fda19dc880f961079246b52eadcfacc0672a9dc86c01be6127f93b77dc5710bc",
+        "U": "7d92ba823608dd107086e51fe0fc689492d105b4cacc3fd69695cb06a9e0bd8f",
+        "V": "e5765a3bd99f88e66f01dbc167b35df2d25b161b03f188e13fb5c5860108f8aa",
+        "b": "6ae932a52e62a1830ba884c4e7032a0f1e4a629f8c3ef7983c039b3eba0cfc6d"
+      },
+      "tests": {
+        "independent_home": {
+          "elements": 17408,
+          "different": 0
+        },
+        "reverse_CPU_dot_slot_order": {
+          "elements": 17408,
+          "different": 0
+        },
+        "normal_Metal_sender": {
+          "elements": 17408,
+          "different": 0
+        },
+        "reverse_Metal_home": {
+          "elements": 17408,
+          "different": 0
+        },
+        "shuffled_Metal_contraction_order": {
+          "elements": 17408,
+          "different": 0
+        },
+        "shuffled_CPU_contraction_order": {
+          "elements": 17408,
+          "different": 0
+        },
+        "shuffled_rebatched_Metal_home": {
+          "elements": 17408,
+          "different": 0
+        }
+      }
+    },
+    {
+      "model": "granite",
+      "layer": 4,
+      "trace": "cc70ff244509d6f4ba8e3fc112364cf549e7f4055db008b030a79f52cc57efb2",
+      "weight_file": "c49b7fc6b6a68b1260685b220d5c00bc75ea4593aa2dc1677ef481e42bef8158",
+      "real_rows": 17,
+      "width": 1024,
+      "nonfinite_real_outputs": 0,
+      "installed_quantized_parameters": {
+        "C": "ba33d21bdc94cd48c1564c57c77862e9cd5b4e421dd6d31a4fe85765a35b1fe8",
+        "U": "0f285f65fdf8713d20a873061053791575afe9c21d9b9b7447cb40fa4f42dda3",
+        "V": "00d497f9c65dcc1c7919791fa05059a35c75b7fef6d98ed3421b4b1933f8e168",
+        "b": "95926b36b4d75531d55e5cdc1382baa0bd496837c776dd6fd400754c3046c7fe"
+      },
+      "tests": {
+        "independent_home": {
+          "elements": 17408,
+          "different": 0
+        },
+        "reverse_CPU_dot_slot_order": {
+          "elements": 17408,
+          "different": 0
+        },
+        "normal_Metal_sender": {
+          "elements": 17408,
+          "different": 0
+        },
+        "reverse_Metal_home": {
+          "elements": 17408,
+          "different": 0
+        },
+        "shuffled_Metal_contraction_order": {
+          "elements": 17408,
+          "different": 0
+        },
+        "shuffled_CPU_contraction_order": {
+          "elements": 17408,
+          "different": 0
+        },
+        "shuffled_rebatched_Metal_home": {
+          "elements": 17408,
+          "different": 0
+        }
+      }
+    },
+    {
+      "model": "granite",
+      "layer": 5,
+      "trace": "46e1debc296e8f2295e9a496a977a3f5193018ac5833b3518fa0c5219d4656cf",
+      "weight_file": "0f5b788c0dacedc12224715e4a0906581fc88e1b61e3ae731a8e4b9c60778627",
+      "real_rows": 17,
+      "width": 1024,
+      "nonfinite_real_outputs": 0,
+      "installed_quantized_parameters": {
+        "C": "630e83604e6b4ccb356bd7a892e7dc920f77eebf515f22a65114a3e4b49939de",
+        "U": "2118fe8ec4521a4d43fcefcff6d94be1194529c746d76dae12a20549933a2a4a",
+        "V": "3f41f348aa5403f36f50f13c8f63a98f882860d5bd6512f029180ccbc6471775",
+        "b": "49e08b4d09c3e90faa5a3f35e156a250269912cfd09fe720920c1219f705cbdf"
+      },
+      "tests": {
+        "independent_home": {
+          "elements": 17408,
+          "different": 0
+        },
+        "reverse_CPU_dot_slot_order": {
+          "elements": 17408,
+          "different": 0
+        },
+        "normal_Metal_sender": {
+          "elements": 17408,
+          "different": 0
+        },
+        "reverse_Metal_home": {
+          "elements": 17408,
+          "different": 0
+        },
+        "shuffled_Metal_contraction_order": {
+          "elements": 17408,
+          "different": 0
+        },
+        "shuffled_CPU_contraction_order": {
+          "elements": 17408,
+          "different": 0
+        },
+        "shuffled_rebatched_Metal_home": {
+          "elements": 17408,
+          "different": 0
+        }
+      }
+    },
+    {
+      "model": "granite",
+      "layer": 6,
+      "trace": "40a40739c18ad7000e5418e6c59920fcc4831ab0cb126b8ec8a24355e4bf9deb",
+      "weight_file": "422567e32b2328f20edbbed4b006c7155f9f04072b47761879890fd866d2cb2f",
+      "real_rows": 17,
+      "width": 1024,
+      "nonfinite_real_outputs": 0,
+      "installed_quantized_parameters": {
+        "C": "4789aa85180f60cbbec71232a6b3db81c1ec245c706bb2705dc345c6c98a3d59",
+        "U": "05ccf15294225ffead2ff6a141da660edcab5e647dca11bde72e6f421571d2ad",
+        "V": "2cb6a616c21179da19eab9f9a9443064408f8d86ccc012c21a4339130ad42c34",
+        "b": "1cf8f411eefb6a36669cb6414c1409d2c76ce556492b73f20c9d0795be9b9e64"
+      },
+      "tests": {
+        "independent_home": {
+          "elements": 17408,
+          "different": 0
+        },
+        "reverse_CPU_dot_slot_order": {
+          "elements": 17408,
+          "different": 0
+        },
+        "normal_Metal_sender": {
+          "elements": 17408,
+          "different": 0
+        },
+        "reverse_Metal_home": {
+          "elements": 17408,
+          "different": 0
+        },
+        "shuffled_Metal_contraction_order": {
+          "elements": 17408,
+          "different": 0
+        },
+        "shuffled_CPU_contraction_order": {
+          "elements": 17408,
+          "different": 0
+        },
+        "shuffled_rebatched_Metal_home": {
+          "elements": 17408,
+          "different": 0
+        }
+      }
+    },
+    {
+      "model": "granite",
+      "layer": 7,
+      "trace": "6e1b80280561a480aa6f0772cf9b84e2ca2611b19dfd316912b560552d6d38ff",
+      "weight_file": "23f7aa587b7d5b27e90e44ebc456833a2f510068a0c36b16cb51e1c042e4896a",
+      "real_rows": 17,
+      "width": 1024,
+      "nonfinite_real_outputs": 0,
+      "installed_quantized_parameters": {
+        "C": "c6b92ea23c301982be78fc046a2a347abd20b7695df61b818b3c57d872547814",
+        "U": "f26f0b3a529eba06e4685a3f232d9368830958d4891a96895c2aa1ae850f48a7",
+        "V": "b7a0053c7a042eefafcb77960cd18b52dd5a7507e154b075f20d0d6e22dbd122",
+        "b": "b139d2b5e4a145150418a88ab173cb46144caa2eeef3c3ae48e21b359b35075f"
+      },
+      "tests": {
+        "independent_home": {
+          "elements": 17408,
+          "different": 0
+        },
+        "reverse_CPU_dot_slot_order": {
+          "elements": 17408,
+          "different": 0
+        },
+        "normal_Metal_sender": {
+          "elements": 17408,
+          "different": 0
+        },
+        "reverse_Metal_home": {
+          "elements": 17408,
+          "different": 0
+        },
+        "shuffled_Metal_contraction_order": {
+          "elements": 17408,
+          "different": 0
+        },
+        "shuffled_CPU_contraction_order": {
+          "elements": 17408,
+          "different": 0
+        },
+        "shuffled_rebatched_Metal_home": {
+          "elements": 17408,
+          "different": 0
+        }
+      }
+    },
+    {
+      "model": "granite",
+      "layer": 8,
+      "trace": "47981f79eee5dfb8e2f51ea5090b454519211f7d28db5138cb25a7c4d0c0e36d",
+      "weight_file": "bd1a50b6e05e836365ea4b4978c100015b7887aa2befc71a74fcc45606bc4492",
+      "real_rows": 17,
+      "width": 1024,
+      "nonfinite_real_outputs": 0,
+      "installed_quantized_parameters": {
+        "C": "497518428d542653cd5bb6fa8abdebd86648051e5512264329cb8d010b5b69c5",
+        "U": "04273b1578efe5ae0af4f0c2e26bacc6202421bb1350cb1e825c4f5ae09ca05a",
+        "V": "c2eabb014f462604e2f28ff8b01e2c9d1959ddc9ff4b804435ce1b57ab30bde8",
+        "b": "65be1db93cca3537ed12404e4ac5c0d3bf396b5a6439cb475be5f193fab0fde7"
+      },
+      "tests": {
+        "independent_home": {
+          "elements": 17408,
+          "different": 0
+        },
+        "reverse_CPU_dot_slot_order": {
+          "elements": 17408,
+          "different": 0
+        },
+        "normal_Metal_sender": {
+          "elements": 17408,
+          "different": 0
+        },
+        "reverse_Metal_home": {
+          "elements": 17408,
+          "different": 0
+        },
+        "shuffled_Metal_contraction_order": {
+          "elements": 17408,
+          "different": 0
+        },
+        "shuffled_CPU_contraction_order": {
+          "elements": 17408,
+          "different": 0
+        },
+        "shuffled_rebatched_Metal_home": {
+          "elements": 17408,
+          "different": 0
+        }
+      }
+    },
+    {
+      "model": "granite",
+      "layer": 9,
+      "trace": "9d214823ec56200a00c9a82a005ee36f12ca54b4d27a039206349c3a57afe6ee",
+      "weight_file": "eef078b1fafee539c7734c22ce82ffb948af26ed119fa1427c3fcf8a5e2040f1",
+      "real_rows": 17,
+      "width": 1024,
+      "nonfinite_real_outputs": 0,
+      "installed_quantized_parameters": {
+        "C": "d4ec9a7828744ffc65e35e1fe95f73a2a8b291a99e8704e5cc4b3c43dc2d51f3",
+        "U": "85df610bb36066de96c310528a6afa8ae7dcb3a43efe767f7f0eb8744e1cfea7",
+        "V": "450c0589fcfddf98865ec09f8c6e23aba421972ea3ff46f8c42a2e49e547d26a",
+        "b": "5c52aa73d1e809e619fe23ab123c2662c1bf8694192bbb6bb99f7e8d753533e4"
+      },
+      "tests": {
+        "independent_home": {
+          "elements": 17408,
+          "different": 0
+        },
+        "reverse_CPU_dot_slot_order": {
+          "elements": 17408,
+          "different": 0
+        },
+        "normal_Metal_sender": {
+          "elements": 17408,
+          "different": 0
+        },
+        "reverse_Metal_home": {
+          "elements": 17408,
+          "different": 0
+        },
+        "shuffled_Metal_contraction_order": {
+          "elements": 17408,
+          "different": 0
+        },
+        "shuffled_CPU_contraction_order": {
+          "elements": 17408,
+          "different": 0
+        },
+        "shuffled_rebatched_Metal_home": {
+          "elements": 17408,
+          "different": 0
+        }
+      }
+    },
+    {
+      "model": "granite",
+      "layer": 10,
+      "trace": "c5d38f019625b5d841d3e9f10e24e32c0b5c33f654a3ec958be00ea425181fff",
+      "weight_file": "83b0f1741aed310ee2abaa2eb10dbd3754cff0937ceaa22a2d6eba17a280f231",
+      "real_rows": 17,
+      "width": 1024,
+      "nonfinite_real_outputs": 0,
+      "installed_quantized_parameters": {
+        "C": "59d9d72f303437aa3b856675d4ddc735a252cc81eff5f3a1219e0157ba74e484",
+        "U": "a6c4f53f09c93d78e0ca1cc748b14e3f7752ab62b32e7d5a0d40fefece3707ac",
+        "V": "8764c1f52c2c0f7d58d21485c5311541e19552720a0a5cb9ace07e7c0d9a40e2",
+        "b": "e0b1e600d5588fc83d1309f61f4df90485f214c037fb184ad1003fd9ab1dbef0"
+      },
+      "tests": {
+        "independent_home": {
+          "elements": 17408,
+          "different": 0
+        },
+        "reverse_CPU_dot_slot_order": {
+          "elements": 17408,
+          "different": 0
+        },
+        "normal_Metal_sender": {
+          "elements": 17408,
+          "different": 0
+        },
+        "reverse_Metal_home": {
+          "elements": 17408,
+          "different": 0
+        },
+        "shuffled_Metal_contraction_order": {
+          "elements": 17408,
+          "different": 0
+        },
+        "shuffled_CPU_contraction_order": {
+          "elements": 17408,
+          "different": 0
+        },
+        "shuffled_rebatched_Metal_home": {
+          "elements": 17408,
+          "different": 0
+        }
+      }
+    },
+    {
+      "model": "granite",
+      "layer": 11,
+      "trace": "598f02c95046fd3bdd2fbaf4e32d305adeff8c41a6c0a47c985aea190fe0110c",
+      "weight_file": "808e4f38bc6786d17a1d9f9ae64bb5d31b82278d4c7b9c6e65c9c84b33650511",
+      "real_rows": 17,
+      "width": 1024,
+      "nonfinite_real_outputs": 0,
+      "installed_quantized_parameters": {
+        "C": "17e85773fcdb3eea205d8cd3e4b734bd1c73aaefecb6baad52e857003a2ebf5f",
+        "U": "733db01ba469973ee14bff89e8e184ba7aa096002a0195c48380ebb71ecebfd2",
+        "V": "93c7f8ee8cb33d85c72887bc5045f2ab8382a8b137b1fd033f1c175e16855f35",
+        "b": "c68575a9d083115ce926c2f0faed5804aa4d925153fe1713ce7bc2c588d646e0"
+      },
+      "tests": {
+        "independent_home": {
+          "elements": 17408,
+          "different": 0
+        },
+        "reverse_CPU_dot_slot_order": {
+          "elements": 17408,
+          "different": 0
+        },
+        "normal_Metal_sender": {
+          "elements": 17408,
+          "different": 0
+        },
+        "reverse_Metal_home": {
+          "elements": 17408,
+          "different": 0
+        },
+        "shuffled_Metal_contraction_order": {
+          "elements": 17408,
+          "different": 0
+        },
+        "shuffled_CPU_contraction_order": {
+          "elements": 17408,
+          "different": 0
+        },
+        "shuffled_rebatched_Metal_home": {
+          "elements": 17408,
+          "different": 0
+        }
+      }
+    },
+    {
+      "model": "granite",
+      "layer": 12,
+      "trace": "1552bd9c8cb6ac0ed29a25d74a1f06b9f4ea1215c636920afa28279d844c53e6",
+      "weight_file": "99380bef36d1253f3eb90910b921bb4ae6535ce05a0d037058fb53041dcc06dc",
+      "real_rows": 17,
+      "width": 1024,
+      "nonfinite_real_outputs": 0,
+      "installed_quantized_parameters": {
+        "C": "e353d51c3f2a61fff06d386efe5b959f6cc98e7009635a1ca67b1183d35b958d",
+        "U": "6fe592021c122a3f6ccc0705899b1378036f6782bd1109504dad9f1c829bc3f5",
+        "V": "929b97b58c13ed726820b7dec4bede9a4428e79c2ed45bdcbf686e19b46a8a14",
+        "b": "d72569d2cbd27b84695a398b780518087502385a68282ccee5c16e1e7650e66c"
+      },
+      "tests": {
+        "independent_home": {
+          "elements": 17408,
+          "different": 0
+        },
+        "reverse_CPU_dot_slot_order": {
+          "elements": 17408,
+          "different": 0
+        },
+        "normal_Metal_sender": {
+          "elements": 17408,
+          "different": 0
+        },
+        "reverse_Metal_home": {
+          "elements": 17408,
+          "different": 0
+        },
+        "shuffled_Metal_contraction_order": {
+          "elements": 17408,
+          "different": 0
+        },
+        "shuffled_CPU_contraction_order": {
+          "elements": 17408,
+          "different": 0
+        },
+        "shuffled_rebatched_Metal_home": {
+          "elements": 17408,
+          "different": 0
+        }
+      }
+    },
+    {
+      "model": "granite",
+      "layer": 13,
+      "trace": "f7e1762ed57c1da246964db4dbf7b921c09108461fe4fec3f53ac76c0fe72029",
+      "weight_file": "6e4516004d48b665db8bf02e4500c09e1149679972f06ba9504f195c6333d119",
+      "real_rows": 17,
+      "width": 1024,
+      "nonfinite_real_outputs": 0,
+      "installed_quantized_parameters": {
+        "C": "ce16d92bc0e5518e417a6c056f1c454b050cd8a445cad7e54bdf101572ee00ce",
+        "U": "352b1a8d908f5d07bad69701c84963cef23e4510bd94085155a5028156d9c345",
+        "V": "4825406f707c8e95182054a5caf2d4b31cf5373759cd1a2da9f278c0d791b186",
+        "b": "29f51e966ba3f2d5544be3b1af074b89b646789173c0a2fc5e8be30204103980"
+      },
+      "tests": {
+        "independent_home": {
+          "elements": 17408,
+          "different": 0
+        },
+        "reverse_CPU_dot_slot_order": {
+          "elements": 17408,
+          "different": 0
+        },
+        "normal_Metal_sender": {
+          "elements": 17408,
+          "different": 0
+        },
+        "reverse_Metal_home": {
+          "elements": 17408,
+          "different": 0
+        },
+        "shuffled_Metal_contraction_order": {
+          "elements": 17408,
+          "different": 0
+        },
+        "shuffled_CPU_contraction_order": {
+          "elements": 17408,
+          "different": 0
+        },
+        "shuffled_rebatched_Metal_home": {
+          "elements": 17408,
+          "different": 0
+        }
+      }
+    },
+    {
+      "model": "granite",
+      "layer": 14,
+      "trace": "61c69660cd81200db45dcc27eacb61e9b22d943ad97d5c2af8721a23de3e02a1",
+      "weight_file": "fadf06a4285a6f4e477223aea1f36b642bb01215e4f7ea1ee426b5d3c240912a",
+      "real_rows": 17,
+      "width": 1024,
+      "nonfinite_real_outputs": 0,
+      "installed_quantized_parameters": {
+        "C": "6043639ab0b0f4db8a093583928fc9424fe4b84fa983ff2acdefbe8e31071a5f",
+        "U": "f45f86bd26352773facffc1b2e5a92b0b5fc540c377729e2532c738e0d7f3c9d",
+        "V": "eee397116a48709f598ab40dd371fbae1129e281418d31247cc7135e726a79c8",
+        "b": "b9bdeda574c1125600ad582b78d8268df0a0ae85166be2b19be06bb79ef40ec3"
+      },
+      "tests": {
+        "independent_home": {
+          "elements": 17408,
+          "different": 0
+        },
+        "reverse_CPU_dot_slot_order": {
+          "elements": 17408,
+          "different": 0
+        },
+        "normal_Metal_sender": {
+          "elements": 17408,
+          "different": 0
+        },
+        "reverse_Metal_home": {
+          "elements": 17408,
+          "different": 0
+        },
+        "shuffled_Metal_contraction_order": {
+          "elements": 17408,
+          "different": 0
+        },
+        "shuffled_CPU_contraction_order": {
+          "elements": 17408,
+          "different": 0
+        },
+        "shuffled_rebatched_Metal_home": {
+          "elements": 17408,
+          "different": 0
+        }
+      }
+    },
+    {
+      "model": "granite",
+      "layer": 15,
+      "trace": "93b786251ec794c8fd07ac1114fcd5b66165e5cb30d6b720f7c704b62317d3f0",
+      "weight_file": "1472e7176168d366a15801474a6d4e204b5fc08613b69705bc517be306964e62",
+      "real_rows": 17,
+      "width": 1024,
+      "nonfinite_real_outputs": 0,
+      "installed_quantized_parameters": {
+        "C": "3fb49c6e12ea467c2cc6e5f26aaa09a4725bf23e2543aa31e9e2e34ab4ce070f",
+        "U": "9e2e6528a3d1ce66f0a089b383b273eaedf3106b989b58c99e96480cbbee7c8b",
+        "V": "4aff504fe025b707c856b5bd678337f56964d7139b7ac1dbc8e7e279b7c93a6a",
+        "b": "f0a2e91ee46de3973177cc9bbf322746f48200472190a9471cc591cad4802b76"
+      },
+      "tests": {
+        "independent_home": {
+          "elements": 17408,
+          "different": 0
+        },
+        "reverse_CPU_dot_slot_order": {
+          "elements": 17408,
+          "different": 0
+        },
+        "normal_Metal_sender": {
+          "elements": 17408,
+          "different": 0
+        },
+        "reverse_Metal_home": {
+          "elements": 17408,
+          "different": 0
+        },
+        "shuffled_Metal_contraction_order": {
+          "elements": 17408,
+          "different": 0
+        },
+        "shuffled_CPU_contraction_order": {
+          "elements": 17408,
+          "different": 0
+        },
+        "shuffled_rebatched_Metal_home": {
+          "elements": 17408,
+          "different": 0
+        }
+      }
+    },
+    {
+      "model": "granite",
+      "layer": 16,
+      "trace": "11c6682cdff5f0f2630f2d8691ad66d801b449abf39569e2b612d5bd92be28fa",
+      "weight_file": "95703955b0e7ff38241a31473513decbf9190e4d1d1089d104e0b1216425f312",
+      "real_rows": 17,
+      "width": 1024,
+      "nonfinite_real_outputs": 0,
+      "installed_quantized_parameters": {
+        "C": "5496f714ec4b179b6fed6a3785dba7cd03427106d88b3b88b7770a1c9e9dd73e",
+        "U": "e7b19450811568dd587ab8a9e4b52caedd64e612d0262861f00dd4f867e96d51",
+        "V": "0eb61d1f7d84c0f3ab008470c6408a3568746813ab2a15ebc29f5ff73dee5ec1",
+        "b": "65142b8920ec7362c5f490e538c53ae6fb5b7db79b576c5b42e10112a7af3bd0"
+      },
+      "tests": {
+        "independent_home": {
+          "elements": 17408,
+          "different": 0
+        },
+        "reverse_CPU_dot_slot_order": {
+          "elements": 17408,
+          "different": 0
+        },
+        "normal_Metal_sender": {
+          "elements": 17408,
+          "different": 0
+        },
+        "reverse_Metal_home": {
+          "elements": 17408,
+          "different": 0
+        },
+        "shuffled_Metal_contraction_order": {
+          "elements": 17408,
+          "different": 0
+        },
+        "shuffled_CPU_contraction_order": {
+          "elements": 17408,
+          "different": 0
+        },
+        "shuffled_rebatched_Metal_home": {
+          "elements": 17408,
+          "different": 0
+        }
+      }
+    },
+    {
+      "model": "granite",
+      "layer": 17,
+      "trace": "2f4c0c9e00866733fdb3a5e0a0d7423a78795909ece093aa1c10a9b4f5b7c6ca",
+      "weight_file": "9a7ab79fbcfc5fc8899ab95b046ed868dccc75acb6a38bb1b4ab7e008d20e8d2",
+      "real_rows": 17,
+      "width": 1024,
+      "nonfinite_real_outputs": 0,
+      "installed_quantized_parameters": {
+        "C": "3304f15895a53ee662900798b5dcd0c36a14d9c212f03b0d22bf489abc0a4e36",
+        "U": "16b964c0e679688f651554bb0d58060103f90f7012f8bc31636f467f7a2a4ec9",
+        "V": "2d15c417589c25617b46be98418008336b49fb5b93746bb6101d823a741f9632",
+        "b": "a9addf4f14038f099a42769f51631dd39368c09202fd137ee11630d4857bfbe5"
+      },
+      "tests": {
+        "independent_home": {
+          "elements": 17408,
+          "different": 0
+        },
+        "reverse_CPU_dot_slot_order": {
+          "elements": 17408,
+          "different": 0
+        },
+        "normal_Metal_sender": {
+          "elements": 17408,
+          "different": 0
+        },
+        "reverse_Metal_home": {
+          "elements": 17408,
+          "different": 0
+        },
+        "shuffled_Metal_contraction_order": {
+          "elements": 17408,
+          "different": 0
+        },
+        "shuffled_CPU_contraction_order": {
+          "elements": 17408,
+          "different": 0
+        },
+        "shuffled_rebatched_Metal_home": {
+          "elements": 17408,
+          "different": 0
+        }
+      }
+    },
+    {
+      "model": "granite",
+      "layer": 18,
+      "trace": "34f33c172ae2832e12c13dad01d651d1922762d1bacc37afb03fc9fe2cace990",
+      "weight_file": "8364fb84449aea5b571ee6d4f7c94cc7c982a73f70284f2bf8eaadcd7f809534",
+      "real_rows": 17,
+      "width": 1024,
+      "nonfinite_real_outputs": 0,
+      "installed_quantized_parameters": {
+        "C": "9110467f751c34158e60cfae837977e2e737f7b4892f13b35c45b13473d8bece",
+        "U": "da42f8545b94e5f6823c5ebf4788aa619865c7a6bd13bf0941e987cadc52685e",
+        "V": "408334ca42f9162774a2983794b2fdef03da10e40a2565fac359cd2ce6cef1a0",
+        "b": "1e16c739f9a791660b30daca2adffcd7911ffe5223181a9814b14159bc86e28a"
+      },
+      "tests": {
+        "independent_home": {
+          "elements": 17408,
+          "different": 0
+        },
+        "reverse_CPU_dot_slot_order": {
+          "elements": 17408,
+          "different": 0
+        },
+        "normal_Metal_sender": {
+          "elements": 17408,
+          "different": 0
+        },
+        "reverse_Metal_home": {
+          "elements": 17408,
+          "different": 0
+        },
+        "shuffled_Metal_contraction_order": {
+          "elements": 17408,
+          "different": 0
+        },
+        "shuffled_CPU_contraction_order": {
+          "elements": 17408,
+          "different": 0
+        },
+        "shuffled_rebatched_Metal_home": {
+          "elements": 17408,
+          "different": 0
+        }
+      }
+    },
+    {
+      "model": "granite",
+      "layer": 19,
+      "trace": "b2bd7c4811471b6c0fb4bc1ce8a1994a26371373975ee25b2a09b1e8e68ad526",
+      "weight_file": "5044513efec51d3fce11868c948634194c7c55a7a437b7bd73d997380dbc6cff",
+      "real_rows": 17,
+      "width": 1024,
+      "nonfinite_real_outputs": 0,
+      "installed_quantized_parameters": {
+        "C": "111e83abec86ff4e756bc6106d7f7230676ab9bce187aa53e8de9b6d59454028",
+        "U": "10c0f6d100d4cb768505597237885bed92dd60292501383f3c199785bb093bf7",
+        "V": "dc009f8a1e0f15914a0b98b2c0a4dcb36d49b124b540d9c405630e755126bccd",
+        "b": "ffa1df520208872ff2d8be3760fd732178fdc780e944ccf9ce5b1d270534f0d7"
+      },
+      "tests": {
+        "independent_home": {
+          "elements": 17408,
+          "different": 0
+        },
+        "reverse_CPU_dot_slot_order": {
+          "elements": 17408,
+          "different": 0
+        },
+        "normal_Metal_sender": {
+          "elements": 17408,
+          "different": 0
+        },
+        "reverse_Metal_home": {
+          "elements": 17408,
+          "different": 0
+        },
+        "shuffled_Metal_contraction_order": {
+          "elements": 17408,
+          "different": 0
+        },
+        "shuffled_CPU_contraction_order": {
+          "elements": 17408,
+          "different": 0
+        },
+        "shuffled_rebatched_Metal_home": {
+          "elements": 17408,
+          "different": 0
+        }
+      }
+    },
+    {
+      "model": "granite",
+      "layer": 20,
+      "trace": "fbb812897853a372e310a03191e8bf2f49ed144ea76e8fa31c0d575c1b168754",
+      "weight_file": "6bbf5ffc0852b56fafb95a4ab9ea964e5b17cc2c42f93e903d5cb7a8ce53618d",
+      "real_rows": 17,
+      "width": 1024,
+      "nonfinite_real_outputs": 0,
+      "installed_quantized_parameters": {
+        "C": "1db402ff0f5ed5e2aa70f990994be6d4f23caf084a95b9135257f8442a6415eb",
+        "U": "50236e01c93a0e29e734dee940a731b9073e1d7be71d367ac733f0696a717e52",
+        "V": "6023d1a9b3df61fc3e6d4e53eba018d63f2da80ef6a00a4589711bfe99009e25",
+        "b": "882cd7a4e15b9637f2497390300794541aa28b69181cb6e978ef2ab3e58b701e"
+      },
+      "tests": {
+        "independent_home": {
+          "elements": 17408,
+          "different": 0
+        },
+        "reverse_CPU_dot_slot_order": {
+          "elements": 17408,
+          "different": 0
+        },
+        "normal_Metal_sender": {
+          "elements": 17408,
+          "different": 0
+        },
+        "reverse_Metal_home": {
+          "elements": 17408,
+          "different": 0
+        },
+        "shuffled_Metal_contraction_order": {
+          "elements": 17408,
+          "different": 0
+        },
+        "shuffled_CPU_contraction_order": {
+          "elements": 17408,
+          "different": 0
+        },
+        "shuffled_rebatched_Metal_home": {
+          "elements": 17408,
+          "different": 0
+        }
+      }
+    },
+    {
+      "model": "granite",
+      "layer": 21,
+      "trace": "a24ca3bb82e64823764078e422ed4d619dc23b2d5c481ffaeec5710bf589c109",
+      "weight_file": "252a02ae99a579b42506a1a49499376e915ca1c496131b5f1020d4cc520e3cbc",
+      "real_rows": 17,
+      "width": 1024,
+      "nonfinite_real_outputs": 0,
+      "installed_quantized_parameters": {
+        "C": "b639ed152a048ef0320529e66b06cb20238ba22b5e488e7ae4c1f952e54cba7a",
+        "U": "2ea43520cebf53aa257e6dedb8f87449e6e70b7609eb4f00cdd0f838d1c6aa20",
+        "V": "570cbd56d181dad7e4d0e4cfd757f21e7bafb590379e05b772c5bbb07c8f0915",
+        "b": "99c7ba3fd0bbfde0f8d5b0db77d34a02d3315a3df2cd61c67db7aded60ddaefe"
+      },
+      "tests": {
+        "independent_home": {
+          "elements": 17408,
+          "different": 0
+        },
+        "reverse_CPU_dot_slot_order": {
+          "elements": 17408,
+          "different": 0
+        },
+        "normal_Metal_sender": {
+          "elements": 17408,
+          "different": 0
+        },
+        "reverse_Metal_home": {
+          "elements": 17408,
+          "different": 0
+        },
+        "shuffled_Metal_contraction_order": {
+          "elements": 17408,
+          "different": 0
+        },
+        "shuffled_CPU_contraction_order": {
+          "elements": 17408,
+          "different": 0
+        },
+        "shuffled_rebatched_Metal_home": {
+          "elements": 17408,
+          "different": 0
+        }
+      }
+    },
+    {
+      "model": "granite",
+      "layer": 22,
+      "trace": "648c58f2d7e06270ce00932cacdc0a6bc6f5580d0e1637b45eb3138725765937",
+      "weight_file": "0a079cc6830244750c8438a9fbd367f4f6056152072fb9b99b754f34f763f47a",
+      "real_rows": 17,
+      "width": 1024,
+      "nonfinite_real_outputs": 0,
+      "installed_quantized_parameters": {
+        "C": "fdb3cb3130f584285717bffbd1ba993332ffa29625ab00f8bd595da98910b89a",
+        "U": "e757edaa60e3546cf46635672009c9c6d3d97c1b3b174ae7e0afa955293fd10a",
+        "V": "899ae591bf187e9c0f34339bb4a669340e19534d6bf8cc543b250dfc6bba8390",
+        "b": "2933ae5441fa359424fec808603fe07e9c093467e2d72ae75d6246ab197d227b"
+      },
+      "tests": {
+        "independent_home": {
+          "elements": 17408,
+          "different": 0
+        },
+        "reverse_CPU_dot_slot_order": {
+          "elements": 17408,
+          "different": 0
+        },
+        "normal_Metal_sender": {
+          "elements": 17408,
+          "different": 0
+        },
+        "reverse_Metal_home": {
+          "elements": 17408,
+          "different": 0
+        },
+        "shuffled_Metal_contraction_order": {
+          "elements": 17408,
+          "different": 0
+        },
+        "shuffled_CPU_contraction_order": {
+          "elements": 17408,
+          "different": 0
+        },
+        "shuffled_rebatched_Metal_home": {
+          "elements": 17408,
+          "different": 0
+        }
+      }
+    },
+    {
+      "model": "granite",
+      "layer": 23,
+      "trace": "45b0dbb333531f12fee0f4030684489a25829fc78af3de5040066c4273eb0c9b",
+      "weight_file": "57a209b82fd8142a1e13b500417d4182675fd528c866c88aac05dd29b22efae3",
+      "real_rows": 17,
+      "width": 1024,
+      "nonfinite_real_outputs": 0,
+      "installed_quantized_parameters": {
+        "C": "2e3297fbb42e34d89b7bf3f7117eb16a862d093cd36b2df4c9a55b436dfc290c",
+        "U": "badb5fe20c96a4e3799ff46a5b664cc76cbfa77f2b722f5f78f350d92415ae5a",
+        "V": "6c9a41bd030944c5f9a021e4354e2a79c284e479f67bd492ecba247817ea1df2",
+        "b": "702d19c4c5d16ef52f5c0714257312e8e96e4b112baf00c7b5edd879f44e8f1d"
+      },
+      "tests": {
+        "independent_home": {
+          "elements": 17408,
+          "different": 0
+        },
+        "reverse_CPU_dot_slot_order": {
+          "elements": 17408,
+          "different": 0
+        },
+        "normal_Metal_sender": {
+          "elements": 17408,
+          "different": 0
+        },
+        "reverse_Metal_home": {
+          "elements": 17408,
+          "different": 0
+        },
+        "shuffled_Metal_contraction_order": {
+          "elements": 17408,
+          "different": 0
+        },
+        "shuffled_CPU_contraction_order": {
+          "elements": 17408,
+          "different": 0
+        },
+        "shuffled_rebatched_Metal_home": {
+          "elements": 17408,
+          "different": 0
+        }
+      }
+    }
+  ],
+  "conversion": {
+    "finite_bf16_input_patterns": 65280,
+    "signed_shift_elements": 10340826,
+    "ieee_output_cases": 10013
+  },
+  "groups": 40,
+  "elements": 7017472,
+  "differing": 0,
+  "registration": "9793de556ef8f88f6c6b60ca7c98e6827e16d7f3d38fd779b3223051602b29d6",
+  "protocol": "89ef8e8c18e3abcffb8500ecab3cbc8aee4942cd45606bd32a34b7f1d588ff2e",
+  "sources": {
+    "phase7/integer/exact.py": "0ce513be69d698b75f3154f96963de57698f95245f4ceb471efe62f516d7cd62",
+    "phase7/integer/fixed.py": "06ec4b97c8930647d12d3255369446de46a5b04fd11ae516cb84103329adf103",
+    "phase7/integer/predict.metal": "319270e64208b1e8e936b3e1e06c89cf6bd99f1eae66d7c9b4610e8d5954d7b9",
+    "phase7/integer/apple.py": "249732ac62eef97da43da96ceef31c5d5f0a2327bfde84152c7aebdc259ba13c",
+    "phase7/integer/fixtures.py": "4c8b9390032a666fde3f33dc73f28598f23117e9595e855ae685402b6fa52c41"
+  },
+  "passed": true
+}

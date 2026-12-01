@@ -1,0 +1,14 @@
+batch00 native-0-32-bf16-0-f16-rms-0.0-none-8-0.0-0-0-none NLL 3.31515 active seconds 35.9
+batch00 plain-2-32-offset-0-f16-rms-0.0-none-8-0.0-0-0-none NLL 3.49957 active seconds 14.1
+batch00 plain-2-16-lloyd--32-f16-ls-0.0-none-8-0.0-0-0-none NLL 3.42949 active seconds 14.2
+batch00 echo-2-16-lloyd--32-f16-ls-0.75-q8-8-0.0-0-0-none NLL 3.36988 active seconds 14.9
+batch00 plain-2-32-offset-0-f16-rms-0.0-none-8-0.0-0-0-shared32-on NLL 3.41106 active seconds 15.2
+batch00 plain-2-32-offset-0-f16-rms-0.0-none-8-0.0-0-0-shared32-energy NLL 3.40048 active seconds 15.0
+batch00 plain-2-32-offset-0-f16-rms-0.0-none-8-0.0-0-0-shared32-static NLL 3.46766 active seconds 38.2
+batch00 plain-2-32-offset-0-f16-rms-0.0-none-8-0.0-0-0-shared32-random NLL 3.42617 active seconds 17.9
+batch00 plain-2-32-offset-0-f16-rms-0.0-none-8-0.0-0-0-shared8-on NLL 3.40369 active seconds 17.5
+batch00 plain-2-32-offset-0-f16-rms-0.0-none-8-0.0-0-0-shared16-on NLL 3.41558 active seconds 17.8
+batch00 plain-2-32-offset-0-f16-rms-0.0-none-8-0.0-0-0-int8-on NLL 3.39151 active seconds 17.8
+batch00 plain-2-32-offset-0-f16-rms-0.0-none-8-0.0-0-0-latent-on NLL 3.42404 active seconds 17.8
+batch00 single-2-32-offset-0-f16-rms-0.75-q8-8-0.3-0-0-shared32-on NLL 3.37114 active seconds 39.1
+batch00 single-2-32-offset-0-f16-rms-0.75-q8-8-0.3-0-0-shared32-energy NLL 3.36473 active seconds 17.0

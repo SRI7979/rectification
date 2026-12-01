@@ -1,0 +1,52 @@
+{
+  "model": "allenai/OLMoE-1B-7B-0125",
+  "revision": "9b0c1aa87e34a20052389dce1f0cf01da783f654",
+  "dataset": "Salesforce/wikitext/wikitext-2-raw-v1/test",
+  "dataset_revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+  "input_file_sha256": {
+    "config.json": "21dc57233d4664eccd9734f5d46563a3716ff88dea5be0d33483fc2df9ce1482",
+    "model-00001-of-00006.safetensors": "68f27851a528f761fa0cf6c3084b517419ffd730e64601ace5f12df5fff1f041",
+    "model-00002-of-00006.safetensors": "1fc12f5da7e8547359bf3bbbfa21f4876e34d63a4575be1bd9d6853190c9064c",
+    "model-00003-of-00006.safetensors": "70d541484896984431fa42484bdc6ef631710ba89af47467d657653e01e486e5",
+    "model-00004-of-00006.safetensors": "a2976c7e1921241a8aba3b6a960446a94b9af5c6a61b1f4b5e74b9144996d1e5",
+    "model-00005-of-00006.safetensors": "b1ae92eaf4f09d4f2a901d7e9023c2605d219bbc7b9713b5c7dd8a096499cef3",
+    "model-00006-of-00006.safetensors": "4623b0bdbd5bb34ad596063121136d0480a01af19285311bae5fd3965dc87d13",
+    "model.safetensors.index.json": "0c1713a6cd423db918a95ec64e2145444d86b19b979075f8326129401ed1cb80",
+    "test.parquet": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91",
+    "tokenizer.json": "ff3f2a2fc3b88f6f8504650e2ebb8e018bc4206a90eb41f1a9ff351e02e44ff9"
+  },
+  "window_starts": [
+    13696,
+    18432,
+    42368,
+    56960,
+    84736,
+    95360,
+    109440,
+    136576,
+    153600,
+    176896,
+    188928,
+    215936,
+    217088,
+    242816,
+    262912,
+    273152
+  ],
+  "seed": 1729,
+  "length": 128,
+  "windows": 16,
+  "scored_tokens": 2032,
+  "threads": 4,
+  "device": "cpu",
+  "platform": "macOS-26.3-arm64-arm-64bit",
+  "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+  "torch": "2.7.1",
+  "transformers": "4.48.1",
+  "numpy": "1.26.4",
+  "source_sha256": {
+    "evaluate.py": "c1f2d48228108bf06f30960fb3b3827522de1e00074ada6a18360e3525d9c70a",
+    "communication.py": "d41c09a83490728087e478b8e797950fd0574c1a7262ed69cdf18c144c8cb1b6",
+    "prepare.py": "61816818c7a11e3a013822c68c119ff8e4271f0ede314f7b7179fbdabf21d258"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "olmoe": {
+    "records": 1024,
+    "decoded_coordinates": 2097152,
+    "all_record_sizes_match_reference": true,
+    "malformed_buffer_rejections": 64
+  },
+  "granite": {
+    "records": 1536,
+    "decoded_coordinates": 1572864,
+    "all_record_sizes_match_reference": true,
+    "malformed_buffer_rejections": 96
+  }
+}

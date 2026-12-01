@@ -1,0 +1,115 @@
+{
+  "granite": {
+    "native": {
+      "point": {
+        "eligible": [
+          "grouped_bf16"
+        ],
+        "least_local_median_us_arm": "grouped_bf16"
+      },
+      "upper_two_sided_95": {
+        "eligible": [
+          "grouped_bf16"
+        ],
+        "least_local_median_us_arm": "grouped_bf16"
+      }
+    },
+    "grouped_bf16": {
+      "point": {
+        "eligible": [
+          "grouped_bf16"
+        ],
+        "least_local_median_us_arm": "grouped_bf16"
+      },
+      "upper_two_sided_95": {
+        "eligible": [
+          "grouped_bf16"
+        ],
+        "least_local_median_us_arm": "grouped_bf16"
+      }
+    },
+    "rotated_dual": {
+      "point": {
+        "eligible": [
+          "grouped_bf16",
+          "new_int8",
+          "new_shared32_energy_single",
+          "rotated_dual",
+          "shared32_cr",
+          "shared32_plain",
+          "shared32_single",
+          "wide3_cr",
+          "wide3_plain"
+        ],
+        "least_local_median_us_arm": "grouped_bf16"
+      },
+      "upper_two_sided_95": {
+        "eligible": [
+          "grouped_bf16",
+          "new_shared32_energy_single",
+          "rotated_dual",
+          "shared32_cr",
+          "shared32_plain",
+          "shared32_single",
+          "wide3_cr"
+        ],
+        "least_local_median_us_arm": "grouped_bf16"
+      }
+    }
+  },
+  "olmoe": {
+    "native": {
+      "point": {
+        "eligible": [
+          "grouped_bf16"
+        ],
+        "least_local_median_us_arm": "grouped_bf16"
+      },
+      "upper_two_sided_95": {
+        "eligible": [
+          "grouped_bf16"
+        ],
+        "least_local_median_us_arm": "grouped_bf16"
+      }
+    },
+    "grouped_bf16": {
+      "point": {
+        "eligible": [
+          "grouped_bf16"
+        ],
+        "least_local_median_us_arm": "grouped_bf16"
+      },
+      "upper_two_sided_95": {
+        "eligible": [
+          "grouped_bf16"
+        ],
+        "least_local_median_us_arm": "grouped_bf16"
+      }
+    },
+    "rotated_dual": {
+      "point": {
+        "eligible": [
+          "grouped_bf16",
+          "new_int8",
+          "new_shared32_energy",
+          "phase3_cr",
+          "rotated_dual",
+          "shared32_cr",
+          "shared32_plain",
+          "shared32_single",
+          "wide3_cr"
+        ],
+        "least_local_median_us_arm": "grouped_bf16"
+      },
+      "upper_two_sided_95": {
+        "eligible": [
+          "grouped_bf16",
+          "rotated_dual",
+          "shared32_cr",
+          "shared32_single"
+        ],
+        "least_local_median_us_arm": "grouped_bf16"
+      }
+    }
+  }
+}

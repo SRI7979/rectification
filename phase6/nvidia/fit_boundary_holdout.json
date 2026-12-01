@@ -1,0 +1,333 @@
+{
+  "action": "holdout",
+  "device": "cpu",
+  "sources": {
+    "phase6/nvidia/fit_boundary.py": "f395fcedadc2512dee8d6ad5b654df6448a6394e3063e74e5bacde8565fe14b3",
+    "phase6/nvidia/fit_boundary.cuh": "f173ccdef9e73b310c03167e44d1b3e29be2e26909cfae8b82db316ebba9a308",
+    "phase6/nvidia/rate_bench.py": "ec904ffd30a9aa826e71da63791608dba5c70ccf4b43f315d9764297ff646f2f",
+    "phase6/nvidia/fit_boundary_probe.py": "b69bcb37eee062760f8e25583ff239e79c2c7419baddf4d4c3b64e12a4d57bc1"
+  },
+  "results": {
+    "granite": {
+      "layers": [
+        2,
+        3
+      ],
+      "pairs": 35,
+      "capture": "e91cee00be24b37b95623c2d703fba66492dd283463a34cd0ca88d3bf43a064f",
+      "candidates": {
+        "ordered_p3_ordinary": [
+          {
+            "layer": 0,
+            "bytes_different": 0,
+            "decoded_relative_rms": 2.3637791215656274e-07,
+            "output_relative_rms": 1.9488716769105518e-06,
+            "bank_relative_rms": 0.0,
+            "output_elements": 10240,
+            "outside_model_tolerance": 0,
+            "compiled_codec_pass": true,
+            "strict_layer_pass": true
+          },
+          {
+            "layer": 1,
+            "bytes_different": 0,
+            "decoded_relative_rms": 3.440005579704105e-07,
+            "output_relative_rms": 2.1067552960126374e-05,
+            "bank_relative_rms": 0.0,
+            "output_elements": 10240,
+            "outside_model_tolerance": 0,
+            "compiled_codec_pass": true,
+            "strict_layer_pass": true
+          }
+        ],
+        "shared32_ordered_p3_stateless": [
+          {
+            "layer": 0,
+            "bytes_different": 0,
+            "decoded_relative_rms": 2.0734149563242249e-07,
+            "output_relative_rms": 1.905521290378103e-09,
+            "bank_relative_rms": 0.0,
+            "output_elements": 10240,
+            "outside_model_tolerance": 0,
+            "compiled_codec_pass": true,
+            "strict_layer_pass": true
+          },
+          {
+            "layer": 1,
+            "bytes_different": 0,
+            "decoded_relative_rms": 2.000822580016447e-07,
+            "output_relative_rms": 8.221284897224276e-08,
+            "bank_relative_rms": 0.0,
+            "output_elements": 10240,
+            "outside_model_tolerance": 0,
+            "compiled_codec_pass": true,
+            "strict_layer_pass": true
+          }
+        ],
+        "ordered_fit3_ordinary": [
+          {
+            "layer": 0,
+            "bytes_different": 0,
+            "decoded_relative_rms": 0.0,
+            "output_relative_rms": 0.0,
+            "bank_relative_rms": 0.0,
+            "output_elements": 10240,
+            "outside_model_tolerance": 0,
+            "compiled_codec_pass": true,
+            "strict_layer_pass": true
+          },
+          {
+            "layer": 1,
+            "bytes_different": 0,
+            "decoded_relative_rms": 0.0,
+            "output_relative_rms": 0.0,
+            "bank_relative_rms": 0.0,
+            "output_elements": 10240,
+            "outside_model_tolerance": 0,
+            "compiled_codec_pass": true,
+            "strict_layer_pass": true
+          }
+        ],
+        "shared32_ordered_fit3_single": [
+          {
+            "layer": 0,
+            "bytes_different": 0,
+            "decoded_relative_rms": 0.0,
+            "output_relative_rms": 0.0,
+            "bank_relative_rms": 0.0,
+            "output_elements": 10240,
+            "outside_model_tolerance": 0,
+            "compiled_codec_pass": true,
+            "strict_layer_pass": true
+          },
+          {
+            "layer": 1,
+            "bytes_different": 0,
+            "decoded_relative_rms": 0.0,
+            "output_relative_rms": 0.0,
+            "bank_relative_rms": 0.0,
+            "output_elements": 10240,
+            "outside_model_tolerance": 0,
+            "compiled_codec_pass": true,
+            "strict_layer_pass": true
+          }
+        ],
+        "ordered_fit4_ordinary": [
+          {
+            "layer": 0,
+            "bytes_different": 0,
+            "decoded_relative_rms": 0.0,
+            "output_relative_rms": 0.0,
+            "bank_relative_rms": 0.0,
+            "output_elements": 10240,
+            "outside_model_tolerance": 0,
+            "compiled_codec_pass": true,
+            "strict_layer_pass": true
+          },
+          {
+            "layer": 1,
+            "bytes_different": 0,
+            "decoded_relative_rms": 0.0,
+            "output_relative_rms": 0.0,
+            "bank_relative_rms": 0.0,
+            "output_elements": 10240,
+            "outside_model_tolerance": 0,
+            "compiled_codec_pass": true,
+            "strict_layer_pass": true
+          }
+        ],
+        "shared32_ordered_fit4_single": [
+          {
+            "layer": 0,
+            "bytes_different": 0,
+            "decoded_relative_rms": 0.0,
+            "output_relative_rms": 0.0,
+            "bank_relative_rms": 0.0,
+            "output_elements": 10240,
+            "outside_model_tolerance": 0,
+            "compiled_codec_pass": true,
+            "strict_layer_pass": true
+          },
+          {
+            "layer": 1,
+            "bytes_different": 1,
+            "decoded_relative_rms": 1.4301559263710606e-05,
+            "output_relative_rms": 4.6182737265279215e-05,
+            "bank_relative_rms": 0.00017801749552500377,
+            "output_elements": 10240,
+            "outside_model_tolerance": 1,
+            "compiled_codec_pass": true,
+            "strict_layer_pass": false
+          }
+        ]
+      },
+      "eligible": [
+        "ordered_p3_ordinary",
+        "shared32_ordered_p3_stateless",
+        "ordered_fit3_ordinary",
+        "shared32_ordered_fit3_single",
+        "ordered_fit4_ordinary"
+      ]
+    },
+    "olmoe": {
+      "layers": [
+        2,
+        3
+      ],
+      "pairs": 41,
+      "capture": "922bbc7c25be8defb317a0c80b57c843c5e66afe0aa7858b72fde251ae98fbac",
+      "candidates": {
+        "ordered_p3_ordinary": [
+          {
+            "layer": 0,
+            "bytes_different": 0,
+            "decoded_relative_rms": 8.951457684978202e-07,
+            "output_relative_rms": 4.933071291773478e-08,
+            "bank_relative_rms": 0.0,
+            "output_elements": 24576,
+            "outside_model_tolerance": 0,
+            "compiled_codec_pass": true,
+            "strict_layer_pass": true
+          },
+          {
+            "layer": 1,
+            "bytes_different": 0,
+            "decoded_relative_rms": 1.416918127001308e-07,
+            "output_relative_rms": 1.0579420989976239e-06,
+            "bank_relative_rms": 0.0,
+            "output_elements": 24576,
+            "outside_model_tolerance": 0,
+            "compiled_codec_pass": true,
+            "strict_layer_pass": true
+          }
+        ],
+        "shared32_ordered_p3_stateless": [
+          {
+            "layer": 0,
+            "bytes_different": 0,
+            "decoded_relative_rms": 6.354585831661083e-07,
+            "output_relative_rms": 5.0299735990998894e-09,
+            "bank_relative_rms": 0.0,
+            "output_elements": 24576,
+            "outside_model_tolerance": 0,
+            "compiled_codec_pass": true,
+            "strict_layer_pass": true
+          },
+          {
+            "layer": 1,
+            "bytes_different": 1,
+            "decoded_relative_rms": 8.245475922239584e-06,
+            "output_relative_rms": 2.3275696844779067e-06,
+            "bank_relative_rms": 0.0,
+            "output_elements": 24576,
+            "outside_model_tolerance": 1,
+            "compiled_codec_pass": true,
+            "strict_layer_pass": false
+          }
+        ],
+        "ordered_fit3_ordinary": [
+          {
+            "layer": 0,
+            "bytes_different": 2,
+            "decoded_relative_rms": 4.466149842982506e-08,
+            "output_relative_rms": 6.648234845973827e-07,
+            "bank_relative_rms": 0.0,
+            "output_elements": 24576,
+            "outside_model_tolerance": 0,
+            "compiled_codec_pass": true,
+            "strict_layer_pass": true
+          },
+          {
+            "layer": 1,
+            "bytes_different": 2,
+            "decoded_relative_rms": 2.3789168665357125e-07,
+            "output_relative_rms": 7.173252581718406e-08,
+            "bank_relative_rms": 0.0,
+            "output_elements": 24576,
+            "outside_model_tolerance": 1,
+            "compiled_codec_pass": true,
+            "strict_layer_pass": false
+          }
+        ],
+        "shared32_ordered_fit3_single": [
+          {
+            "layer": 0,
+            "bytes_different": 0,
+            "decoded_relative_rms": 0.0,
+            "output_relative_rms": 0.0,
+            "bank_relative_rms": 0.0,
+            "output_elements": 24576,
+            "outside_model_tolerance": 0,
+            "compiled_codec_pass": true,
+            "strict_layer_pass": true
+          },
+          {
+            "layer": 1,
+            "bytes_different": 0,
+            "decoded_relative_rms": 0.0,
+            "output_relative_rms": 0.0,
+            "bank_relative_rms": 0.0,
+            "output_elements": 24576,
+            "outside_model_tolerance": 0,
+            "compiled_codec_pass": true,
+            "strict_layer_pass": true
+          }
+        ],
+        "ordered_fit4_ordinary": [
+          {
+            "layer": 0,
+            "bytes_different": 0,
+            "decoded_relative_rms": 0.0,
+            "output_relative_rms": 0.0,
+            "bank_relative_rms": 0.0,
+            "output_elements": 24576,
+            "outside_model_tolerance": 0,
+            "compiled_codec_pass": true,
+            "strict_layer_pass": true
+          },
+          {
+            "layer": 1,
+            "bytes_different": 0,
+            "decoded_relative_rms": 0.0,
+            "output_relative_rms": 0.0,
+            "bank_relative_rms": 0.0,
+            "output_elements": 24576,
+            "outside_model_tolerance": 0,
+            "compiled_codec_pass": true,
+            "strict_layer_pass": true
+          }
+        ],
+        "shared32_ordered_fit4_single": [
+          {
+            "layer": 0,
+            "bytes_different": 2,
+            "decoded_relative_rms": 1.0782242878034408e-06,
+            "output_relative_rms": 3.218784724212427e-07,
+            "bank_relative_rms": 3.234114707300627e-05,
+            "output_elements": 24576,
+            "outside_model_tolerance": 0,
+            "compiled_codec_pass": true,
+            "strict_layer_pass": true
+          },
+          {
+            "layer": 1,
+            "bytes_different": 2,
+            "decoded_relative_rms": 5.3236899650148284e-06,
+            "output_relative_rms": 0.0,
+            "bank_relative_rms": 0.00017760582851078266,
+            "output_elements": 24576,
+            "outside_model_tolerance": 0,
+            "compiled_codec_pass": true,
+            "strict_layer_pass": true
+          }
+        ]
+      },
+      "eligible": [
+        "ordered_p3_ordinary",
+        "shared32_ordered_fit3_single",
+        "ordered_fit4_ordinary"
+      ]
+    }
+  },
+  "torch": "2.7.1"
+}

@@ -1,0 +1,688 @@
+{
+  "bf16_grouped": [
+    {
+      "dispatch": "bf16",
+      "return": "bf16",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "bf16",
+      "return": "bf16",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "bf16",
+      "return": "bf16",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "bf16",
+      "return": "bf16",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "bf16",
+      "return": "bf16",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "bf16",
+      "return": "bf16",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "bf16",
+      "return": "bf16",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "bf16",
+      "return": "bf16",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "bf16",
+      "return": "bf16",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "bf16",
+      "return": "bf16",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "bf16",
+      "return": "bf16",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "bf16",
+      "return": "bf16",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "bf16",
+      "return": "bf16",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "bf16",
+      "return": "bf16",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "bf16",
+      "return": "bf16",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "bf16",
+      "return": "bf16",
+      "pred": false,
+      "feedback": false
+    }
+  ],
+  "E2": [
+    {
+      "dispatch": "fp8",
+      "return": "fixed4",
+      "pred": true,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fixed4",
+      "pred": true,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fixed4",
+      "pred": true,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fixed4",
+      "pred": true,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fixed4",
+      "pred": true,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fixed4",
+      "pred": true,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fixed4",
+      "pred": true,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fixed4",
+      "pred": true,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fixed4",
+      "pred": true,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fixed4",
+      "pred": true,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fixed4",
+      "pred": true,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fixed4",
+      "pred": true,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fixed4",
+      "pred": true,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fixed4",
+      "pred": true,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fixed4",
+      "pred": true,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fixed4",
+      "pred": true,
+      "feedback": false
+    }
+  ],
+  "A1": [
+    {
+      "dispatch": "fp8",
+      "return": "fp8",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fit4",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fit4",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fit4",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fp8",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fit4",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fp8",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fit4",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fit4",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fp8",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fit4",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fit4",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fp8",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fp8",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fp8",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fp8",
+      "pred": false,
+      "feedback": false
+    }
+  ],
+  "A2": [
+    {
+      "dispatch": "nv4",
+      "return": "fp8",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "nv4",
+      "return": "fit4",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fit4",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fit4",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "nv4",
+      "return": "fp8",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fp8",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fp8",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fp8",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fit4",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fp8",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fit4",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fp8",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fp8",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fp8",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fp8",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fp8",
+      "pred": false,
+      "feedback": false
+    }
+  ],
+  "A3": [
+    {
+      "dispatch": "nv4",
+      "return": "fp8",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "nv4",
+      "return": "fit4",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fit4",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fit4",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "nv4",
+      "return": "fp8",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fp8",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fp8",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fit4",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fit4",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fp8",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "nv4",
+      "return": "fit4",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "nv4",
+      "return": "fit4",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fp8",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fp8",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fp8",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "nv4",
+      "return": "fp8",
+      "pred": false,
+      "feedback": false
+    }
+  ],
+  "S1": [
+    {
+      "dispatch": "nv4",
+      "return": "fit4",
+      "pred": true,
+      "feedback": false
+    },
+    {
+      "dispatch": "nv4",
+      "return": "fit4",
+      "pred": true,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fp8",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fp8",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "nv4",
+      "return": "fit4",
+      "pred": true,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fp8",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fp8",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fp8",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fp8",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fp8",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fp8",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fp8",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fp8",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fp8",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fit4",
+      "pred": true,
+      "feedback": false
+    },
+    {
+      "dispatch": "nv4",
+      "return": "fit4",
+      "pred": true,
+      "feedback": false
+    }
+  ],
+  "S2": [
+    {
+      "dispatch": "fp8",
+      "return": "fit4",
+      "pred": true,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fit4",
+      "pred": true,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fit4",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fit4",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fit4",
+      "pred": true,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fit4",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fit4",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fit4",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fit4",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fit4",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fit4",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fit4",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fit4",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fit4",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fit4",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "fp8",
+      "return": "fit4",
+      "pred": true,
+      "feedback": false
+    }
+  ]
+}

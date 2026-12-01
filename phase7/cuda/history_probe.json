@@ -1,0 +1,114 @@
+{
+  "source": "06326d015c2265a865a086b2ad2e728314d578f2ea0ed38a5635f105cad7d805",
+  "remaining_sha256": "c00127add1111973a475d91c56425863bdc7051c4568ffc8142c9e1d810cda40",
+  "cases": {
+    "olmoe": [],
+    "granite": [
+      {
+        "arm": "p7_cr3",
+        "layers": [
+          0,
+          1
+        ],
+        "identical_first_packets": true,
+        "local_decode_distinct_coordinates": 33476,
+        "q8_codes_different_before_revisit": 2,
+        "q8_scales_different_before_revisit": 0,
+        "compiled_bank_reproduced_by_reference_q8_using_compiled_local_decode": true,
+        "first_divergent_q8_codes": [
+          {
+            "token": 0,
+            "sender": 5,
+            "channel": 164,
+            "device_code": 11,
+            "reference_code": 10,
+            "compiled_normalized_residual": 10.500019073486328,
+            "reference_normalized_residual": 10.499961853027344
+          },
+          {
+            "token": 3,
+            "sender": 0,
+            "channel": 768,
+            "device_code": -19,
+            "reference_code": -20,
+            "compiled_normalized_residual": -19.499914169311523,
+            "reference_normalized_residual": -19.500038146972656
+          }
+        ],
+        "natural_revisit_wire_differences": 1,
+        "compiled_with_reference_history_vs_reference_wire_differences": 0,
+        "reference_with_compiled_history_vs_compiled_wire_differences": 0
+      },
+      {
+        "arm": "p7_pred_cr3",
+        "layers": [
+          0,
+          1
+        ],
+        "identical_first_packets": true,
+        "local_decode_distinct_coordinates": 33388,
+        "q8_codes_different_before_revisit": 1,
+        "q8_scales_different_before_revisit": 0,
+        "compiled_bank_reproduced_by_reference_q8_using_compiled_local_decode": true,
+        "first_divergent_q8_codes": [
+          {
+            "token": 7,
+            "sender": 4,
+            "channel": 800,
+            "device_code": 2,
+            "reference_code": 1,
+            "compiled_normalized_residual": 1.500052809715271,
+            "reference_normalized_residual": 1.49998939037323
+          }
+        ],
+        "natural_revisit_wire_differences": 2,
+        "compiled_with_reference_history_vs_reference_wire_differences": 0,
+        "reference_with_compiled_history_vs_compiled_wire_differences": 0
+      },
+      {
+        "arm": "p7_pred_cr3",
+        "layers": [
+          20,
+          21
+        ],
+        "identical_first_packets": true,
+        "local_decode_distinct_coordinates": 48210,
+        "q8_codes_different_before_revisit": 3,
+        "q8_scales_different_before_revisit": 0,
+        "compiled_bank_reproduced_by_reference_q8_using_compiled_local_decode": true,
+        "first_divergent_q8_codes": [
+          {
+            "token": 1,
+            "sender": 3,
+            "channel": 107,
+            "device_code": -32,
+            "reference_code": -31,
+            "compiled_normalized_residual": -31.5,
+            "reference_normalized_residual": -31.49980926513672
+          },
+          {
+            "token": 2,
+            "sender": 3,
+            "channel": 971,
+            "device_code": 32,
+            "reference_code": 33,
+            "compiled_normalized_residual": 32.5,
+            "reference_normalized_residual": 32.500030517578125
+          },
+          {
+            "token": 7,
+            "sender": 0,
+            "channel": 791,
+            "device_code": 93,
+            "reference_code": 92,
+            "compiled_normalized_residual": 92.50003051757812,
+            "reference_normalized_residual": 92.49999237060547
+          }
+        ],
+        "natural_revisit_wire_differences": 2,
+        "compiled_with_reference_history_vs_reference_wire_differences": 0,
+        "reference_with_compiled_history_vs_compiled_wire_differences": 0
+      }
+    ]
+  }
+}

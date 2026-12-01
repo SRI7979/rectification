@@ -1,0 +1,9 @@
+{
+  "architecture": "olmoe",
+  "tokens": 12,
+  "layers": 4,
+  "capture_sha256": "922bbc7c25be8defb317a0c80b57c843c5e66afe0aa7858b72fde251ae98fbac",
+  "reference_fixture_sha256": "9a4faedb309ecc56a0ff22926b15de0d295056702487f45e93f4d94a2b004a5e",
+  "split_sha256": "b2631b1759b3844294510bac761b95a4157d8d94e1124c99f92e05270dceab6d",
+  "scope": "Phase 4 grouped BF16 development path; fixed routes and genuine per-expert returns"
+}

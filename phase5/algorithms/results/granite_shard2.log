@@ -1,0 +1,13 @@
+batch02 native-0-32-bf16-0-f16-rms-0.0-none-8-0.0-0-0-none 2.72321
+batch02 plain-2-32-offset-0-f16-rms-0.0-none-8-0.0-0-0-none 3.01434
+batch02 plain-2-16-lloyd--32-f16-ls-0.0-none-8-0.0-0-0-none 2.9651
+batch02 echo-2-16-lloyd--32-f16-ls-0.75-q8-8-0.0-0-0-none 2.91271
+batch02 plain-2-32-offset-0-f16-rms-0.0-none-8-0.0-0-0-shared32-on 2.8809
+batch02 single-2-32-offset-0-f16-rms-0.75-q8-8-0.3-0-0-shared32-on 2.88502
+batch02 plain-2-32-offset-0-f16-rms-0.0-none-8-0.0-0-0-mean-on 4.74275
+batch02 plain-2-32-offset-0-f16-rms-0.0-none-8-0.0-0-0-mean-energy 2.88993
+batch02 plain-2-32-offset-0-f16-rms-0.0-none-8-0.0-0-0-mean-static 2.98548
+batch02 plain-2-32-offset-0-f16-rms-0.0-none-8-0.0-0-0-mean-random 3.6578
+batch02 single-2-32-offset-0-f16-rms-0.75-q8-8-0.3-0-0-shared32-energy 2.85274
+batch02 plain-2-32-offset-0-f16-rms-0.0-none-8-0.0-0-0-int8-on 2.90258
+Published 12 frozen arms for batch02

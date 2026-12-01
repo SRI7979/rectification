@@ -1,0 +1,27 @@
+{
+  "verified": true,
+  "development": {
+    "olmoe": {
+      "articles": 12,
+      "targets": 564,
+      "delta": 0.0013972730185815641,
+      "nominal_interval": [
+        -0.014026281654489901,
+        0.019660840137201423
+      ]
+    },
+    "granite": {
+      "articles": 12,
+      "targets": 709,
+      "delta": -0.019194391097897116,
+      "nominal_interval": [
+        -0.03891192488380618,
+        -0.0002500163057274324
+      ]
+    }
+  },
+  "bit_conformance": true,
+  "compared_fp32_outputs": 7017472,
+  "latency_gate": false,
+  "fresh_quality_eligible": false
+}

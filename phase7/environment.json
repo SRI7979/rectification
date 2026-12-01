@@ -1,0 +1,21 @@
+{
+  "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+  "system": "Darwin",
+  "macOS": "26.3",
+  "machine": "arm64",
+  "cpu": "Apple M4",
+  "memory_bytes": 17179869184,
+  "packages": {
+    "torch": "2.7.1",
+    "transformers": "4.48.1",
+    "numpy": "2.5.5",
+    "safetensors": "0.5.3",
+    "mpmath": "1.3.0",
+    "huggingface_hub": "0.36.2",
+    "tokenizers": "0.21.4",
+    "matplotlib": "3.10.3",
+    "pyarrow": "20.0.0"
+  },
+  "wp1_execution": "CPU BF16, pinned Torch reference packets, 2 concurrent processes \u00d7 2 Torch threads per process",
+  "wp1_hardware_scope": "one machine, virtual placement over eight owners"
+}

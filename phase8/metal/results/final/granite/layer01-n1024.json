@@ -1,0 +1,535 @@
+{
+  "identity": {
+    "model": "granite",
+    "n": 1024,
+    "layer": 1,
+    "specs": {
+      "primary": {
+        "dispatch": "fp8",
+        "return": "fp8",
+        "pred": false,
+        "feedback": false
+      },
+      "finalist": {
+        "dispatch": "fp8",
+        "return": "fit4",
+        "pred": false,
+        "feedback": false
+      },
+      "ordinary": {
+        "dispatch": "fp8",
+        "return": "fit4",
+        "pred": false,
+        "feedback": false
+      }
+    },
+    "aliases": {
+      "primary": "primary",
+      "finalist": "finalist",
+      "ordinary": "finalist"
+    },
+    "source": {
+      "phase5/metal/codec.metal": "29d7a4548bd4ef9dacad54f499557ac2bd4316f646286187f761185f4dfcb6b8",
+      "phase6/resident/device.metal": "39289d106332dbd47ddc9f4b50298293851b9936bce692ba70c996f2d8517a24",
+      "phase7/integer/mix_fp.metal": "8129b067c671b0be522a5c2022243fc1968bd44557740274623b3bb92353680f",
+      "phase8/metal/wire.metal": "77f7a5d9184f87343f6e2e8ea4c7d8ae2d384d2e4cf80fa3a22e35c75fdf75b3",
+      "phase8/metal/runtime.py": "b57d650f9128d715ff4be50f93bfc25e25ef7662b15b6c6b0288e3063826714e",
+      "phase8/metal/audit.py": "0a5be6a72ed6e15f537770449ac8e64ee5ce2d757a734b8a4be56f80003af553",
+      "phase8/metal/bench.py": "84760200baa2289bb925d4f6393c77ac6ce02ed9d9107375081b72ce3895531a",
+      "phase8/metal/PROTOCOL.md": "ae502ebacdee2719538c5971a2e121b1e02e2fbed5c1df1d4edc6f7d880c0703",
+      "phase6/resident/timer.py": "a4aa4c19ffc5ca03cd5480cb93e516a0985f02d0fa6654c329f0cb42ae699fe9",
+      "phase6/resident/timer.mm": "ecf735a5eefb8a05ba2999045c8b56de2f8bad39792c192c19426fe4e808f0a9",
+      "phase8/codec/packets.py": "11d0ec0861f3ed42bd50942baee41aabd38c0a15df89a80487e2afe42633f74f",
+      "phase8/codec/live.py": "26d8bee63a41353e213973d199611eac16ebdfa93fd4cba5c525d4e3b3e4fcb9",
+      "phase4/wire4.py": "c3253986c6b77ac1361da4499cd967bbdcda65a892a1d4fdd0842be54ddc9dae",
+      "phase3/codec.py": "b82109d9db10d39bf6f3c2f151296551ab1575dea2e7b38c033554fa2d53b4f9",
+      "phase3/offset.py": "c7a8a4ccb71c8a318220e3f13dbbf916ac6771b58d9c3e8c66ef742710d0864f",
+      "phase4/prediction.py": "29fff0f2b474b889875ccfe83a9ca51102a8db0c98a7d1a4c61afe50c326872e",
+      "phase7/integer/fixtures.py": "4c8b9390032a666fde3f33dc73f28598f23117e9595e855ae685402b6fa52c41"
+    },
+    "reps": 31,
+    "registered": "eed1e9bcc90d688f8187ad18db05549a3b884b276b46bf82c2a1fefd9ef19148",
+    "final_lock": "2f4f0ff90db59d018cfdce48adb0e3fdd1ccb278ea8ada0b377833d380fbe9b5"
+  },
+  "device": "macOS-26.3-arm64-arm-64bit",
+  "torch": "2.7.1",
+  "hardware": "Apple M4",
+  "load": [
+    3.16650390625,
+    3.3759765625,
+    2.8662109375
+  ],
+  "seed": 82775,
+  "order": [
+    [
+      "primary",
+      "finalist"
+    ],
+    [
+      "primary",
+      "finalist"
+    ],
+    [
+      "primary",
+      "finalist"
+    ],
+    [
+      "finalist",
+      "primary"
+    ],
+    [
+      "primary",
+      "finalist"
+    ],
+    [
+      "finalist",
+      "primary"
+    ],
+    [
+      "primary",
+      "finalist"
+    ],
+    [
+      "finalist",
+      "primary"
+    ],
+    [
+      "primary",
+      "finalist"
+    ],
+    [
+      "primary",
+      "finalist"
+    ],
+    [
+      "finalist",
+      "primary"
+    ],
+    [
+      "primary",
+      "finalist"
+    ],
+    [
+      "finalist",
+      "primary"
+    ],
+    [
+      "primary",
+      "finalist"
+    ],
+    [
+      "finalist",
+      "primary"
+    ],
+    [
+      "primary",
+      "finalist"
+    ],
+    [
+      "primary",
+      "finalist"
+    ],
+    [
+      "finalist",
+      "primary"
+    ],
+    [
+      "primary",
+      "finalist"
+    ],
+    [
+      "finalist",
+      "primary"
+    ],
+    [
+      "primary",
+      "finalist"
+    ],
+    [
+      "primary",
+      "finalist"
+    ],
+    [
+      "primary",
+      "finalist"
+    ],
+    [
+      "finalist",
+      "primary"
+    ],
+    [
+      "finalist",
+      "primary"
+    ],
+    [
+      "primary",
+      "finalist"
+    ],
+    [
+      "primary",
+      "finalist"
+    ],
+    [
+      "primary",
+      "finalist"
+    ],
+    [
+      "finalist",
+      "primary"
+    ],
+    [
+      "finalist",
+      "primary"
+    ],
+    [
+      "primary",
+      "finalist"
+    ]
+  ],
+  "bindings": {
+    "trace": "88f2fd446bee03f37a0be5e25fa1dd679feaa2bd7db73d67d2bacd8b9dd21b9c",
+    "weight_shared": "a1d1be38a75242fe419dbfe937a58f74e2333ba7ca0dfc54eefd31affc2e879b"
+  },
+  "warmups": 3,
+  "archived_source": "01.safetensors",
+  "parity": {
+    "primary": [
+      {
+        "visit": 1,
+        "dispatch": {
+          "bytes": 1085478,
+          "different_bytes": 0,
+          "gpu_sha256": "a48e7b2638973f0bd7ac343cc7decda3437b0c0955246130ccaff8c45f692c4e",
+          "cpu_sha256": "a48e7b2638973f0bd7ac343cc7decda3437b0c0955246130ccaff8c45f692c4e"
+        },
+        "return": {
+          "bytes": 1081344,
+          "different_bytes": 0,
+          "gpu_sha256": "820c093c99fa95a0a57ed187a8c4e367385ad5d07a10f7f77352f240bf851e9d",
+          "cpu_sha256": "820c093c99fa95a0a57ed187a8c4e367385ad5d07a10f7f77352f240bf851e9d"
+        },
+        "return_same_operand": {
+          "bytes": 1081344,
+          "different_bytes": 0,
+          "gpu_sha256": "820c093c99fa95a0a57ed187a8c4e367385ad5d07a10f7f77352f240bf851e9d",
+          "cpu_sha256": "820c093c99fa95a0a57ed187a8c4e367385ad5d07a10f7f77352f240bf851e9d"
+        },
+        "dispatch_decoded_rel_rms": 0.0,
+        "return_decoded_rel_rms": 0.0,
+        "same_operand_rel_rms": 0.0,
+        "final_max_abs": 0.0,
+        "coordinates_over_tolerance": 0,
+        "route_fields_equal": true,
+        "qualified": true
+      }
+    ],
+    "finalist": [
+      {
+        "visit": 1,
+        "dispatch": {
+          "bytes": 1085478,
+          "different_bytes": 0,
+          "gpu_sha256": "a48e7b2638973f0bd7ac343cc7decda3437b0c0955246130ccaff8c45f692c4e",
+          "cpu_sha256": "a48e7b2638973f0bd7ac343cc7decda3437b0c0955246130ccaff8c45f692c4e"
+        },
+        "return": {
+          "bytes": 606208,
+          "different_bytes": 0,
+          "gpu_sha256": "53d479e74e09ce2cede9ae2c16aeea345a0f3611eb65d946e4cc48ebb8828e94",
+          "cpu_sha256": "53d479e74e09ce2cede9ae2c16aeea345a0f3611eb65d946e4cc48ebb8828e94"
+        },
+        "return_same_operand": {
+          "bytes": 606208,
+          "different_bytes": 0,
+          "gpu_sha256": "53d479e74e09ce2cede9ae2c16aeea345a0f3611eb65d946e4cc48ebb8828e94",
+          "cpu_sha256": "53d479e74e09ce2cede9ae2c16aeea345a0f3611eb65d946e4cc48ebb8828e94"
+        },
+        "dispatch_decoded_rel_rms": 0.0,
+        "return_decoded_rel_rms": 0.0,
+        "same_operand_rel_rms": 0.0,
+        "final_max_abs": 0.0,
+        "coordinates_over_tolerance": 0,
+        "route_fields_equal": true,
+        "qualified": true
+      }
+    ]
+  },
+  "bytes": {
+    "primary": [
+      1085478,
+      1081344
+    ],
+    "finalist": [
+      1085478,
+      606208
+    ]
+  },
+  "columns": [
+    "device_command_buffer_microseconds",
+    "synchronized_wall_microseconds"
+  ],
+  "samples": {
+    "primary": [
+      [
+        1780.208433046937,
+        2010.2919079363346
+      ],
+      [
+        1817.7914898842573,
+        2651.1671021580696
+      ],
+      [
+        553.5001400858164,
+        1142.2920506447554
+      ],
+      [
+        533.2499276846647,
+        753.333093598485
+      ],
+      [
+        541.8751388788223,
+        763.2921915501356
+      ],
+      [
+        533.1665743142366,
+        777.3749530315399
+      ],
+      [
+        530.1667843014002,
+        791.0421118140221
+      ],
+      [
+        534.0834613889456,
+        761.2919434905052
+      ],
+      [
+        528.0415061861277,
+        759.4169583171606
+      ],
+      [
+        538.2499657571316,
+        795.7909256219864
+      ],
+      [
+        535.9167698770761,
+        823.2090622186661
+      ],
+      [
+        536.7917474359274,
+        785.4169234633446
+      ],
+      [
+        532.2915967553854,
+        768.6670869588852
+      ],
+      [
+        541.7915526777506,
+        797.0421575009823
+      ],
+      [
+        544.7498988360167,
+        858.0000139772892
+      ],
+      [
+        532.7500402927399,
+        808.625016361475
+      ],
+      [
+        541.2499886006117,
+        829.0840778499842
+      ],
+      [
+        533.7498150765896,
+        763.7080270797014
+      ],
+      [
+        545.8332598209381,
+        762.9578467458487
+      ],
+      [
+        538.708409294486,
+        837.5828620046377
+      ],
+      [
+        531.8750627338886,
+        801.7090149223804
+      ],
+      [
+        590.2501288801432,
+        867.9588790982962
+      ],
+      [
+        592.4999713897705,
+        813.0830246955156
+      ],
+      [
+        595.6667009741068,
+        849.8749230057001
+      ],
+      [
+        587.2917827218771,
+        871.5000003576279
+      ],
+      [
+        571.3750142604113,
+        849.0001782774925
+      ],
+      [
+        571.5000443160534,
+        831.0419507324696
+      ],
+      [
+        567.2916304320097,
+        794.4591343402863
+      ],
+      [
+        576.6667891293764,
+        819.6660783141851
+      ],
+      [
+        673.1250323355198,
+        989.58401940763
+      ],
+      [
+        706.2915246933699,
+        1017.1670001000166
+      ]
+    ],
+    "finalist": [
+      [
+        2332.583302631974,
+        2585.3749830275774
+      ],
+      [
+        1753.9167311042547,
+        3002.790967002511
+      ],
+      [
+        684.0000860393047,
+        1633.5421241819859
+      ],
+      [
+        653.9165042340755,
+        876.3328660279512
+      ],
+      [
+        656.4583163708448,
+        922.0421779900789
+      ],
+      [
+        663.7917831540108,
+        958.2501370459795
+      ],
+      [
+        656.9998804479837,
+        906.37500397861
+      ],
+      [
+        667.6248740404844,
+        890.7089941203594
+      ],
+      [
+        671.2917238473892,
+        963.3339941501617
+      ],
+      [
+        664.3333472311497,
+        916.8752003461123
+      ],
+      [
+        659.3333091586828,
+        949.2500685155392
+      ],
+      [
+        673.1250323355198,
+        920.8330884575844
+      ],
+      [
+        671.9999946653843,
+        957.4159048497677
+      ],
+      [
+        659.1666024178267,
+        939.5419619977474
+      ],
+      [
+        665.250001475215,
+        947.7920830249786
+      ],
+      [
+        666.7915731668472,
+        953.8331069052219
+      ],
+      [
+        655.9167522937059,
+        913.2078848779202
+      ],
+      [
+        661.75009123981,
+        895.374920219183
+      ],
+      [
+        661.9999185204506,
+        885.2910250425339
+      ],
+      [
+        664.2499938607216,
+        922.8331036865711
+      ],
+      [
+        742.3751521855593,
+        996.6669604182243
+      ],
+      [
+        736.2083997577429,
+        1022.9160543531179
+      ],
+      [
+        729.2083464562893,
+        956.7500092089176
+      ],
+      [
+        733.6251437664032,
+        966.9591672718525
+      ],
+      [
+        740.6666409224272,
+        1053.1670413911343
+      ],
+      [
+        712.2918032109737,
+        976.2500412762165
+      ],
+      [
+        703.1250279396772,
+        954.2079642415047
+      ],
+      [
+        710.8750287443399,
+        957.4999567121267
+      ],
+      [
+        704.0416821837425,
+        944.5420000702143
+      ],
+      [
+        708.3751261234283,
+        1142.8750585764647
+      ],
+      [
+        913.2500272244215,
+        1259.957905858755
+      ]
+    ]
+  },
+  "p50": {
+    "primary": [
+      541.8751388788223,
+      813.0830246955156
+    ],
+    "finalist": [
+      671.9999946653843,
+      954.2079642415047
+    ]
+  }
+}

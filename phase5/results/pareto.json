@@ -1,0 +1,49 @@
+{
+  "granite": {
+    "local_gpu": [
+      "grouped_bf16"
+    ],
+    "bytes_quality": [
+      "grouped_bf16",
+      "new_shared32_energy_single"
+    ],
+    "resident_quality": [
+      "grouped_bf16"
+    ],
+    "full_local": [
+      "fitted2",
+      "grouped_bf16",
+      "new_shared32_energy_single",
+      "rotated2",
+      "rotated_dual",
+      "shared32_cr",
+      "shared32_plain",
+      "shared32_single",
+      "wide3_cr",
+      "wide3_plain"
+    ]
+  },
+  "olmoe": {
+    "local_gpu": [
+      "grouped_bf16"
+    ],
+    "bytes_quality": [
+      "grouped_bf16",
+      "shared32_cr"
+    ],
+    "resident_quality": [
+      "grouped_bf16"
+    ],
+    "full_local": [
+      "fitted2",
+      "grouped_bf16",
+      "phase3_cr",
+      "rotated2",
+      "rotated_dual",
+      "shared32_cr",
+      "shared32_single",
+      "wide3_cr",
+      "wide3_plain"
+    ]
+  }
+}

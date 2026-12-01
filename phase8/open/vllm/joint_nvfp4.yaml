@@ -1,0 +1,13 @@
+# modelopt-schema: modelopt.recipe.config.ModelOptPTQRecipe
+imports:
+  base_disable_all: configs/ptq/units/base_disable_all
+  moe_dispatch_nvfp4: configs/ptq/units/moe_dispatch_nvfp4
+  moe_combine_nvfp4: configs/ptq/units/moe_combine_nvfp4
+metadata:
+  description: EP dispatch and combine NVFP4 quality simulation.
+quantize:
+  algorithm: max
+  quant_cfg:
+    - $import: base_disable_all
+    - $import: moe_dispatch_nvfp4
+    - $import: moe_combine_nvfp4

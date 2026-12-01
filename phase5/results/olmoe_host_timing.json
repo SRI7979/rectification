@@ -1,0 +1,124 @@
+{
+  "fitted2": {
+    "sequential complete eager forward": {
+      "batches": 1,
+      "active_or_wall_p50_ms": 127454.21124994755,
+      "active_or_wall_p95_ms": 127454.21124994755,
+      "scored_targets_per_active_or_wall_s": 3.954361296164762
+    },
+    "layer_major_active_interleaved_forward": {
+      "batches": 5,
+      "active_or_wall_p50_ms": 19629.193081520498,
+      "active_or_wall_p95_ms": 23661.59565895796,
+      "scored_targets_per_active_or_wall_s": 24.5126197830287
+    }
+  },
+  "grouped_bf16": {
+    "sequential complete eager forward": {
+      "batches": 1,
+      "active_or_wall_p50_ms": 132159.79750012048,
+      "active_or_wall_p95_ms": 132159.79750012048,
+      "scored_targets_per_active_or_wall_s": 3.8135651653033182
+    },
+    "layer_major_active_interleaved_forward": {
+      "batches": 5,
+      "active_or_wall_p50_ms": 20193.36287630722,
+      "active_or_wall_p95_ms": 24235.000157682225,
+      "scored_targets_per_active_or_wall_s": 24.13542980562871
+    }
+  },
+  "native": {
+    "sequential complete eager forward": {
+      "batches": 1,
+      "active_or_wall_p50_ms": 135864.5985829644,
+      "active_or_wall_p95_ms": 135864.5985829644,
+      "scored_targets_per_active_or_wall_s": 3.7095756014193597
+    },
+    "layer_major_active_interleaved_forward": {
+      "batches": 5,
+      "active_or_wall_p50_ms": 49321.62758382037,
+      "active_or_wall_p95_ms": 56355.275566643104,
+      "scored_targets_per_active_or_wall_s": 10.121065597769793
+    }
+  },
+  "new_int8": {
+    "layer_major_active_interleaved_forward": {
+      "batches": 6,
+      "active_or_wall_p50_ms": 21863.342208904214,
+      "active_or_wall_p95_ms": 26868.227269442286,
+      "scored_targets_per_active_or_wall_s": 21.64726397261634
+    }
+  },
+  "new_shared32_energy": {
+    "layer_major_active_interleaved_forward": {
+      "batches": 6,
+      "active_or_wall_p50_ms": 21756.102167186327,
+      "active_or_wall_p95_ms": 26425.936072831973,
+      "scored_targets_per_active_or_wall_s": 21.868855824131433
+    }
+  },
+  "phase3_cr": {
+    "layer_major_active_interleaved_forward": {
+      "batches": 6,
+      "active_or_wall_p50_ms": 20400.79275111202,
+      "active_or_wall_p95_ms": 25952.271028538235,
+      "scored_targets_per_active_or_wall_s": 22.98875221864121
+    }
+  },
+  "rotated2": {
+    "layer_major_active_interleaved_forward": {
+      "batches": 6,
+      "active_or_wall_p50_ms": 19803.11212455854,
+      "active_or_wall_p95_ms": 25997.35015630722,
+      "scored_targets_per_active_or_wall_s": 23.327560924828557
+    }
+  },
+  "rotated_dual": {
+    "layer_major_active_interleaved_forward": {
+      "batches": 6,
+      "active_or_wall_p50_ms": 21278.601791942492,
+      "active_or_wall_p95_ms": 25477.02986357035,
+      "scored_targets_per_active_or_wall_s": 22.648492550518185
+    }
+  },
+  "shared32_cr": {
+    "layer_major_active_interleaved_forward": {
+      "batches": 6,
+      "active_or_wall_p50_ms": 21574.42312373314,
+      "active_or_wall_p95_ms": 25802.601801929995,
+      "scored_targets_per_active_or_wall_s": 22.151586489638298
+    }
+  },
+  "shared32_plain": {
+    "layer_major_active_interleaved_forward": {
+      "batches": 6,
+      "active_or_wall_p50_ms": 21704.222521046177,
+      "active_or_wall_p95_ms": 26358.998509298544,
+      "scored_targets_per_active_or_wall_s": 22.059662908521517
+    }
+  },
+  "shared32_single": {
+    "layer_major_active_interleaved_forward": {
+      "batches": 6,
+      "active_or_wall_p50_ms": 21535.380230518058,
+      "active_or_wall_p95_ms": 26560.070519975852,
+      "scored_targets_per_active_or_wall_s": 22.179314329534375
+    }
+  },
+  "wide3_cr": {
+    "layer_major_active_interleaved_forward": {
+      "batches": 6,
+      "active_or_wall_p50_ms": 21013.110378291458,
+      "active_or_wall_p95_ms": 25932.824458926916,
+      "scored_targets_per_active_or_wall_s": 22.6995144949729
+    }
+  },
+  "wide3_plain": {
+    "layer_major_active_interleaved_forward": {
+      "batches": 6,
+      "active_or_wall_p50_ms": 21297.348125604913,
+      "active_or_wall_p95_ms": 26056.271112523973,
+      "scored_targets_per_active_or_wall_s": 22.46410367728213
+    }
+  }
+}

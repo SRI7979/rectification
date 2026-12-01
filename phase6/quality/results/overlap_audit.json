@@ -1,0 +1,136 @@
+{
+  "fresh_manifest": "ba1e646428d485036eb8979e2353909f6506a19ed96466dec1d84ca89ad06ef0",
+  "fresh_windows": 208,
+  "fresh_window_tokens": 64,
+  "span_lengths": [
+    32,
+    64
+  ],
+  "paired_fresh_ids_within_panel": {
+    "32": [],
+    "64": []
+  },
+  "historical_inputs": {
+    "olmoe/results/input_ids.npy": {
+      "sha256": "0cab89c1e8a682061a9cc7d335b0077f1c4e7dca04dfdb06c8b57bce193ab6f5",
+      "windows": 16,
+      "fresh_ids_sharing_a_contiguous_span": {
+        "32": [],
+        "64": []
+      }
+    },
+    "rectification_v1/results/arc_inputs.json": {
+      "sha256": "4d813eef00de7e5684a6ccf36b7b78349d3cb93d39764b77be3b09bcebcdf89d",
+      "windows": 96,
+      "fresh_ids_sharing_a_contiguous_span": {
+        "32": [],
+        "64": []
+      }
+    },
+    "rectification_v1/results/dev_inputs.json": {
+      "sha256": "e558eaf82d43ba0176281d73a8498144248882d451acbee90aa6cdab511cd4c4",
+      "windows": 12,
+      "fresh_ids_sharing_a_contiguous_span": {
+        "32": [],
+        "64": []
+      }
+    },
+    "rectification_v1/results/lambada_inputs.json": {
+      "sha256": "4de003c5e034e5f6dffa3bb12903662686957ef47b392564c582f5290144c002",
+      "windows": 48,
+      "fresh_ids_sharing_a_contiguous_span": {
+        "32": [],
+        "64": []
+      }
+    },
+    "rectification_v1/results/wiki_inputs.json": {
+      "sha256": "e159ef1ba4af07bf89d9b6c5a26bcfd8fbb875a085cb730d7140e9b6bebdd966",
+      "windows": 64,
+      "fresh_ids_sharing_a_contiguous_span": {
+        "32": [],
+        "64": []
+      }
+    },
+    "phase3/results/arc_challenge_inputs.json": {
+      "sha256": "006c2fce849259e04607765907f9c8dca7486dc4506807df0a5795e4d086aee7",
+      "windows": 48,
+      "fresh_ids_sharing_a_contiguous_span": {
+        "32": [],
+        "64": []
+      }
+    },
+    "phase3/results/lambada_inputs.json": {
+      "sha256": "9b22695571003c5833a46d49d16f1a7e323601c5e4fe36eb27d1e9651d171fce",
+      "windows": 64,
+      "fresh_ids_sharing_a_contiguous_span": {
+        "32": [],
+        "64": []
+      }
+    },
+    "phase3/results/pg19_inputs.json": {
+      "sha256": "4dadcc0b2a18d8073202fad55e8d3e0326c5c3bdddf9f1e8bec4136f29d44676",
+      "windows": 12,
+      "fresh_ids_sharing_a_contiguous_span": {
+        "32": [],
+        "64": []
+      }
+    },
+    "phase3/results/wiki_inputs.json": {
+      "sha256": "8d7bec828675a727b4bc505be0efd1b29dc7b2e1e4deb1b7f37e16b7def8fefd",
+      "windows": 14,
+      "fresh_ids_sharing_a_contiguous_span": {
+        "32": [],
+        "64": []
+      }
+    },
+    "phase4/results/fit.json": {
+      "sha256": "52bf644cf41015f43eee7040ad42f0e592407853df0e55988b980004f53cee9b",
+      "windows": 48,
+      "fresh_ids_sharing_a_contiguous_span": {
+        "32": [],
+        "64": []
+      }
+    },
+    "phase4/results/dev.json": {
+      "sha256": "b2631b1759b3844294510bac761b95a4157d8d94e1124c99f92e05270dceab6d",
+      "windows": 12,
+      "fresh_ids_sharing_a_contiguous_span": {
+        "32": [],
+        "64": []
+      }
+    },
+    "phase4/results/select.json": {
+      "sha256": "66e27e46d88a51a0cbd337a0f02c9fc00796df5127994ab054686e863a6d1330",
+      "windows": 24,
+      "fresh_ids_sharing_a_contiguous_span": {
+        "32": [],
+        "64": []
+      }
+    },
+    "phase4/results/confirm.json": {
+      "sha256": "0ca8350a2490d630e352c522ed001617ff23454d34c3ca3d3344804ffb75aa54",
+      "windows": 160,
+      "fresh_ids_sharing_a_contiguous_span": {
+        "32": [],
+        "64": []
+      }
+    },
+    "phase4/results/arc.json": {
+      "sha256": "d88681fd60358e7c4ddf3098050953e2175743e0c2a5f6db7242a42606b4de28",
+      "windows": 192,
+      "fresh_ids_sharing_a_contiguous_span": {
+        "32": [],
+        "64": []
+      }
+    },
+    "phase5/inputs/validation.json": {
+      "sha256": "af860495759c0c3e1e6b3c45a8f439866897c8437948120d4040cd6cb6015b8d",
+      "windows": 48,
+      "fresh_ids_sharing_a_contiguous_span": {
+        "32": [],
+        "64": []
+      }
+    }
+  },
+  "scope": "Exact OLMoE token strings in archived project windows. Granite uses the same source text. This audit does not estimate checkpoint pretraining overlap."
+}

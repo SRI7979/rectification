@@ -1,0 +1,25 @@
+{
+  "utc": "2026-11-29T02:47:22.100580+00:00",
+  "python": "3.12.14",
+  "platform": "macOS-26.3-arm64-arm-64bit",
+  "device": "Apple M4 CPU, four PyTorch threads",
+  "ram_bytes": 17179869184,
+  "packages": {
+    "torch": "2.7.1",
+    "numpy": "2.5.5",
+    "pyarrow": "20.0.0",
+    "transformers": "4.48.1",
+    "safetensors": "0.5.3",
+    "tokenizers": "0.21.4",
+    "requests": "2.32.5",
+    "matplotlib": "3.10.3"
+  },
+  "sha256": {
+    "analyze.py": "bbc6a7c563739b2f0ec087b855c5ba170ef1eb5bbcaa76990dec34e65e6aded0",
+    "audit.py": "51075d27dfc9c66587157eb118a82965ea581fd988731c618335f1290697af5c",
+    "test_method.py": "a85841d1e4afdc3bfd7220d43d5c2b281f2ea1f4f774c235e3ded7d87782edec",
+    "protocol.md": "5add816a757b3f2b12e6113b5a266ae20aaed3e694d6a76733287bfe31bfee1a",
+    "pilot_audit.json": "8f3cdfa4a411750fa83fa56bd3c0104a22c1bc882fd88f7f16714996e217e972"
+  },
+  "pilot_checkpoint_manifest_sha256": "551f1fddecfa99eeae93069a24bd7618112d6009c169b02304201e35b0a0d0e2"
+}

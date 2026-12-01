@@ -1,0 +1,143 @@
+{
+  "settings": {
+    "software": {
+      "protocol": {
+        "phase5/dist/dist_runner.py": "d4e2b65f19c73c19733e77255e42e4673bc3313f1ad5c753f3048bd630b83ca0",
+        "phase5/dist/shared.py": "7b354e8d4ac882b7eb7c0c3ab953a270ba677eca37e6e5787749be24dd9c5cd9",
+        "phase5/dist/verify.py": "e02d9f0cd37ab7bbaf0ececcc5115cf04082252a11f753755cc5e2579088569c",
+        "phase3/codec.py": "b82109d9db10d39bf6f3c2f151296551ab1575dea2e7b38c033554fa2d53b4f9",
+        "phase3/offset.py": "c7a8a4ccb71c8a318220e3f13dbbf916ac6771b58d9c3e8c66ef742710d0864f",
+        "phase3/results/calibrated.json": "7c9d2a998618c1d5b1c467164cffb579f6ca0484a90df4f3b8d2ee7a724239a8",
+        "phase4/wire4.py": "c3253986c6b77ac1361da4499cd967bbdcda65a892a1d4fdd0842be54ddc9dae"
+      },
+      "inference": "92b93a068d6a4b26c57edd2b83a1c84c13ec4dfee6d4370a649da7bd082176e2"
+    },
+    "ep_gate": "6a8845861617ce77a3bf2328035ef05ae1851f056b508f5d7f165b47c8e769bb",
+    "torch": "2.7.1",
+    "backend": "gloo",
+    "world": 2,
+    "model": "olmoe",
+    "checkpoint_index_sha256": "0c1713a6cd423db918a95ec64e2145444d86b19b979075f8326129401ed1cb80",
+    "checkpoint_config_sha256": "21dc57233d4664eccd9734f5d46563a3716ff88dea5be0d33483fc2df9ce1482",
+    "documents_sha256": "b2631b1759b3844294510bac761b95a4157d8d94e1124c99f92e05270dceab6d",
+    "local_ids": [
+      "wt-train-48-1569"
+    ],
+    "prompt": 8,
+    "generate": 2,
+    "batch": 1
+  },
+  "passed": true,
+  "quality": {
+    "native": {
+      "nll": 3.9895129203796387,
+      "correct": 3,
+      "tokens": 8,
+      "generated_token_ids_by_sequence": [
+        [
+          15,
+          187
+        ]
+      ]
+    },
+    "grouped_bf16": {
+      "nll": 3.9789164066314697,
+      "correct": 3,
+      "tokens": 8,
+      "ref_logit_squared_error": 7928.168276262033,
+      "logit_elements": 402432,
+      "logit_rmse": 0.14035897119394888,
+      "routing_missed_and_total": [
+        11,
+        1024
+      ],
+      "generated_token_ids_by_sequence": [
+        [
+          15,
+          187
+        ]
+      ],
+      "generated_exact_positions_vs_native": 2,
+      "local_dispatch_bytes_including_padding": 595584,
+      "local_return_bytes": 592128,
+      "local_count_exchange_bytes": 256,
+      "local_peak_ledger_bytes": 0,
+      "grouped_parity": null
+    },
+    "fitted2": {
+      "nll": 3.9332404136657715,
+      "correct": 3,
+      "tokens": 8,
+      "ref_logit_squared_error": 440271.25509253284,
+      "logit_elements": 402432,
+      "logit_rmse": 1.0459571964825047,
+      "routing_missed_and_total": [
+        52,
+        1024
+      ],
+      "generated_token_ids_by_sequence": [
+        [
+          15,
+          187
+        ]
+      ],
+      "generated_exact_positions_vs_native": 2,
+      "local_dispatch_bytes_including_padding": 595584,
+      "local_return_bytes": 112112,
+      "local_count_exchange_bytes": 256,
+      "local_peak_ledger_bytes": 0,
+      "grouped_parity": null
+    },
+    "shared32_single": {
+      "nll": 4.09953498840332,
+      "correct": 3,
+      "tokens": 8,
+      "ref_logit_squared_error": 67018.87153606018,
+      "logit_elements": 402432,
+      "logit_rmse": 0.4080865694668483,
+      "routing_missed_and_total": [
+        40,
+        1024
+      ],
+      "generated_token_ids_by_sequence": [
+        [
+          15,
+          187
+        ]
+      ],
+      "generated_exact_positions_vs_native": 2,
+      "local_dispatch_bytes_including_padding": 595584,
+      "local_return_bytes": 112112,
+      "local_count_exchange_bytes": 256,
+      "local_peak_ledger_bytes": 16896,
+      "grouped_parity": null
+    },
+    "fp32_residual": {
+      "nll": 3.9789164066314697,
+      "correct": 3,
+      "tokens": 8,
+      "ref_logit_squared_error": 7928.168276262033,
+      "logit_elements": 402432,
+      "logit_rmse": 0.14035897119394888,
+      "routing_missed_and_total": [
+        11,
+        1024
+      ],
+      "generated_token_ids_by_sequence": [
+        [
+          15,
+          187
+        ]
+      ],
+      "generated_exact_positions_vs_native": 2,
+      "local_dispatch_bytes_including_padding": 595584,
+      "local_return_bytes": 1181952,
+      "local_count_exchange_bytes": 256,
+      "local_peak_ledger_bytes": 0,
+      "grouped_parity": true
+    }
+  },
+  "measurement": {},
+  "aggregate_token_counts_for_timing": 2,
+  "scope": "Complete live eager HF model, one request shard per rank, fixed-length greedy decode with KV cache."
+}

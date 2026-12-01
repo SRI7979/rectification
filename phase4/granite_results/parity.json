@@ -1,0 +1,80 @@
+{
+  "model": "d91cbed802d85eb1b32374623331f6ab2b37403a",
+  "torch": "2.7.1",
+  "transformers": "4.48.1",
+  "attention": "eager",
+  "parameter_count": 1334625280,
+  "samples": [
+    {
+      "prompt": "The small boat returned to the harbor just before sunset.",
+      "ids": [
+        1318,
+        5532,
+        2959,
+        269,
+        4717,
+        372,
+        322,
+        420,
+        47555,
+        2258,
+        2670,
+        15323,
+        470,
+        32
+      ],
+      "logit_sha256": "7dfe6c6b6e16bba9786b233ac94c183b243d93208aa5e81b34f0909e46e0a95a",
+      "native_logit_dtype": "torch.bfloat16",
+      "logit_max_error": 0,
+      "router_max_error": 0,
+      "gate_max_error": 0,
+      "top8_mismatches": 0,
+      "route_gate_router_sha256": [
+        "972f7a19695a10181163dfeae40ef0a3fa66073f20dd29f864c4db692bb73fa3",
+        "3dbdc2278904e4e1c1329acd1162dd6faeab6bc5d04d3ceb628548548981fe8b",
+        "65c8a0fedbe422af27329cc18dfa6c0ae5cc0195919846cebdc389e66e1d6ff7"
+      ]
+    },
+    {
+      "prompt": "Summer rain fell for hours. By morning, the creek was full, and the path had disappeared.",
+      "ids": [
+        4934,
+        2302,
+        36987,
+        296,
+        1030,
+        436,
+        11632,
+        32,
+        4517,
+        33768,
+        30,
+        322,
+        281,
+        35324,
+        1597,
+        3536,
+        30,
+        461,
+        322,
+        1519,
+        5054,
+        1214,
+        26195,
+        1941,
+        32
+      ],
+      "logit_sha256": "bf0de0432b175d2859062128a9d0ae3d9451635e632a236c1ddb185a3ba4d65d",
+      "native_logit_dtype": "torch.bfloat16",
+      "logit_max_error": 0,
+      "router_max_error": 0,
+      "gate_max_error": 0,
+      "top8_mismatches": 0,
+      "route_gate_router_sha256": [
+        "bb9c153f1a211cbc260a497c683930ba6f19a4c5280e27385cf80c50357b9fd8",
+        "e7c5c853380a6e1fd66217529c5fdd884762348590a1bacb4c4fe9738c14a470",
+        "757d147a1850543d0ca344192826fb1d4722ecc020216d5d5af4db2a87a86a5b"
+      ]
+    }
+  ]
+}

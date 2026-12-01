@@ -1,0 +1,494 @@
+{
+  "layer": 14,
+  "source_sha256": "e558eaf82d43ba0176281d73a8498144248882d451acbee90aa6cdab511cd4c4",
+  "evaluation_dev_ids": [
+    "58752",
+    "63072"
+  ],
+  "length": 16,
+  "messages": 150,
+  "seconds": 46.645741999847814,
+  "interpretation": "Post-hoc development-only oracle trust-region diagnostic; impacts all senders jointly; each suffix reroutes.",
+  "arms": {
+    "nearest": {
+      "nll": [
+        3.607637797964253,
+        5.475873708625705
+      ],
+      "accuracy": [
+        0.46666666865348816,
+        0.2666666805744171
+      ],
+      "logit_rmse": [
+        0.45363545417785645,
+        0.400002121925354
+      ],
+      "next_route_changes": [
+        3,
+        4
+      ],
+      "suffix_route_changes": [
+        3,
+        4
+      ],
+      "next_router_logit_rmse": 0.1457243263721466,
+      "current_margin_vs_next_router_rmse_spearman": 0.34867095947265625,
+      "teacher_kl": [
+        0.04790456190003511,
+        0.05339321788821726
+      ],
+      "flips": 0,
+      "batched_control_bitwise_parity": true
+    },
+    "teacher_1": {
+      "nll": [
+        4.270320169024536,
+        5.719071557216584
+      ],
+      "accuracy": [
+        0.4000000059604645,
+        0.2666666805744171
+      ],
+      "logit_rmse": [
+        0.7555199265480042,
+        0.8714343905448914
+      ],
+      "next_route_changes": [
+        5,
+        4
+      ],
+      "suffix_route_changes": [
+        5,
+        4
+      ],
+      "next_router_logit_rmse": 0.32340115308761597,
+      "current_margin_vs_next_router_rmse_spearman": 0.3690192401409149,
+      "teacher_kl": [
+        0.36642810612166604,
+        0.2542056580826642
+      ],
+      "flips": 143,
+      "batched_control_bitwise_parity": true
+    },
+    "teacher_4": {
+      "nll": [
+        4.313568349452252,
+        5.643448832058408
+      ],
+      "accuracy": [
+        0.4000000059604645,
+        0.2666666805744171
+      ],
+      "logit_rmse": [
+        0.9067541360855103,
+        0.8214079141616821
+      ],
+      "next_route_changes": [
+        4,
+        5
+      ],
+      "suffix_route_changes": [
+        4,
+        5
+      ],
+      "next_router_logit_rmse": 0.3231944143772125,
+      "current_margin_vs_next_router_rmse_spearman": 0.2742438018321991,
+      "teacher_kl": [
+        0.4229774109766951,
+        0.26361786819327
+      ],
+      "flips": 572,
+      "batched_control_bitwise_parity": true
+    },
+    "teacher_16": {
+      "nll": [
+        4.497284733461339,
+        5.637516063139322
+      ],
+      "accuracy": [
+        0.4000000059604645,
+        0.20000000298023224
+      ],
+      "logit_rmse": [
+        1.0182158946990967,
+        0.7354749441146851
+      ],
+      "next_route_changes": [
+        6,
+        6
+      ],
+      "suffix_route_changes": [
+        6,
+        6
+      ],
+      "next_router_logit_rmse": 0.3815435767173767,
+      "current_margin_vs_next_router_rmse_spearman": 0.2053162157535553,
+      "teacher_kl": [
+        0.5251830133220802,
+        0.19155707852199005
+      ],
+      "flips": 2288,
+      "batched_control_bitwise_parity": true
+    },
+    "teacher_block": {
+      "nll": [
+        4.613200789749303,
+        5.923805358582105
+      ],
+      "accuracy": [
+        0.4000000059604645,
+        0.20000000298023224
+      ],
+      "logit_rmse": [
+        0.8765973448753357,
+        0.6943656206130981
+      ],
+      "next_route_changes": [
+        7,
+        5
+      ],
+      "suffix_route_changes": [
+        7,
+        5
+      ],
+      "next_router_logit_rmse": 0.34688273072242737,
+      "current_margin_vs_next_router_rmse_spearman": 0.12447294592857361,
+      "teacher_kl": [
+        0.6990441032364937,
+        0.36823633162760394
+      ],
+      "flips": 9152,
+      "batched_control_bitwise_parity": true
+    },
+    "router_1": {
+      "nll": [
+        4.00767332530348,
+        5.709000247068989
+      ],
+      "accuracy": [
+        0.4000000059604645,
+        0.2666666805744171
+      ],
+      "logit_rmse": [
+        0.8799790143966675,
+        0.8711827397346497
+      ],
+      "next_route_changes": [
+        3,
+        4
+      ],
+      "suffix_route_changes": [
+        3,
+        4
+      ],
+      "next_router_logit_rmse": 0.24116107821464539,
+      "current_margin_vs_next_router_rmse_spearman": 0.30944088101387024,
+      "teacher_kl": [
+        0.32023018437138895,
+        0.25645439147162274
+      ],
+      "flips": 150,
+      "batched_control_bitwise_parity": true
+    },
+    "router_4": {
+      "nll": [
+        4.276198370297448,
+        5.6484521692198975
+      ],
+      "accuracy": [
+        0.4000000059604645,
+        0.2666666805744171
+      ],
+      "logit_rmse": [
+        1.0173972845077515,
+        0.8354244232177734
+      ],
+      "next_route_changes": [
+        8,
+        2
+      ],
+      "suffix_route_changes": [
+        8,
+        2
+      ],
+      "next_router_logit_rmse": 0.3764478266239166,
+      "current_margin_vs_next_router_rmse_spearman": 0.22731436789035797,
+      "teacher_kl": [
+        0.4228646732344423,
+        0.24862045646272488
+      ],
+      "flips": 600,
+      "batched_control_bitwise_parity": true
+    },
+    "router_16": {
+      "nll": [
+        4.080377068235774,
+        5.721465580587962
+      ],
+      "accuracy": [
+        0.4000000059604645,
+        0.2666666805744171
+      ],
+      "logit_rmse": [
+        0.8777362704277039,
+        0.9725337028503418
+      ],
+      "next_route_changes": [
+        9,
+        6
+      ],
+      "suffix_route_changes": [
+        9,
+        6
+      ],
+      "next_router_logit_rmse": 0.4212912619113922,
+      "current_margin_vs_next_router_rmse_spearman": 0.2606782615184784,
+      "teacher_kl": [
+        0.3444763157946523,
+        0.34518280284199626
+      ],
+      "flips": 2400,
+      "batched_control_bitwise_parity": true
+    },
+    "router_block": {
+      "nll": [
+        4.067770811470241,
+        5.573366740507098
+      ],
+      "accuracy": [
+        0.4000000059604645,
+        0.2666666805744171
+      ],
+      "logit_rmse": [
+        0.9513962268829346,
+        0.6460338234901428
+      ],
+      "next_route_changes": [
+        7,
+        10
+      ],
+      "suffix_route_changes": [
+        7,
+        10
+      ],
+      "next_router_logit_rmse": 0.6210877299308777,
+      "current_margin_vs_next_router_rmse_spearman": 0.20000000298023224,
+      "teacher_kl": [
+        0.35754257785455407,
+        0.12662974475292324
+      ],
+      "flips": 9600,
+      "batched_control_bitwise_parity": true
+    },
+    "label_1": {
+      "nll": [
+        3.976453353009313,
+        5.653837684844196
+      ],
+      "accuracy": [
+        0.46666666865348816,
+        0.2666666805744171
+      ],
+      "logit_rmse": [
+        0.8504098653793335,
+        1.0736290216445923
+      ],
+      "next_route_changes": [
+        4,
+        4
+      ],
+      "suffix_route_changes": [
+        4,
+        4
+      ],
+      "next_router_logit_rmse": 0.30857202410697937,
+      "current_margin_vs_next_router_rmse_spearman": 0.3492209017276764,
+      "teacher_kl": [
+        0.3990671680753732,
+        0.4238780043139946
+      ],
+      "flips": 143,
+      "batched_control_bitwise_parity": true
+    },
+    "label_4": {
+      "nll": [
+        3.8330997137630636,
+        5.359462135419813
+      ],
+      "accuracy": [
+        0.5333333611488342,
+        0.2666666805744171
+      ],
+      "logit_rmse": [
+        1.0048937797546387,
+        1.2156997919082642
+      ],
+      "next_route_changes": [
+        5,
+        6
+      ],
+      "suffix_route_changes": [
+        5,
+        6
+      ],
+      "next_router_logit_rmse": 0.37848788499832153,
+      "current_margin_vs_next_router_rmse_spearman": 0.08945921063423157,
+      "teacher_kl": [
+        0.5229917731257013,
+        0.5102881618293241
+      ],
+      "flips": 572,
+      "batched_control_bitwise_parity": true
+    },
+    "label_16": {
+      "nll": [
+        3.0165095265403408,
+        4.496670399162734
+      ],
+      "accuracy": [
+        0.5333333611488342,
+        0.2666666805744171
+      ],
+      "logit_rmse": [
+        0.916649580001831,
+        1.0374550819396973
+      ],
+      "next_route_changes": [
+        7,
+        7
+      ],
+      "suffix_route_changes": [
+        7,
+        7
+      ],
+      "next_router_logit_rmse": 0.38055142760276794,
+      "current_margin_vs_next_router_rmse_spearman": 0.14922088384628296,
+      "teacher_kl": [
+        0.48722069388260236,
+        0.4206370616956392
+      ],
+      "flips": 2288,
+      "batched_control_bitwise_parity": true
+    },
+    "label_block": {
+      "nll": [
+        2.1142711686247337,
+        3.148796551211403
+      ],
+      "accuracy": [
+        0.5333333611488342,
+        0.46666666865348816
+      ],
+      "logit_rmse": [
+        0.9803492426872253,
+        0.9790429472923279
+      ],
+      "next_route_changes": [
+        9,
+        5
+      ],
+      "suffix_route_changes": [
+        9,
+        5
+      ],
+      "next_router_logit_rmse": 0.32251784205436707,
+      "current_margin_vs_next_router_rmse_spearman": 0.08982584625482559,
+      "teacher_kl": [
+        0.8488354377373416,
+        0.5499803077325723
+      ],
+      "flips": 9152,
+      "batched_control_bitwise_parity": true
+    },
+    "random_1": {
+      "nll": [
+        3.6024715783357397,
+        5.485549677530358
+      ],
+      "accuracy": [
+        0.46666666865348816,
+        0.2666666805744171
+      ],
+      "logit_rmse": [
+        0.4547472596168518,
+        0.40416648983955383
+      ],
+      "next_route_changes": [
+        4,
+        4
+      ],
+      "suffix_route_changes": [
+        4,
+        4
+      ],
+      "next_router_logit_rmse": 0.14611773192882538,
+      "current_margin_vs_next_router_rmse_spearman": 0.32337304949760437,
+      "teacher_kl": [
+        0.04880611154696934,
+        0.0539369703367693
+      ],
+      "flips": 143,
+      "batched_control_bitwise_parity": true
+    },
+    "random_4": {
+      "nll": [
+        3.5858624333718385,
+        5.485171274312223
+      ],
+      "accuracy": [
+        0.46666666865348816,
+        0.2666666805744171
+      ],
+      "logit_rmse": [
+        0.4521712362766266,
+        0.40383636951446533
+      ],
+      "next_route_changes": [
+        4,
+        4
+      ],
+      "suffix_route_changes": [
+        4,
+        4
+      ],
+      "next_router_logit_rmse": 0.14621374011039734,
+      "current_margin_vs_next_router_rmse_spearman": 0.3099908232688904,
+      "teacher_kl": [
+        0.04937117390422287,
+        0.053848570254679644
+      ],
+      "flips": 572,
+      "batched_control_bitwise_parity": true
+    },
+    "random_16": {
+      "nll": [
+        3.5780502424650367,
+        5.742511187142407
+      ],
+      "accuracy": [
+        0.46666666865348816,
+        0.2666666805744171
+      ],
+      "logit_rmse": [
+        0.5016682147979736,
+        0.9240642189979553
+      ],
+      "next_route_changes": [
+        3,
+        4
+      ],
+      "suffix_route_changes": [
+        3,
+        4
+      ],
+      "next_router_logit_rmse": 0.18803349137306213,
+      "current_margin_vs_next_router_rmse_spearman": 0.31695690751075745,
+      "teacher_kl": [
+        0.06501871401321857,
+        0.2936538704236747
+      ],
+      "flips": 2288,
+      "batched_control_bitwise_parity": true
+    }
+  }
+}

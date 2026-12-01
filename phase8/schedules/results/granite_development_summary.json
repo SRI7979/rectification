@@ -1,0 +1,211 @@
+{
+  "primary": "fp8_fp8",
+  "activation": {
+    "S1": [
+      16,
+      23
+    ],
+    "S2": [
+      16,
+      23
+    ],
+    "R1": []
+  },
+  "all_shared_nll": 2.9909712288128008,
+  "ordinary_nll": 3.0148131333438166,
+  "entropy": {
+    "ordinary_fit": {
+      "messages": 11490,
+      "symbols": 11765760,
+      "dispatch": 12181689,
+      "return_fitted_fixedwidth": 6802080,
+      "rans_return": 6682776,
+      "rans_total": 18864465,
+      "fixedwidth_total": 18983769,
+      "amortized_total": 18735441,
+      "roundtrip_verified_symbols": 11765760,
+      "return_error_sse": 11744.963755384368,
+      "innovation_sse": 882734.4189501571,
+      "entropy_bits": 3.760646853484991,
+      "fitted_crossentropy_bits": 3.7608751639574467,
+      "rans_fraction_saved": 0.0062845265342198475,
+      "amortized_fraction_saved": 0.013081069412507085,
+      "fields": {
+        "header": 183840,
+        "length": 45960,
+        "state": 45960,
+        "renormalization": 5525433,
+        "padding": 17199,
+        "group_parameters": 735360,
+        "table": 129024
+      },
+      "conditional_relative_return_distortion": 0.01330520653012799,
+      "passes_packet_gate": false
+    },
+    "predict_fit": {
+      "messages": 11490,
+      "symbols": 11765760,
+      "dispatch": 12181689,
+      "return_fitted_fixedwidth": 6802080,
+      "rans_return": 6669144,
+      "rans_total": 18850833,
+      "fixedwidth_total": 18983769,
+      "amortized_total": 18721809,
+      "roundtrip_verified_symbols": 11765760,
+      "return_error_sse": 4819.869796111147,
+      "innovation_sse": 575120.9857513616,
+      "entropy_bits": 3.7514030001021914,
+      "fitted_crossentropy_bits": 3.751562768853296,
+      "rans_fraction_saved": 0.007002613653800727,
+      "amortized_fraction_saved": 0.013799156532087964,
+      "fields": {
+        "header": 183840,
+        "length": 45960,
+        "state": 45960,
+        "renormalization": 5511710,
+        "padding": 17290,
+        "group_parameters": 735360,
+        "table": 129024
+      },
+      "conditional_relative_return_distortion": 0.008380618888066259,
+      "passes_packet_gate": false
+    },
+    "ordinary_fixed": {
+      "messages": 11490,
+      "symbols": 11765760,
+      "dispatch": 12181689,
+      "return_fitted_fixedwidth": 6802080,
+      "rans_return": 3756132,
+      "rans_total": 15937821,
+      "fixedwidth_total": 18983769,
+      "amortized_total": 15792669,
+      "roundtrip_verified_symbols": 11765760,
+      "return_error_sse": 143636.52638311023,
+      "innovation_sse": 882734.4189501571,
+      "entropy_bits": 2.2568235535896872,
+      "fitted_crossentropy_bits": 2.2600151543301954,
+      "rans_fraction_saved": 0.16045011925714014,
+      "amortized_fraction_saved": 0.16809622999521323,
+      "fields": {
+        "header": 183840,
+        "length": 45960,
+        "state": 45960,
+        "renormalization": 3318077,
+        "padding": 17143,
+        "group_parameters": 0,
+        "table": 145152
+      },
+      "conditional_relative_return_distortion": 0.16271771361757736,
+      "clipped_fraction": 0.003387541476283725,
+      "passes_packet_gate": true
+    },
+    "predict_fixed": {
+      "messages": 11490,
+      "symbols": 11765760,
+      "dispatch": 12181689,
+      "return_fitted_fixedwidth": 6802080,
+      "rans_return": 3898740,
+      "rans_total": 16080429,
+      "fixedwidth_total": 18983769,
+      "amortized_total": 15935277,
+      "roundtrip_verified_symbols": 11765760,
+      "return_error_sse": 49126.17041024327,
+      "innovation_sse": 575120.9857513616,
+      "entropy_bits": 2.353861006550657,
+      "fitted_crossentropy_bits": 2.3569020891997416,
+      "rans_fraction_saved": 0.15293801773504512,
+      "amortized_fraction_saved": 0.16058412847311831,
+      "fields": {
+        "header": 183840,
+        "length": 45960,
+        "state": 45960,
+        "renormalization": 3460538,
+        "padding": 17290,
+        "group_parameters": 0,
+        "table": 145152
+      },
+      "conditional_relative_return_distortion": 0.08541884512536581,
+      "clipped_fraction": 0.004590778666231506,
+      "passes_packet_gate": true
+    }
+  },
+  "live": {
+    "E2": {
+      "articles": 12,
+      "targets": 709,
+      "nll": 3.798036846645932,
+      "accuracy": 0.38645980253878703,
+      "dispatch_bytes": 91322760,
+      "return_bytes": 28868724,
+      "bytes_vs_primary": 0.6590791520544442
+    },
+    "A1": {
+      "articles": 12,
+      "targets": 709,
+      "nll": 2.981908149809145,
+      "accuracy": 0.44428772919605075,
+      "dispatch_bytes": 91406301,
+      "return_bytes": 70664624,
+      "bytes_vs_primary": 0.8887282548377506
+    },
+    "A2": {
+      "articles": 12,
+      "targets": 709,
+      "nll": 2.9963790383297595,
+      "accuracy": 0.4414668547249647,
+      "dispatch_bytes": 88048335,
+      "return_bytes": 73923104,
+      "bytes_vs_primary": 0.888182715783409
+    },
+    "A3": {
+      "articles": 12,
+      "targets": 709,
+      "nll": 2.998780616574174,
+      "accuracy": 0.43582510578279265,
+      "dispatch_bytes": 86308687,
+      "return_bytes": 62424784,
+      "bytes_vs_primary": 0.8155913105190904
+    },
+    "S1": {
+      "articles": 12,
+      "targets": 709,
+      "nll": 3.0072789021997157,
+      "accuracy": 0.44287729196050774,
+      "dispatch_bytes": 88025152,
+      "return_bytes": 73928720,
+      "compute": {
+        "actual_active_groups": 86174,
+        "actual_active_slots": 121056,
+        "shared_groups": 7200,
+        "shared_slots": 10119,
+        "dense_shared_macs_at_own_routes": 11542921216,
+        "actual_shared_macs": 964442112,
+        "shared_matrix_macs_removed": 0.9164473105245527,
+        "layer_fraction_removed": 0.9166666666666666
+      },
+      "bytes_vs_primary": 0.8880863858016264
+    },
+    "S2": {
+      "articles": 12,
+      "targets": 709,
+      "nll": 2.9950485901733614,
+      "accuracy": 0.44851904090267986,
+      "dispatch_bytes": 91344912,
+      "return_bytes": 51004944,
+      "compute": {
+        "actual_active_groups": 86157,
+        "actual_active_slots": 121040,
+        "shared_groups": 7214,
+        "shared_slots": 10105,
+        "dense_shared_macs_at_own_routes": 11540660224,
+        "actual_shared_macs": 966248448,
+        "shared_matrix_macs_removed": 0.9162744219788582,
+        "layer_fraction_removed": 0.9166666666666666
+      },
+      "bytes_vs_primary": 0.7805862717158251,
+      "same_geometry_nll_gain_retained": 0.8289834037689201
+    }
+  },
+  "route_only_alias": "A2",
+  "route_only_unique": false
+}

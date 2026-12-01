@@ -1,0 +1,1 @@
+{"roles":{"mean_except_layer5":[0,1,2,3,4,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23],"mean_only_layer5":[5]},"base":"Stateless 2-bit fitted codec. Same weights and scales. Layer indices zero-based.","scope":"post-hoc after a development routing jump and fit-only mean outlier. No candidate selection, no confirmation."}

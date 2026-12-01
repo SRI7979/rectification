@@ -1,0 +1,53 @@
+{
+  "source": "pmset -g log; Sleep, DarkWake and Wake transition entries within inclusive command-launch to completion windows",
+  "timezone": "America/New_York",
+  "windows": [
+    {
+      "report": "live_joint_granite_gloo.json",
+      "sha256": "8b0ca37500d6ba1ed53a18c7d03a73cae820286bc49d2de8c5b30eb06d054a67",
+      "local_start": "2026-11-29 23:06:31",
+      "local_stop": "2026-11-29 23:08:38",
+      "assertion": null,
+      "transitions": [
+        {
+          "local": "2026-11-29 23:06:41",
+          "offset": "-0500",
+          "event": "Sleep"
+        },
+        {
+          "local": "2026-11-29 23:06:51",
+          "offset": "-0500",
+          "event": "DarkWake"
+        },
+        {
+          "local": "2026-11-29 23:06:57",
+          "offset": "-0500",
+          "event": "Sleep"
+        },
+        {
+          "local": "2026-11-29 23:07:01",
+          "offset": "-0500",
+          "event": "DarkWake"
+        },
+        {
+          "local": "2026-11-29 23:07:08",
+          "offset": "-0500",
+          "event": "Sleep"
+        },
+        {
+          "local": "2026-11-29 23:08:38",
+          "offset": "-0500",
+          "event": "DarkWake"
+        }
+      ]
+    },
+    {
+      "report": "live_joint_granite_gloo_awake.json",
+      "sha256": "5239d9eb46cf848ae7ab0864eb8c36ce58a3dd2e38d15611534bc35ffada132f",
+      "local_start": "2026-11-30 07:35:41",
+      "local_stop": "2026-11-30 07:35:57",
+      "assertion": "caffeinate -i / PreventUserIdleSystemSleep",
+      "transitions": []
+    }
+  ]
+}

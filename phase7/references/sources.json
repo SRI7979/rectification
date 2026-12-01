@@ -1,0 +1,310 @@
+{
+  "echo": {
+    "title": "Echo: Error-Compensated 4-Bit Tensor-Parallel Communication for LLM Training and Inference",
+    "authors_family_first": [
+      "Xie, Xingyu",
+      "Xie, Xiaoyong",
+      "Lin, Zhouchen",
+      "Toh, Kim-Chuan"
+    ],
+    "url": "https://arxiv.org/abs/2610.14277v1",
+    "arxiv_id": "2610.14277",
+    "online_date": "2026/10/09",
+    "date": "2026/10/09",
+    "journal_title": "arXiv preprint"
+  },
+  "echomoe": {
+    "title": "Communicate the Change: Efficient Expert Parallelism via Activation Compression",
+    "authors_family_first": [
+      "Liu, Fengyuan",
+      "Gala, Jay",
+      "Reddy, Siva",
+      "Bahdanau, Dzmitry"
+    ],
+    "url": "https://arxiv.org/abs/2611.22215v1",
+    "arxiv_id": "2611.22215",
+    "online_date": "2026/11/17",
+    "date": "2026/11/17",
+    "journal_title": "arXiv preprint"
+  },
+  "deepep": {
+    "title": "DeepEP",
+    "author_organization": "deepseek-ai",
+    "repository": "deepseek-ai/DeepEP",
+    "venue": "GitHub software revision",
+    "url": "https://github.com/deepseek-ai/DeepEP/commit/091d508330867de3e77c00c2c1afda14bb6e1219",
+    "revision": "091d508330867de3e77c00c2c1afda14bb6e1219",
+    "committed_at": "2026-11-27T09:01:24Z",
+    "metadata_url": "https://api.github.com/repos/deepseek-ai/DeepEP/commits/091d508330867de3e77c00c2c1afda14bb6e1219"
+  },
+  "fp8_flow": {
+    "title": "FP8-Flow-MoE: A Casting-Free FP8 Recipe without Double Quantization Error",
+    "authors_family_first": [
+      "Wang, Fengjuan",
+      "Su, Zhiyi",
+      "Hu, Xingzhu",
+      "Wang, Cheng",
+      "Sun, Mou"
+    ],
+    "url": "https://proceedings.mlsys.org/paper_files/paper/2026/hash/9cb295d4dce6db99f01e0dd512e46ba0-Abstract-Conference.html",
+    "journal_title": "Proceedings of Machine Learning and Systems",
+    "volume": "8",
+    "firstpage": "962",
+    "lastpage": "974",
+    "publication_date": "2026-05-18"
+  },
+  "exflow": {
+    "title": "Exploiting Inter-Layer Expert Affinity for Accelerating Mixture-of-Experts Model Inference",
+    "authors_family_first": [
+      "Yao, Jinghan",
+      "Anthony, Quentin",
+      "Shafi, Aamir",
+      "Subramoni, Hari",
+      "DK Panda, Dhabaleswar K."
+    ],
+    "journal_title": "2024 IEEE International Parallel and Distributed Processing Symposium (IPDPS)",
+    "publication_date": "2024-5-27",
+    "doi": "10.1109/ipdps57955.2024.00086",
+    "url": "https://doi.org/10.1109/IPDPS57955.2024.00086",
+    "metadata_url": "https://api.crossref.org/works/10.1109/IPDPS57955.2024.00086",
+    "page": "915-925",
+    "arxiv_version": {
+      "title": "Exploiting Inter-Layer Expert Affinity for Accelerating Mixture-of-Experts Model Inference",
+      "authors_family_first": [
+        "Yao, Jinghan",
+        "Anthony, Quentin",
+        "Shafi, Aamir",
+        "Subramoni, Hari",
+        "K., Dhabaleswar",
+        "Panda"
+      ],
+      "url": "https://arxiv.org/abs/2401.08383v2",
+      "arxiv_id": "2401.08383",
+      "online_date": "2024/01/17",
+      "date": "2024/01/16",
+      "journal_title": "arXiv preprint"
+    }
+  },
+  "aq_sgd": {
+    "title": "Fine-tuning Language Models over Slow Networks using Activation Quantization with Guarantees",
+    "authors_family_first": [
+      "WANG, Jue",
+      "Yuan, Binhang",
+      "Rimanic, Luka",
+      "He, Yongjun",
+      "Dao, Tri",
+      "Chen, Beidi",
+      "Ré, Christopher",
+      "Zhang, Ce"
+    ],
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2022/hash/7a43b8eb92cd5f652b78eeee3fb6f910-Abstract-Conference.html",
+    "journal_title": "Advances in Neural Information Processing Systems",
+    "volume": "35",
+    "doi": "10.52202/068431-1397",
+    "firstpage": "19215",
+    "lastpage": "19230",
+    "publication_date": "2022-12-06"
+  },
+  "ac_sgd": {
+    "title": "Fine-tuning Language Models over Slow Networks using Activation Compression with Guarantees",
+    "authors_family_first": [
+      "Wang, Jue",
+      "Yuan, Binhang",
+      "Rimanic, Luka",
+      "He, Yongjun",
+      "Dao, Tri",
+      "Chen, Beidi",
+      "Re, Christopher",
+      "Zhang, Ce"
+    ],
+    "url": "https://arxiv.org/abs/2206.01299v3",
+    "arxiv_id": "2206.01299",
+    "online_date": "2023/03/06",
+    "date": "2022/06/02",
+    "journal_title": "arXiv preprint"
+  },
+  "nvidia_pr": {
+    "title": "Add fake quantization of MoE expert-parallel dispatch and combine for vLLM",
+    "author_account": "sychen52",
+    "repository": "NVIDIA/Model-Optimizer",
+    "url": "https://github.com/NVIDIA/Model-Optimizer/pull/2660",
+    "venue": "GitHub pull request",
+    "number": 2660,
+    "revision": "24d69646c08f8dcb78d24dab5f8f3ab312c66b0b",
+    "merged_at": "2026-10-09T20:01:40Z",
+    "metadata_url": "https://api.github.com/repos/NVIDIA/Model-Optimizer/pulls/2660"
+  },
+  "quarot": {
+    "title": "QuaRot: Outlier-Free 4-Bit Inference in Rotated LLMs",
+    "authors_family_first": [
+      "Ashkboos, Saleh",
+      "Mohtashami, Amirkeivan",
+      "Croci, Maximilian L.",
+      "Li, Bo",
+      "Cameron, Pashmina",
+      "Jaggi, Martin",
+      "Alistarh, Dan",
+      "Hoefler, Torsten",
+      "Hensman, James"
+    ],
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/b5b939436789f76f08b9d0da5e81af7c-Abstract-Conference.html",
+    "journal_title": "Advances in Neural Information Processing Systems",
+    "volume": "37",
+    "doi": "10.52202/079017-3180",
+    "firstpage": "100213",
+    "lastpage": "100240",
+    "publication_date": "2024-12-16"
+  },
+  "wyner_ziv": {
+    "title": "The rate-distortion function for source coding with side information at the decoder",
+    "authors_family_first": [
+      "Wyner, A.",
+      "Ziv, J."
+    ],
+    "journal_title": "IEEE Transactions on Information Theory",
+    "publication_date": "1976-1",
+    "doi": "10.1109/tit.1976.1055508",
+    "url": "https://doi.org/10.1109/TIT.1976.1055508",
+    "metadata_url": "https://api.crossref.org/works/10.1109/TIT.1976.1055508",
+    "volume": "22",
+    "issue": "1",
+    "page": "1-10"
+  },
+  "neural_wz": {
+    "title": "Neural Distributed Compressor Discovers Binning",
+    "authors_family_first": [
+      "Ozyilkan, Ezgi",
+      "Ballé, Jona",
+      "Erkip, Elza"
+    ],
+    "journal_title": "IEEE Journal on Selected Areas in Information Theory",
+    "publication_date": "2024",
+    "doi": "10.1109/jsait.2024.3393429",
+    "url": "https://doi.org/10.1109/JSAIT.2024.3393429",
+    "metadata_url": "https://api.crossref.org/works/10.1109/JSAIT.2024.3393429",
+    "volume": "5",
+    "page": "246-260",
+    "arxiv_version": {
+      "title": "Neural Distributed Compressor Discovers Binning",
+      "authors_family_first": [
+        "Ozyilkan, Ezgi",
+        "Ballé, Johannes",
+        "Erkip, Elza"
+      ],
+      "url": "https://arxiv.org/abs/2310.16961v1",
+      "doi": "10.1109/JSAIT.2024.3393429",
+      "arxiv_id": "2310.16961",
+      "online_date": "2023/10/25",
+      "date": "2023/10/25",
+      "journal_title": "arXiv preprint"
+    }
+  },
+  "flux_paper": {
+    "title": "FLUX: Fast Software-based Communication Overlap On GPUs Through Kernel Fusion",
+    "authors_family_first": [
+      "Chang, Li-Wen",
+      "Bao, Wenlei",
+      "Hou, Qi",
+      "Jiang, Chengquan",
+      "Zheng, Ningxin",
+      "Zhong, Yinmin",
+      "Zhang, Xuanrun",
+      "Song, Zuquan",
+      "Yao, Chengji",
+      "Jiang, Ziheng",
+      "Lin, Haibin",
+      "Jin, Xin",
+      "Liu, Xin"
+    ],
+    "url": "https://arxiv.org/abs/2406.06858v5",
+    "arxiv_id": "2406.06858",
+    "online_date": "2024/10/23",
+    "date": "2024/06/11",
+    "journal_title": "arXiv preprint"
+  },
+  "flux_software": {
+    "title": "flux",
+    "author_organization": "bytedance",
+    "repository": "bytedance/flux",
+    "venue": "GitHub software revision",
+    "url": "https://github.com/bytedance/flux/commit/19831ca2d820e3e782ed1d15d8b52d0898b78b26",
+    "revision": "19831ca2d820e3e782ed1d15d8b52d0898b78b26",
+    "committed_at": "2025-08-28T06:26:38Z",
+    "metadata_url": "https://api.github.com/repos/bytedance/flux/commits/19831ca2d820e3e782ed1d15d8b52d0898b78b26"
+  },
+  "comet": {
+    "title": "COMET: Fine-grained Computation-communication Overlapping for Mixture-of-Experts",
+    "authors_family_first": [
+      "Zhang, Shulai",
+      "Zheng, Ningxin",
+      "Lin, Haibin",
+      "Jiang, Ziheng",
+      "Bao, Wenlei",
+      "Jiang, Chengquan",
+      "Hou, Qi",
+      "Cui, Weihao",
+      "Zheng, Size",
+      "Chang, Li-Wen",
+      "Chen, Quan",
+      "Liu, Xin"
+    ],
+    "url": "https://proceedings.mlsys.org/paper_files/paper/2025/hash/e27ea0cd50b798ff8942caf9203f0992-Abstract-Conference.html",
+    "journal_title": "Proceedings of Machine Learning and Systems",
+    "volume": "7",
+    "publication_date": "2025-05-12"
+  },
+  "lsh_moe": {
+    "title": "LSH-MoE: Communication-efficient MoE Training via Locality-Sensitive Hashing",
+    "authors_family_first": [
+      "Nie, Xiaonan",
+      "Liu, Qibin",
+      "Fu, Fangcheng",
+      "Zhu, Shenhan",
+      "Miao, Xupeng",
+      "Li, Xiaoyang",
+      "Zhang, Yang",
+      "Liu, Shouda",
+      "Cui, Bin"
+    ],
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/61674667d642ae52f6bb281bea90ee29-Abstract-Conference.html",
+    "journal_title": "Advances in Neural Information Processing Systems",
+    "volume": "37",
+    "doi": "10.52202/079017-1716",
+    "firstpage": "54161",
+    "lastpage": "54182",
+    "publication_date": "2024-12-16"
+  },
+  "dpcm": {
+    "title": "Predictive Quantizing Systems (Differential Pulse Code Modulation) for the Transmission of Television Signals",
+    "authors_family_first": [
+      "O'Neal, Jr., J. B."
+    ],
+    "journal_title": "Bell System Technical Journal",
+    "publication_date": "1966-5-6",
+    "doi": "10.1002/j.1538-7305.1966.tb01052.x",
+    "url": "https://doi.org/10.1002/j.1538-7305.1966.tb01052.x",
+    "metadata_url": "https://api.crossref.org/works/10.1002/j.1538-7305.1966.tb01052.x",
+    "volume": "45",
+    "issue": "5",
+    "page": "689-721"
+  },
+  "integer_network": {
+    "title": "Quantization and Training of Neural Networks for Efficient Integer-Arithmetic-Only Inference",
+    "authors_family_first": [
+      "Jacob, Benoit",
+      "Kligys, Skirmantas",
+      "Chen, Bo",
+      "Zhu, Menglong",
+      "Tang, Matthew",
+      "Howard, Andrew",
+      "Adam, Hartwig",
+      "Kalenichenko, Dmitry"
+    ],
+    "journal_title": "2018 IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+    "publication_date": "2018-6",
+    "doi": "10.1109/cvpr.2018.00286",
+    "url": "https://doi.org/10.1109/CVPR.2018.00286",
+    "metadata_url": "https://api.crossref.org/works/10.1109/CVPR.2018.00286",
+    "page": "2704-2713"
+  }
+}

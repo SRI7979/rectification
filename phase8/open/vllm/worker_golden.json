@@ -1,0 +1,22 @@
+{
+  "scope": "CPU mock prepare/finalize + synthetic collectives",
+  "real_vllm_runs": 0,
+  "rows": [
+    {
+      "model": "olmoe",
+      "layer": 0,
+      "total_global_rows": 10,
+      "physical_rank_simulations": 8,
+      "empty_source_rank_exercised": true,
+      "max_BF16_difference": 0.0
+    },
+    {
+      "model": "granite",
+      "layer": 0,
+      "total_global_rows": 10,
+      "physical_rank_simulations": 8,
+      "empty_source_rank_exercised": true,
+      "max_BF16_difference": 0.0
+    }
+  ]
+}

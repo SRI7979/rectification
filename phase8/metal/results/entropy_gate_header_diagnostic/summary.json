@@ -1,0 +1,128 @@
+{
+  "olmoe": {
+    "model": "olmoe",
+    "primary": "FP8 dispatch + fitted uniform predictive return",
+    "n": 1024,
+    "weights": [
+      0.06329170885363933,
+      0.06140173247834402,
+      0.06216672291596355,
+      0.0631117111036112,
+      0.062414219822252225,
+      0.06322420969737878,
+      0.06304421194735066,
+      0.06394420069749128,
+      0.06320170997862527,
+      0.06320170997862527,
+      0.0636742040724491,
+      0.06623917201034987,
+      0.059399257509281135,
+      0.06119923500956238,
+      0.06135673304083699,
+      0.05912926088423895
+    ],
+    "p50_us": {
+      "E2": [
+        4613.8647979724465,
+        5007.477284841083
+      ],
+      "fixed_width": [
+        2692.784526705866,
+        3082.4139985130278
+      ]
+    },
+    "median_difference_us": 1921.3306547109764,
+    "upper95_us": 1928.513377437816,
+    "lower95_us": 1906.0221003392176,
+    "passed": false,
+    "sha256": {
+      "phase8/metal/results/entropy_gate/olmoe/layer00.json": "2f6abe51956a76eb3bbacc200b1ce6ab59cd68fe08978fcd900144606ee3d7ad",
+      "phase8/metal/results/entropy_gate/olmoe/layer01.json": "2e8249e5be8e041917bc27ea3f517037f157eae925511413687c8c044f5188b2",
+      "phase8/metal/results/entropy_gate/olmoe/layer02.json": "541bab85cfc4d3985f1602fb7263731ae4df84799a32570fd39f728b517a6a72",
+      "phase8/metal/results/entropy_gate/olmoe/layer03.json": "9d96bdf3b83e5bf378d0f9ca9c29015b02f1c041028a677c94a1d991c902cbec",
+      "phase8/metal/results/entropy_gate/olmoe/layer04.json": "460c7b8ec6801f68ba22c79a45277233e528942115c6801f4f7ce63547fa1a7f",
+      "phase8/metal/results/entropy_gate/olmoe/layer05.json": "57f1ce434f5474ba113316b67d2e1f6c33da1f1a222b9c0a1929f8fcb0ab7c48",
+      "phase8/metal/results/entropy_gate/olmoe/layer06.json": "21f8327abc61af4b0243359a5225f0b20873c79826a0b37b942bdc0ab27b30cc",
+      "phase8/metal/results/entropy_gate/olmoe/layer07.json": "f44b03501e0cdf81cbce2b1048c599734fc97d02973b11af577fa7520be3f5b3",
+      "phase8/metal/results/entropy_gate/olmoe/layer08.json": "ceefbc2a263ee9daa0e15b2e8dcb199741de3ce0ad17aba54bee41fc3e6035b5",
+      "phase8/metal/results/entropy_gate/olmoe/layer09.json": "1aa453afa5165ec437b21e2988f5452b53e792023377e717cfa1a703eeb6fcbb",
+      "phase8/metal/results/entropy_gate/olmoe/layer10.json": "bd35f0df8434118967a7051bada97b7638c44fe20bfc35aebaedecea740c113e",
+      "phase8/metal/results/entropy_gate/olmoe/layer11.json": "c4ec5ae0f645536b0d11cdfc46b957824707db5f87c1a1bb4bd754cff7f2b42b",
+      "phase8/metal/results/entropy_gate/olmoe/layer12.json": "5ac0ef0732300d0b4d6a758216746476db6202603363410619646a0d65b06d08",
+      "phase8/metal/results/entropy_gate/olmoe/layer13.json": "06d7862fe90cb18966b044aa9dd73cf4e955138bb8867ad2f859249a7ba4b75d",
+      "phase8/metal/results/entropy_gate/olmoe/layer14.json": "285098497cb1257078b845637c9f6566dc036ef4eb067e2212eebded24e168e2",
+      "phase8/metal/results/entropy_gate/olmoe/layer15.json": "5e20e4d9e56c8ff2a384b92bb8a535c970e3097b1f20048328f909fca4a4fbd5"
+    }
+  },
+  "granite": {
+    "model": "granite",
+    "primary": "FP8 dispatch + fitted uniform predictive return",
+    "n": 1024,
+    "weights": [
+      0.04180109086689103,
+      0.044864802135313915,
+      0.03937565277938958,
+      0.04083787861204596,
+      0.04274109318788442,
+      0.04073343390971336,
+      0.04009516072879192,
+      0.0402460252988279,
+      0.0401415805964953,
+      0.040559359405825696,
+      0.04246257398166415,
+      0.041661831263780896,
+      0.04169664616455843,
+      0.042717883254032724,
+      0.045897644191714056,
+      0.040396889868863875,
+      0.04108158291748869,
+      0.04109318788441453,
+      0.04081466867819427,
+      0.04101195311593362,
+      0.04117442265289544,
+      0.042416154113960776,
+      0.043669490541951954,
+      0.04250899384936753
+    ],
+    "p50_us": {
+      "E2": [
+        2483.089630147474,
+        2856.4447095396954
+      ],
+      "fixed_width": [
+        1485.470950460712,
+        1889.719546113686
+      ]
+    },
+    "median_difference_us": 983.7307144326917,
+    "upper95_us": 1018.6289419876484,
+    "lower95_us": 969.1499644787546,
+    "passed": false,
+    "sha256": {
+      "phase8/metal/results/entropy_gate/granite/layer00.json": "e237e21261b1f4a24569840654c360a604bd4cc49d8aae5b766e848e32e29a9d",
+      "phase8/metal/results/entropy_gate/granite/layer01.json": "479750f14df3584796b954783d74f6c42d790f2d84a097f27496488c1fe1a170",
+      "phase8/metal/results/entropy_gate/granite/layer02.json": "a1d6a11861efa86d03abe396b517444a603ef38e4850bccdf1919e114b682635",
+      "phase8/metal/results/entropy_gate/granite/layer03.json": "5bc9c39f0235be2d6bc535713f3fc200e8ad77c51f4e9b65b0d227010ef47e9c",
+      "phase8/metal/results/entropy_gate/granite/layer04.json": "5dddb6c5797e084aced07093b29e890ed3ed75b0c4442508ca576cb49371d2e0",
+      "phase8/metal/results/entropy_gate/granite/layer05.json": "827e5a2376d500580272a735fd2d566108e1b2ddc1c955df67d65ab0d86767e0",
+      "phase8/metal/results/entropy_gate/granite/layer06.json": "239b8e20402187d99a286c7667bd36e8582e3964ec001bb7e0bc0d9d44316b9c",
+      "phase8/metal/results/entropy_gate/granite/layer07.json": "60f64561de2e228015304821b6b645b79947bff2b0b6c18f3315469f626338d8",
+      "phase8/metal/results/entropy_gate/granite/layer08.json": "83903aa438eb18692c767245a845e962ac1b1f8f235e8d70af22f380a4c43196",
+      "phase8/metal/results/entropy_gate/granite/layer09.json": "1bb25f591c9f656b6f63632d7a5fadf12588e163bef4bf25b78dd21774c44630",
+      "phase8/metal/results/entropy_gate/granite/layer10.json": "f3123f6924bd52771d5dfafb0e8d46439b4aed71cfa5c77a5ccb5dfd611fdfc2",
+      "phase8/metal/results/entropy_gate/granite/layer11.json": "777f376b357220131e8b6a8a74ed4d58c1fd1ae89a4a9d78a97867db3d4f785e",
+      "phase8/metal/results/entropy_gate/granite/layer12.json": "071def5bb4173be9ff4ed6772e4b187e4e1976c327081a2a23aac366b167310d",
+      "phase8/metal/results/entropy_gate/granite/layer13.json": "ecd87962f6f54f9d7ea49aa5edf05f70cb5ac86338d6e891cf4400615a712aef",
+      "phase8/metal/results/entropy_gate/granite/layer14.json": "48da698bb6508533d8242e18afc4dcbc98ea4e980ebf4158c719cd9ad338e32e",
+      "phase8/metal/results/entropy_gate/granite/layer15.json": "f60646d6c42767311c69a0157a043e18ee899bd84852ef547086f833e8a81a25",
+      "phase8/metal/results/entropy_gate/granite/layer16.json": "008813e55aa40ec41846a227e32b41670d75cdd9cf1a1001280552172b9795e4",
+      "phase8/metal/results/entropy_gate/granite/layer17.json": "1f5976471728db0f729118dd6b97fea98a6de2425fd4f6368611ce3e8a56ca3b",
+      "phase8/metal/results/entropy_gate/granite/layer18.json": "88d081e564e354683b09fbf5781fb31bdca0b14e4bf9c3be6562c67957ef6680",
+      "phase8/metal/results/entropy_gate/granite/layer19.json": "903711f8d37a9360527c813720d8123e360754d99275276d1fb8f3320f86b439",
+      "phase8/metal/results/entropy_gate/granite/layer20.json": "5b0ec354cc9b08284fb171fe5b41c362b329e00fae873eeb4f94585e2b748083",
+      "phase8/metal/results/entropy_gate/granite/layer21.json": "73fc6d96d43a73bf5f0a8468a96aca7bbaa53dbdb1714d53adb703fc77ff8759",
+      "phase8/metal/results/entropy_gate/granite/layer22.json": "435cf583b355d555d380d233d2fdaf78b6c13165cb9548fb4a6068203457a754",
+      "phase8/metal/results/entropy_gate/granite/layer23.json": "6043117cf9d35636b4478aa0c003dbd6034917c8ba34bb1c2aebd87d1a311d15"
+    }
+  }
+}

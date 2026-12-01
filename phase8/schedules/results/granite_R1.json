@@ -1,0 +1,148 @@
+{
+  "bf16_grouped": [
+    {
+      "dispatch": "bf16",
+      "return": "bf16",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "bf16",
+      "return": "bf16",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "bf16",
+      "return": "bf16",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "bf16",
+      "return": "bf16",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "bf16",
+      "return": "bf16",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "bf16",
+      "return": "bf16",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "bf16",
+      "return": "bf16",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "bf16",
+      "return": "bf16",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "bf16",
+      "return": "bf16",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "bf16",
+      "return": "bf16",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "bf16",
+      "return": "bf16",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "bf16",
+      "return": "bf16",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "bf16",
+      "return": "bf16",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "bf16",
+      "return": "bf16",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "bf16",
+      "return": "bf16",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "bf16",
+      "return": "bf16",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "bf16",
+      "return": "bf16",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "bf16",
+      "return": "bf16",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "bf16",
+      "return": "bf16",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "bf16",
+      "return": "bf16",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "bf16",
+      "return": "bf16",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "bf16",
+      "return": "bf16",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "bf16",
+      "return": "bf16",
+      "pred": false,
+      "feedback": false
+    },
+    {
+      "dispatch": "bf16",
+      "return": "bf16",
+      "pred": false,
+      "feedback": false
+    }
+  ]
+}

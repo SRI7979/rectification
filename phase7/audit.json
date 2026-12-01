@@ -1,0 +1,30 @@
+{
+  "verified": true,
+  "wp1": "FAIL",
+  "registered_looks": [
+    64,
+    128,
+    256,
+    488
+  ],
+  "decision_sha256": "c64bfca7fbb106eebfa8e4dce01cade151898856b1adbcd7018dd5537bb26c9d",
+  "design_sha256": "9793de556ef8f88f6c6b60ca7c98e6827e16d7f3d38fd779b3223051602b29d6",
+  "historical": {
+    "phase6_manifest": "17ee9b429208e353cc4be7e8fc47c38a5955e2b43e3773c712944b41e1f357da",
+    "phase6_files": 664,
+    "historical_before_phase6": 2444,
+    "verified_including_phase6_manifest": 3109
+  },
+  "checks": [
+    "historical exact contents and membership",
+    "preregistration, all source panels and checksums",
+    "independent statistical reconstruction",
+    "random DeepSeek operator records and scoring fixtures",
+    "all Python syntax and repository Markdown targets",
+    "paired five-arm finalist outcomes and byte reconstruction",
+    "integer endpoint and latency audit",
+    "three-rate paired fits, empirical energy and matched data",
+    "per-article exact mismatch identity and paired layer trajectory",
+    "host-translated CUDA cases, pinned fixture and compiler audit"
+  ]
+}

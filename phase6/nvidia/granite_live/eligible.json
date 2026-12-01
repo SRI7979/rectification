@@ -1,0 +1,28 @@
+{
+  "cases": [
+    "grouped_bf16",
+    "rotated2",
+    "p3_ordinary",
+    "shared32_p3_stateless",
+    "fit4_ordinary",
+    "shared32_fit4_single",
+    "shared32_single_owner",
+    "fit3_ordinary",
+    "shared32_fit3_single"
+  ],
+  "rejected": [],
+  "world": 2,
+  "source_sha256": {
+    "phase6/nvidia/live_shadow.py": "b869fadc26cbdaed42f5137853abdc578daee086e83dc892f5901ffc90d77a26",
+    "phase6/nvidia/adapter.py": "2b55f8a4107b4182e653bd66f12d545927b95e008c28b46ca7d14a8ba153c286",
+    "phase6/nvidia/owner.py": "e2dfc311dabd1da00d00d69c4f55397fbcf1e859ab7868274aaa31d3628ef46b",
+    "phase5/dist/dist_runner.py": "d4e2b65f19c73c19733e77255e42e4673bc3313f1ad5c753f3048bd630b83ca0",
+    "phase5/dist/shared.py": "7b354e8d4ac882b7eb7c0c3ab953a270ba677eca37e6e5787749be24dd9c5cd9",
+    "phase5/dist/inference.py": "92b93a068d6a4b26c57edd2b83a1c84c13ec4dfee6d4370a649da7bd082176e2"
+  },
+  "shadow_sha256": [
+    "22631c9b35b21a8c9c56c8120e1253c13fe09924c3be89809dbf800c0cee4929",
+    "beb88a48954207faa1b81dc825f1428d964fc623f3005532860abb33ec022ccc"
+  ],
+  "scope": "Reference sender encodes the same live native contributions and sender predictions with independent CPU state. A separate count and packet collective delivers these bytes to the home, which recomputes its per-message predictor and combines in reference order. Gates apply per forward and layer, and the actual-byte receiver is checked separately."
+}

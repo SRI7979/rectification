@@ -1,0 +1,20 @@
+{
+  "machine": "Apple M4, unified memory; CPU quality runs",
+  "metric_scope": "Full-model and per-component wall times can include suspension, paging, or waiting for concurrent processes. Use the separate development CPU microbenchmark for kernel decision time and the systems harness for transport. Quality, routing counts, serialized sizes and MAC formulas are unaffected.",
+  "model_workers": {
+    "olmoe": "one process, layer-interleaved arms, three ordered batches of 16",
+    "granite": "stock independent forwards, three disjoint source-verified 16-article shards with identical thread count, parameters, and word order"
+  },
+  "suspended_utc": {
+    "granite_batch00": "2026-11-30T00:11:38Z",
+    "granite_batch01": "2026-11-30T00:10:56Z",
+    "granite_batch02": "2026-11-30T00:10:56Z"
+  },
+  "resume_condition": "after CPU and Metal OLMoE checkpoint release; preserve in-flight forward state",
+  "fresh_timing_used_for_selection": false,
+  "granite_batch00_resuspended_utc": "2026-11-30T00:24:24Z",
+  "main_resume_note": "The main Granite worker briefly resumed when the parent shell advanced past the CPU OLMoE wait. Its second suspension preserved forward state until the Metal cohort completed.",
+  "granite_resume_utc": "2026-11-30T01:04:23.100837+00:00",
+  "granite_batch00_completed_suspend_utc": "2026-11-30T01:10:16.038276+00:00",
+  "granite_final_cache_resume_utc": "2026-11-30T01:14:04.587384+00:00"
+}

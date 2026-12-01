@@ -1,0 +1,29 @@
+{
+  "preparation": {
+    "synthetic_rows": 1024,
+    "historical_eight_lane_differences": 722,
+    "ptx_modules": 16,
+    "pinned_apple_golden_cases": {
+      "olmoe": 41,
+      "granite": 35
+    },
+    "historical_differences": [
+      {
+        "field": "offset",
+        "group": 29,
+        "token": 6,
+        "sender": 5,
+        "layer": 3,
+        "byte": 906
+      },
+      {
+        "field": "slope",
+        "group": 2,
+        "token": 6,
+        "sender": 5,
+        "layer": 3,
+        "byte": 532
+      }
+    ]
+  }
+}

@@ -1,0 +1,2 @@
+olmoe validation {'native': 3.05909, 'fitted': 3.26665, 'rotated': 3.18064, 'rotated_dual': 3.10452, 'shared32_on': 3.12899, 'shared32_on_single': 3.10517, 'shared32_energy': 3.12567, 'shared32_static': 3.21585, 'shared32_random': 3.17743, 'int8_on': 3.13885}
+granite validation {'native': 2.84483, 'fitted': 3.16173, 'rotated': 3.09132, 'rotated_dual': 3.04808, 'shared32_on': 3.04987, 'shared32_on_single': 3.01933, 'mean_on': 5.12105, 'mean_energy': 3.06556, 'mean_static': 3.13346, 'mean_random': 4.08108, 'shared32_energy_single': 3.0145, 'int8_on': 3.06128}

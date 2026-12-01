@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "stage": "kernels",
+  "verified_historical_metal_manifest": "767983a86bf785cacd1c1ddc408c63c80e3c0dda42433c13677a54b5884c064e",
+  "parsed_kernel_timing_cells": 72,
+  "raw_paired_path_measurements": 1800,
+  "real_trace_returns": 1376,
+  "repeated_token_sender_visits": 732
+}

@@ -1,0 +1,9 @@
+{
+  "architecture": "granite",
+  "tokens": 10,
+  "layers": 6,
+  "capture_sha256": "e91cee00be24b37b95623c2d703fba66492dd283463a34cd0ca88d3bf43a064f",
+  "reference_fixture_sha256": "88d75062c55b838016ed3b64ad14ae7446df85f3989c4cab392743405c4045c8",
+  "split_sha256": "b2631b1759b3844294510bac761b95a4157d8d94e1124c99f92e05270dceab6d",
+  "scope": "Phase 4 grouped BF16 development path; fixed routes and genuine per-expert returns"
+}

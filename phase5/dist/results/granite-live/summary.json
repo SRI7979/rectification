@@ -1,0 +1,193 @@
+{
+  "model": "granite",
+  "processes": 2,
+  "articles": [
+    "wt-train-48-1569",
+    "wt-train-49-2569"
+  ],
+  "metrics": {
+    "native": {
+      "predicted_tokens": 16,
+      "mean_nll": 3.047045111656189,
+      "perplexity": 21.05304302959215,
+      "next_token_accuracy": 0.5,
+      "greedy_token_ids": [
+        [
+          757,
+          285
+        ],
+        [
+          322,
+          225
+        ]
+      ]
+    },
+    "grouped_bf16": {
+      "predicted_tokens": 16,
+      "mean_nll": 3.045057773590088,
+      "perplexity": 21.01124506287415,
+      "next_token_accuracy": 0.5,
+      "greedy_token_ids": [
+        [
+          757,
+          285
+        ],
+        [
+          322,
+          225
+        ]
+      ],
+      "logit_rmse": 0.06838265087471614,
+      "fraction_unretained_expert_slots": 0.0009765625,
+      "greedy_agree": 4,
+      "greedy_total": 4,
+      "grouped_control_parity": null,
+      "per_request_batch_aggregate": {
+        "dispatch_bytes_including_padding": 899928,
+        "return_bytes": 889584,
+        "count_exchange_bytes": 768,
+        "ledger_bytes_across_ranks": 0
+      }
+    },
+    "fitted2": {
+      "predicted_tokens": 16,
+      "mean_nll": 3.4276838302612305,
+      "perplexity": 30.80520996127115,
+      "next_token_accuracy": 0.375,
+      "greedy_token_ids": [
+        [
+          757,
+          285
+        ],
+        [
+          322,
+          225
+        ]
+      ],
+      "logit_rmse": 1.2479780131406768,
+      "fraction_unretained_expert_slots": 0.061848958333333336,
+      "greedy_agree": 4,
+      "greedy_total": 4,
+      "grouped_control_parity": null,
+      "per_request_batch_aggregate": {
+        "dispatch_bytes_including_padding": 899928,
+        "return_bytes": 172400,
+        "count_exchange_bytes": 768,
+        "ledger_bytes_across_ranks": 0
+      }
+    },
+    "rotated2": {
+      "predicted_tokens": 16,
+      "mean_nll": 3.2042338848114014,
+      "perplexity": 24.636618297120656,
+      "next_token_accuracy": 0.5,
+      "greedy_token_ids": [
+        [
+          757,
+          1785
+        ],
+        [
+          322,
+          225
+        ]
+      ],
+      "logit_rmse": 0.9638462441276404,
+      "fraction_unretained_expert_slots": 0.057291666666666664,
+      "greedy_agree": 3,
+      "greedy_total": 4,
+      "grouped_control_parity": null,
+      "per_request_batch_aggregate": {
+        "dispatch_bytes_including_padding": 899928,
+        "return_bytes": 172400,
+        "count_exchange_bytes": 768,
+        "ledger_bytes_across_ranks": 0
+      }
+    },
+    "rotated_dual": {
+      "predicted_tokens": 16,
+      "mean_nll": 3.2428476810455322,
+      "perplexity": 25.606537271280178,
+      "next_token_accuracy": 0.5,
+      "greedy_token_ids": [
+        [
+          757,
+          1785
+        ],
+        [
+          322,
+          225
+        ]
+      ],
+      "logit_rmse": 0.8201369693384445,
+      "fraction_unretained_expert_slots": 0.0439453125,
+      "greedy_agree": 3,
+      "greedy_total": 4,
+      "grouped_control_parity": null,
+      "per_request_batch_aggregate": {
+        "dispatch_bytes_including_padding": 899928,
+        "return_bytes": 172400,
+        "count_exchange_bytes": 768,
+        "ledger_bytes_across_ranks": 33792
+      }
+    },
+    "shared32_single": {
+      "predicted_tokens": 16,
+      "mean_nll": 2.903532028198242,
+      "perplexity": 18.238450460212146,
+      "next_token_accuracy": 0.5,
+      "greedy_token_ids": [
+        [
+          757,
+          1785
+        ],
+        [
+          322,
+          225
+        ]
+      ],
+      "logit_rmse": 0.5379749266246463,
+      "fraction_unretained_expert_slots": 0.039388020833333336,
+      "greedy_agree": 3,
+      "greedy_total": 4,
+      "grouped_control_parity": null,
+      "per_request_batch_aggregate": {
+        "dispatch_bytes_including_padding": 899928,
+        "return_bytes": 172400,
+        "count_exchange_bytes": 768,
+        "ledger_bytes_across_ranks": 16896
+      }
+    },
+    "fp32_residual": {
+      "predicted_tokens": 16,
+      "mean_nll": 3.045057773590088,
+      "perplexity": 21.01124506287415,
+      "next_token_accuracy": 0.5,
+      "greedy_token_ids": [
+        [
+          757,
+          285
+        ],
+        [
+          322,
+          225
+        ]
+      ],
+      "logit_rmse": 0.06838265087471614,
+      "fraction_unretained_expert_slots": 0.0009765625,
+      "greedy_agree": 4,
+      "greedy_total": 4,
+      "grouped_control_parity": true,
+      "per_request_batch_aggregate": {
+        "dispatch_bytes_including_padding": 899928,
+        "return_bytes": 1772272,
+        "count_exchange_bytes": 768,
+        "ledger_bytes_across_ranks": 0
+      }
+    }
+  },
+  "rank_files": {
+    "rank0.json": "8ed37bf881b5134a075e7e64f3fcfcad2b03f52d93a4f6aef5e3c35d9d8512e0",
+    "rank1.json": "f6f1062bb8cd3b0fb42fca751e28c62d0517f70fa149615abf1b07ee2924b55b"
+  },
+  "scope": "Two-rank development engineering check. Greedy positions follow each method's own trajectory."
+}

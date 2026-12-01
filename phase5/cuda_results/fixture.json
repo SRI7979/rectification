@@ -1,0 +1,22 @@
+{
+  "source": "Phase 4 OLMoE development capture, batch00; first 16 physical positions, three token/sender pairs present at all three layers",
+  "fixture_sha256": "a0d690fed826107915969ce57bf03495336d160791fcc4a058eaf914a7065f78",
+  "source_hashes": {
+    "trace_00.safetensors": "a883ab6af7d64ff3b166d436bf4ef843dcd8f8fd9e66d759964097e4c246c7d6",
+    "trace_03.safetensors": "3a6d710aa649070732d0b8a4c092cbcffa23d22c58d275e3a7392ac82e19bffd",
+    "trace_08.safetensors": "36c02d395b07219f7aaaa279fcb628c1e80bebebf3bba319b466376e77b979eb",
+    "weight_00.safetensors": "f46418cf0837e5d5e3c2f2b3bbafe7b2606c1808246e268e6380ab3cd519dfc4",
+    "weight_03.safetensors": "68b006076aaeb77173055cc196336f3f7518df023fb9131184c46e97298f9e2e",
+    "weight_08.safetensors": "29e98f9ae1f779f843ed91bc85df606babb29623f36f054f6a7a107a892c1601"
+  },
+  "layers": [
+    0,
+    3,
+    8
+  ],
+  "keys": [
+    4,
+    7,
+    10
+  ]
+}

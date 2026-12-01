@@ -1,0 +1,77 @@
+{
+  "complete": false,
+  "all_requested_passed": true,
+  "sections": {
+    "development": {
+      "status": "passed",
+      "details": {
+        "olmoe": {
+          "exact_historical_reproductions": 6,
+          "development_arms": 14,
+          "frozen_cpu_arms": [
+            "fitted",
+            "int8_on",
+            "native",
+            "rotated",
+            "rotated_dual",
+            "shared32_energy",
+            "shared32_on",
+            "shared32_on_single",
+            "shared32_random",
+            "shared32_static"
+          ],
+          "physical_weight_files": 80
+        },
+        "granite": {
+          "exact_historical_reproductions": 4,
+          "development_arms": 18,
+          "frozen_cpu_arms": [
+            "fitted",
+            "int8_on",
+            "mean_energy",
+            "mean_on",
+            "mean_random",
+            "mean_static",
+            "native",
+            "rotated",
+            "rotated_dual",
+            "shared32_energy_single",
+            "shared32_on",
+            "shared32_on_single"
+          ],
+          "physical_weight_files": 120
+        }
+      }
+    },
+    "fresh": {
+      "status": "passed",
+      "details": {
+        "fresh_distinct_articles": 48,
+        "excluded_titles": 366,
+        "eligible_titles": 361,
+        "input_sha256": "af860495759c0c3e1e6b3c45a8f439866897c8437948120d4040cd6cb6015b8d",
+        "scoring_targets": {
+          "olmoe": 3024,
+          "granite": 3647
+        }
+      }
+    },
+    "cpu_validation": {
+      "status": "passed",
+      "details": {
+        "olmoe": {
+          "arms": 10,
+          "article_records": 480,
+          "paired_contrasts": 57
+        },
+        "granite": {
+          "arms": 12,
+          "article_records": 576,
+          "paired_contrasts": 69
+        }
+      }
+    }
+  },
+  "verifier_sha256": "bb97ce025fbaa79d0b18d79eda883a137782f7ed198af07673d835ba6c081467",
+  "scope": "Local provenance, frozen numerical records, measured Metal and CPU/Gloo, and reproducible article aggregation. Hardware-specific optional results are labeled separately."
+}

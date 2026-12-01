@@ -1,0 +1,1 @@
+{"source":"2f00df5335d1eda02900c961ce1b5575fd05af18f41bafbbcff6ecbf1714c0f4","checks":{"bf16_grouped":{"max_abs":0.0,"rmse":0.0,"changed_routes":0},"bf16_shared32_single":{"max_abs":0.0,"rmse":0.0,"changed_routes":0}}}

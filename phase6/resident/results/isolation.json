@@ -1,0 +1,39 @@
+{
+  "rows": [
+    {
+      "mode": "same",
+      "tokens": 6,
+      "active": 27,
+      "repeat_changed_packets": 27,
+      "empty_exact": true,
+      "reset_exact": true,
+      "unchanged_distinct_tokens": 5,
+      "unchanged_remote_rows": 23
+    },
+    {
+      "mode": "rank",
+      "tokens": 6,
+      "active": 27,
+      "repeat_changed_packets": 27,
+      "empty_exact": true,
+      "reset_exact": true,
+      "unchanged_distinct_tokens": 5,
+      "unchanged_remote_rows": 23
+    },
+    {
+      "mode": "gemm_rank",
+      "tokens": 6,
+      "active": 27,
+      "repeat_changed_packets": 27,
+      "empty_exact": true,
+      "reset_exact": true,
+      "unchanged_distinct_tokens": 5,
+      "unchanged_remote_rows": 23
+    }
+  ],
+  "hashes": {
+    "phase5/metal/codec.metal": "29d7a4548bd4ef9dacad54f499557ac2bd4316f646286187f761185f4dfcb6b8",
+    "phase6/resident/device.metal": "39289d106332dbd47ddc9f4b50298293851b9936bce692ba70c996f2d8517a24",
+    "phase6/resident/device.py": "f142a574caa24ffad40874408ee67cc3e6363936911118f554e4fb4caf1c8dd1"
+  }
+}

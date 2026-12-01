@@ -1,0 +1,54 @@
+{
+  "rows": 96,
+  "width": 1024,
+  "stress": "Signed zero, midpoint ties, zero FP8/NV rows, tiny and zero subblocks, INT4 odd/even round-to-nearest",
+  "sources": {
+    "phase8/metal/edge.py": "b25696339408ebb25736c69fd23606a39c2387c173f7721d9e743175163e4038",
+    "phase8/metal/wire.metal": "77f7a5d9184f87343f6e2e8ea4c7d8ae2d384d2e4cf80fa3a22e35c75fdf75b3",
+    "phase8/codec/packets.py": "11d0ec0861f3ed42bd50942baee41aabd38c0a15df89a80487e2afe42633f74f"
+  },
+  "formats": {
+    "fp8": {
+      "bytes": 101376,
+      "different_bytes": 0,
+      "gpu_sha256": "fa30713625d5c968d1293ea6676c9ad145e078f70e0ec1947e3cd876f20596c3",
+      "cpu_sha256": "fa30713625d5c968d1293ea6676c9ad145e078f70e0ec1947e3cd876f20596c3",
+      "different_decoded_coordinates": 0
+    },
+    "nv4": {
+      "bytes": 57216,
+      "different_bytes": 0,
+      "gpu_sha256": "e37dcd3e8f0392f330d3ea1c1880a358462f0a2ceb092818ed785336345e17ef",
+      "cpu_sha256": "e37dcd3e8f0392f330d3ea1c1880a358462f0a2ceb092818ed785336345e17ef",
+      "different_decoded_coordinates": 0
+    },
+    "mx4": {
+      "bytes": 53760,
+      "different_bytes": 0,
+      "gpu_sha256": "3e7d239e571a93864669c0af1cbaa966ffa59c6cfbd20cfd987312509e39b45c",
+      "cpu_sha256": "3e7d239e571a93864669c0af1cbaa966ffa59c6cfbd20cfd987312509e39b45c",
+      "different_decoded_coordinates": 0
+    },
+    "int4": {
+      "bytes": 56832,
+      "different_bytes": 0,
+      "gpu_sha256": "2a9785f0ddb2e8ebba237d3abbe638c8f4c142a9fff71608772550d1e627ccef",
+      "cpu_sha256": "2a9785f0ddb2e8ebba237d3abbe638c8f4c142a9fff71608772550d1e627ccef",
+      "different_decoded_coordinates": 0
+    },
+    "fit4": {
+      "bytes": 56832,
+      "different_bytes": 0,
+      "gpu_sha256": "2e8ff56fff7ad3e9ade8285f5395381f71841aae3617b9583ab27faba0b4b6ba",
+      "cpu_sha256": "2e8ff56fff7ad3e9ade8285f5395381f71841aae3617b9583ab27faba0b4b6ba",
+      "different_decoded_coordinates": 0
+    },
+    "rot3": {
+      "bytes": 44544,
+      "different_bytes": 0,
+      "gpu_sha256": "e67a50dab9adbcf1dea9ce349ee69f2f4f6b4a2210daea8efe5022275268a9e7",
+      "cpu_sha256": "e67a50dab9adbcf1dea9ce349ee69f2f4f6b4a2210daea8efe5022275268a9e7",
+      "different_decoded_coordinates": 0
+    }
+  }
+}

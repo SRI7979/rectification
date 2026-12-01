@@ -1,0 +1,57 @@
+{
+  "config.json": [
+    1522,
+    "f346286b0f1c8b044252fd54cb4fa78b9fab6472a6e8bebb9edfe03d414ea03d"
+  ],
+  "configuration_deepseek.py": [
+    10338,
+    "6de5e7445ab490a16482027b131d5bd6a003da9b58a182a11432115fac84ce59"
+  ],
+  "modeling_deepseek.py": [
+    78522,
+    "5128aab02d0dc38d5146de4ba72fda7999b39d4197de5e917b0de32578a99ed4"
+  ],
+  "model.safetensors.index.json": [
+    479924,
+    "d2cdb2f325f6682cf3ad1ad2526a9f979d857390b579380c0331d975136e0acf"
+  ],
+  "shards": {
+    "model-00001-of-000004.safetensors": {
+      "oid": "0d7e9f39bde40111a4c0f390b87497dce4565cf578d916395e6b2c7851f1e8da",
+      "size": 8594887408,
+      "pointerSize": 135
+    },
+    "model-00002-of-000004.safetensors": {
+      "oid": "e0656832b0d594b4a64cad40ff8465231de6ed44c854f74f6b217797660aa4bb",
+      "size": 8591757448,
+      "pointerSize": 135
+    },
+    "model-00003-of-000004.safetensors": {
+      "oid": "843ec689624f3a520526e040f0326c4dc9865e8172942ca98a084fe136fdb21a",
+      "size": 8590718520,
+      "pointerSize": 135
+    },
+    "model-00004-of-000004.safetensors": {
+      "oid": "cfb51658f67cedfbbc4d62ad14187830ceec8ee82c788c5f718feea98905ef31",
+      "size": 5636263200,
+      "pointerSize": 135
+    }
+  },
+  "repo": "deepseek-ai/DeepSeek-V2-Lite",
+  "revision": "c85be81dea5f8ef0c4c2056e7b2a714b3584847e",
+  "tensor_bytes": 31412968448,
+  "tokenizer_and_generation_files": {
+    "tokenizer.json": [
+      4607451,
+      "41f3bf64213da8c012d8bd0871a58a1fdf70463e8f08f110ddbb1082f529f669"
+    ],
+    "tokenizer_config.json": [
+      1279,
+      "31181eaf79394ea26728d95ecb54fe7c8413e6f56085dbabc8b0818134380ec8"
+    ],
+    "generation_config.json": [
+      181,
+      "63ec07f6cb36bd8359b44f671123518dd6fbf55007e0c74aa96c296a75def8b5"
+    ]
+  }
+}

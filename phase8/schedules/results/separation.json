@@ -1,0 +1,56 @@
+{
+  "metadata": {
+    "title_counts": {
+      "fit": 48,
+      "dev": 12,
+      "fresh_inputs": 2048,
+      "robust_inputs": 6,
+      "code_inputs": 12
+    },
+    "comparisons": {
+      "dev|fit": {
+        "coincident_normalized_titles": 0,
+        "coincident_32_token_spans": 0
+      },
+      "fit|fresh_inputs": {
+        "coincident_normalized_titles": 0,
+        "coincident_32_token_spans": 0
+      },
+      "fit|robust_inputs": {
+        "coincident_normalized_titles": 0,
+        "coincident_32_token_spans": 0
+      },
+      "code_inputs|fit": {
+        "coincident_normalized_titles": 0,
+        "coincident_32_token_spans": 0
+      },
+      "dev|fresh_inputs": {
+        "coincident_normalized_titles": 0,
+        "coincident_32_token_spans": 0
+      },
+      "dev|robust_inputs": {
+        "coincident_normalized_titles": 0,
+        "coincident_32_token_spans": 0
+      },
+      "code_inputs|dev": {
+        "coincident_normalized_titles": 0,
+        "coincident_32_token_spans": 0
+      }
+    },
+    "live_development_articles_match_historical_ids_titles_tokens": true
+  },
+  "fit_only_replay": {
+    "olmoe": {
+      "layers": 16,
+      "verified_fixed_step_and_frequency_tables": 32,
+      "fit_articles_per_layer": 48,
+      "positions_per_fitting_article": 2
+    },
+    "granite": {
+      "layers": 24,
+      "verified_fixed_step_and_frequency_tables": 48,
+      "fit_articles_per_layer": 48,
+      "positions_per_fitting_article": 2
+    }
+  }
+}
