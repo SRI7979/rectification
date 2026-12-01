@@ -1,18 +1,36 @@
-# ErrorLedger — feasibility experiment 01
+# Every Bit Counts
 
-Run `python -m pip install numpy` if needed, then `python errorledger.py --output results.csv`.
+Low-bit compression of Mixture-of-Experts (MoE) expert-parallel communication: a preregistered study of error feedback and shared prediction.
 
-The included results.csv and run.log were produced by the script with five seeds (0–4). Each configuration uses 64 tokens, 48 layers and 128 channels. Each token selects distinct virtual senders uniformly at random on each layer. The messages are independent Gaussian vectors scaled by sqrt(fanout). Both methods see the same original messages. Groupwise symmetric integer quantization uses groups of 32 channels, floating-point scales and signed levels from -(2^(bits-1)-1) through +(2^(bits-1)-1). The 2-bit variant uses three distinct levels. The fixed lattice experiment is not a finite-bit format. These tests do not pack integers, emulate FP8, model real expert placement, measure network traffic, or run an LLM.
+**Main finding:** On OLMoE-1B-7B and Granite MoE, FP8 on both dispatch and combine was a hard baseline to beat. With BF16 dispatch, the four-bit return codec combining shared prediction and error feedback removed roughly 80% of ordinary four-bit quantization’s excess perplexity at the same return packet size. It passed the preregistered 2% near-BF16 perplexity test on both models. Across the tested approaches, none established joint-FP8 quality within the preregistered margin while saving at least 10% of total bytes on both models. [Near-BF16 test](phase6/quality/REPORT.md) · [Joint-FP8 test](phase8/REPORT.md)
 
-The metric is root mean squared error of the accumulated reconstructed message sum versus the sum of the original messages, over token and channel dimensions. The printed summaries average five seed-level RMSEs and five ratios. The revisit fraction counts sends to a token-GPU pair seen earlier during the run, not real model routing statistics.
+## Key results
 
-For full error feedback, the direct sum of communication errors is exactly the negative sum of outstanding ledger vectors, for the same sequence of source messages (up to numerical rounding). For leaky feedback, a term for discarded residuals is required. This identity does not bound the difference between an unquantized network and a quantized network that computes different subsequent messages. The included nonlinear scalar example illustrates that distinction.
+| Setting (BF16 dispatch) | OLMoE perplexity | Granite perplexity |
+|---|---:|---:|
+| Native BF16 | 20.869 | 16.472 |
+| Ordinary 4-bit return | 21.086 (+1.04%) | 16.922 (+2.73%) |
+| Predictive 4-bit return with feedback | 20.906 (+0.18%) | 16.575 (+0.63%) |
 
-## Next gate
-Use a real pretrained MoE model in PyTorch. Group the gate-weighted expert contributions per virtual sending rank before quantization; exclude local traffic from communication claims; preserve actual residual paths and subsequent router decisions. Reset ledgers between independent forwards. Verify the no-quantization path against unmodified model logits before running comparisons. Compare ordinary quantization and ErrorLedger with identical grouping, scales representation, model weights, and evaluation splits. Measure model perplexity, logit deviations, task accuracy, actual routing and overhead. Do not interpret simulated byte counts as network throughput. No claim of novelty or deployable speedup is made here.
+Percentages are relative to native BF16 within each model on the Phase 6 evaluation. The figure below shows the separate Phase 8 comparison against joint FP8. Its frozen finalists saved 12.26% of total bytes on OLMoE and 11.17% on Granite. Both exceeded the permitted loss increase. [Phase 8 paired results](phase8/paper/CONFIRM_TABLES.md)
 
-## Pretrained OLMoE experiment
+![Quality versus total dispatch and combine bytes on OLMoE and Granite](phase8/paper/figures/pareto.png)
 
-The real-model runner, routing traces, BF16 controls and matched low-bit comparisons are documented in [the OLMoE experiment](olmoe/README.md). See [the results and interpretation](olmoe/FINDINGS.md).
+## Measurement scope
 
-The synthetic script now orders the selected senders by their sampled priorities. The original `argpartition` selected the same senders on this ARM machine but returned them in a different order, which changed which Gaussian vector each sender received. With the ordering used by the saved run, all 75 rows reproduce within 3 × 10⁻¹⁵ absolute error and every printed summary matches.
+- Quality results use real pretrained models with simulated multi-GPU communication. Each model layer routes the perturbed outputs from the preceding layer.
+- Codec latency was measured on an Apple M4 GPU. Physical multi-GPU speedup remains unmeasured.
+- The reports cover the joint-FP8 comparison, codec overhead and sensitivity to disagreement between the sender and receiver predictors.
+
+## Links
+
+- [Paper — Every Bit Counts](phase8/paper/Every_Bit_Counts.md)
+- [One-command reproduction](phase8/REPRODUCE.md). From this GitHub checkout, first run `git clone phase8/release/rectification-v15.bundle ../rectification-v15-release`, then run the reproduction command inside that release checkout.
+- [Technical audit guide](phase8/paper/AUDIT_GUIDE.md)
+- [AI assistance and verification](phase8/paper/AI_USE.md)
+- [Novelty review](phase8/paper/NOVELTY.md)
+- [Original synthetic pilot README](https://github.com/SRI7979/rectification/blob/52f7ffd/README.md)
+
+## Author
+
+Sri Challa. Independent research. Implementation was AI-assisted. [AI assistance and verification](phase8/paper/AI_USE.md)
