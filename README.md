@@ -1,8 +1,10 @@
-# Every Bit Counts
+# Every Bit Counts: Is FP8 the Floor for Mixture-of-Experts Communication?
 
-Low-bit compression of Mixture-of-Experts (MoE) expert-parallel communication: a preregistered study of error feedback and shared prediction.
+[Read the paper (PDF)](paper/Every_Bit_Counts.pdf)
 
-**Main finding:** On OLMoE-1B-7B and Granite MoE, FP8 on both dispatch and combine was a hard baseline to beat. With BF16 dispatch, the four-bit return codec combining shared prediction and error feedback removed roughly 80% of ordinary four-bit quantization’s excess perplexity at the same return packet size. It passed the preregistered 2% near-BF16 perplexity test on both models. Across the tested approaches, none established joint-FP8 quality within the preregistered margin while saving at least 10% of total bytes on both models. [Near-BF16 test](phase6/quality/REPORT.md) · [Joint-FP8 test](phase8/REPORT.md)
+- With BF16 dispatch, prediction with feedback removed **83%** (OLMoE) and **77%** (Granite) of the perplexity increase from ordinary 4-bit returns at the same packet size.
+- No lossy finalist established noninferiority to joint FP8 within the preregistered quality margin.
+- Lossless rANS saved **14.1%** of total bytes on OLMoE and **8.6%** on Granite, with bit-identical logits.
 
 ## Key results
 
@@ -10,9 +12,9 @@ Low-bit compression of Mixture-of-Experts (MoE) expert-parallel communication: a
 |---|---:|---:|
 | Native BF16 | 20.869 | 16.472 |
 | Ordinary 4-bit return | 21.086 (+1.04%) | 16.922 (+2.73%) |
-| Predictive 4-bit return with feedback | 20.906 (+0.18%) | 16.575 (+0.63%) |
+| Predictive 4-bit return with feedback | 20.906 (+0.17%) | 16.575 (+0.62%) |
 
-Percentages are calculated from the displayed Phase 6 perplexities as `100 × (codec / native BF16 − 1)`, rounded to two decimals. [Quality report](phase6/quality/REPORT.md)
+Percentages are calculated from the unrounded Phase 6 perplexities as `100 × (codec / native BF16 − 1)`, rounded to two decimals. [Quality report](phase6/quality/REPORT.md)
 
 ### Phase 9 · total bytes versus joint FP8
 
@@ -53,7 +55,7 @@ Lossless coding required a savings lower bound of at least 10%. The hybrid requi
 
 ## Links
 
-- [Paper (PDF) — Every Bit Counts](paper/Every_Bit_Counts.pdf) · [Markdown source](v2/phase9/Every_Bit_Counts.md)
+- Phase-by-phase technical results record · [PDF](paper/Technical_Results_Record.pdf) · [Markdown](paper/Technical_Results_Record.md)
 - [Phase 9 reproduction and seal verification](v2/phase9/README.md)
 - [Phase 8 one-command reproduction](phase8/REPRODUCE.md). From this GitHub checkout, first run `git clone phase8/release/rectification-v15.bundle ../rectification-v15-release`, then run the reproduction command inside that release checkout.
 - [Technical audit guide](phase8/paper/AUDIT_GUIDE.md)
@@ -63,7 +65,7 @@ Lossless coding required a savings lower bound of at least 10%. The hybrid requi
 
 ## Author
 
-Sri Challa. Independent research. Implementation was AI-assisted. [AI assistance and verification](phase8/paper/AI_USE.md)
+Sri Challa. Contact: sripaadchalla2020@gmail.com. Independent research. Implementation was AI-assisted. [AI assistance and verification](phase8/paper/AI_USE.md)
 
 
 ## Cite
@@ -72,6 +74,6 @@ Sri Challa. Independent research. Implementation was AI-assisted. [AI assistance
 @misc{challa2026everybitcounts,
   author = {Sri Challa},
   year = {2026},
-  title = {Every Bit Counts: Causal Rectification for Efficient Low-Bit Communication in Large Language Models}
+  title = {Every Bit Counts: Is {FP8} the Floor for Mixture-of-Experts Communication?}
 }
 ```
