@@ -8,6 +8,8 @@ The metric is root mean squared error of the accumulated reconstructed message s
 
 For full error feedback, the direct sum of communication errors is exactly the negative sum of outstanding ledger vectors, for the same sequence of source messages (up to numerical rounding). For leaky feedback, a term for discarded residuals is required. This identity does not bound the difference between an unquantized network and a quantized network that computes different subsequent messages. The included nonlinear scalar example illustrates that distinction.
 
+For historical checksum checks, the [original pilot ZIP](../../rectification_v1/pilot-baseline.zip) preserves the filenames and directory layout recorded by the [pilot manifest](../../rectification_v1/pilot.sha256.json).
+
 ## Next gate
 Use a real pretrained MoE model in PyTorch. Group the gate-weighted expert contributions per virtual sending rank before quantization; exclude local traffic from communication claims; preserve actual residual paths and subsequent router decisions. Reset ledgers between independent forwards. Verify the no-quantization path against unmodified model logits before running comparisons. Compare ordinary quantization and ErrorLedger with identical grouping, scales representation, model weights, and evaluation splits. Measure model perplexity, logit deviations, task accuracy, actual routing and overhead. Do not interpret simulated byte counts as network throughput. No claim of novelty or deployable speedup is made here.
 

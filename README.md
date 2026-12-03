@@ -12,7 +12,7 @@ Low-bit compression of Mixture-of-Experts (MoE) expert-parallel communication: a
 | Ordinary 4-bit return | 21.086 (+1.04%) | 16.922 (+2.73%) |
 | Predictive 4-bit return with feedback | 20.906 (+0.18%) | 16.575 (+0.63%) |
 
-Percentages are relative to native BF16 within each model on the Phase 6 panel. [Quality report](phase6/quality/REPORT.md)
+Percentages are calculated from the displayed Phase 6 perplexities as `100 × (codec / native BF16 − 1)`, rounded to two decimals. [Quality report](phase6/quality/REPORT.md)
 
 ### Phase 9 · total bytes versus joint FP8
 
