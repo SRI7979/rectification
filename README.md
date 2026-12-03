@@ -1,4 +1,5 @@
 # Every Bit Counts: Is FP8 the Floor for Mixture-of-Experts Communication?
+[![DOI](https://zenodo.org/badge/github/1479605269.svg)](https://doi.org/10.5281/zenodo.24798175)
 
 [Read the paper (PDF)](paper/Every_Bit_Counts.pdf)
 
@@ -74,6 +75,7 @@ Sri Challa. Contact: sripaadchalla2020@gmail.com. Independent research. Implemen
 @misc{challa2026everybitcounts,
   author = {Sri Challa},
   year = {2026},
+  doi = {10.5281/zenodo.24798176},
   title = {Every Bit Counts: Is {FP8} the Floor for Mixture-of-Experts Communication?}
 }
 ```
